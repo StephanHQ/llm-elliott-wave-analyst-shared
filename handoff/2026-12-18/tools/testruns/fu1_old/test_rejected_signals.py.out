@@ -1,0 +1,106 @@
+Traceback (most recent call last):
+  File "/Volumes/ATM_project/claude-scratch/elliott-public-repo/tools/proof/fu1_old/test_rejected_signals.py", line 52, in wrap
+    fn()
+    ~~^^
+  File "/Volumes/ATM_project/claude-scratch/elliott-public-repo/tools/proof/fu1_old/test_rejected_signals.py", line 143, in _final_check
+    name, reasons = final_check(geo)
+                    ~~~~~~~~~~~^^^^^
+TypeError: 'NoneType' object is not callable
+Traceback (most recent call last):
+  File "/Volumes/ATM_project/claude-scratch/elliott-public-repo/tools/proof/fu1_old/test_rejected_signals.py", line 52, in wrap
+    fn()
+    ~~^^
+  File "/Volumes/ATM_project/claude-scratch/elliott-public-repo/tools/proof/fu1_old/test_rejected_signals.py", line 200, in _save_history
+    _, shown = quiet(hist.print_trade_history, "TEST")
+               ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported format string passed to NoneType.__format__
+Traceback (most recent call last):
+  File "/Volumes/ATM_project/claude-scratch/elliott-public-repo/tools/proof/fu1_old/test_rejected_signals.py", line 52, in wrap
+    fn()
+    ~~^^
+  File "/Volumes/ATM_project/claude-scratch/elliott-public-repo/tools/proof/fu1_old/test_rejected_signals.py", line 232, in _checks_of
+    c = bt.checks_of(good)
+        ^^^^^^^^^^^^
+AttributeError: module 'src.backtest' has no attribute 'checks_of'
+Traceback (most recent call last):
+  File "/Volumes/ATM_project/claude-scratch/elliott-public-repo/tools/proof/fu1_old/test_rejected_signals.py", line 52, in wrap
+    fn()
+    ~~^^
+  File "/Volumes/ATM_project/claude-scratch/elliott-public-repo/tools/proof/fu1_old/test_rejected_signals.py", line 285, in _summary
+    s["total"]["trades"] == 3 and s["total"]["net"]["total_r"] == net("A", "B", "E"),
+                                                                  ~~~^^^^^^^^^^^^^^^
+TypeError: unsupported operand type(s) for +: 'float' and 'NoneType'
+Traceback (most recent call last):
+  File "/Volumes/ATM_project/claude-scratch/elliott-public-repo/tools/proof/fu1_old/test_rejected_signals.py", line 52, in wrap
+    fn()
+    ~~^^
+  File "/Volumes/ATM_project/claude-scratch/elliott-public-repo/tools/proof/fu1_old/test_rejected_signals.py", line 330, in _end_to_end
+    check("the issued one is issued and passes", res["pass"]["issued"] and res["pass"]["passes_checks"],
+                                                 ~~~~~~~~~~~^^^^^^^^^^
+KeyError: 'issued'
+Traceback (most recent call last):
+  File "/Volumes/ATM_project/claude-scratch/elliott-public-repo/tools/proof/fu1_old/test_rejected_signals.py", line 52, in wrap
+    fn()
+    ~~^^
+  File "/Volumes/ATM_project/claude-scratch/elliott-public-repo/tools/proof/fu1_old/test_rejected_signals.py", line 350, in _stop_placement
+    got = [s["signal_id"] for s in tsp.issued_signals("TEST", Path(d))]
+                                   ^^^^^^^^^^^^^^^^^^
+AttributeError: module 'test_stop_placement' has no attribute 'issued_signals'
+
+1. One final check, shared by the runs and the scorer
+  ✗ src/engine/validation.py has final_check  
+  ✗ section raised TypeError: 'NoneType' object is not callable
+
+2. A live run records its rejected trades in trades.jsonl, never issued
+  ✗ three rows: the issued trade and the two rejected ones; the model's own NO_TRADE and the INVALIDATED signal hold no trade  ['pass']
+  ✗ the one without targets is recorded as rejected for incomplete prices  None
+  ✗ the issued trade: signal_type NEW, issued true, no rejection  {'timestamp': '2026-01-31T10:30:00+00:00', 'issued_at': '2026-12-17T19:23:04.702998+00:00', 'run_id': 'TEST-20260131T1030', 'run_mode': 'full', 'price_at_signal': 105.0, 'signal_id': 'pass', 'signal_type': 'NEW', 'trade_horizon': 'swing', 'trade_context': '', 'contradicts_lead_scenario': False, 'lead_alignment': 'aligned_with_lead', 'direction': 'LONG', 'entry_zone': [100.0, 110.0], 'entry_zone_reference': 'test demand zone', 'stop_loss': 95.0, 'targets': [135.0], 'risk_reward_stated': 0, 'risk_reward_blended': 3.0, 'risk_reward_best': 7.0, 'rr_corrected': False, 'risk_points': 10.0, 'entry_at_current_price': True, 'entry_structural_ref': None, 'confidence': None, 'wave_label': None, 'confirmation_tf': None, 'entry_model': 'model_1_poi_mss_fvg', 'confirmation_levels': {}, 'validity': '14d', 'scenario_ref': None, 'scenario_probability': None}
+  ✗ the rejected one: signal_type NO_TRADE, issued false, proposed NEW  {}
+  ✗ ...with the check it failed and why  (None, None)
+  ✗ ...and the prices it would have traded  {}
+  ✗ section raised TypeError: unsupported format string passed to NoneType.__format__
+
+3. A past-data run records them the same way
+  ✗ both rows are written  ['pass']
+  ✗ the issued one says issued true  {'timestamp': '2026-01-31T16:00:00+00:00', 'as_of_date': '2026-01-31', 'run_mode': 'historical_backtest', 'price_at_signal': 105.0, 'signal_id': 'pass', 'signal_type': 'NEW', 'trade_horizon': 'swing', 'trade_context': '', 'contradicts_lead_scenario': False, 'lead_alignment': 'aligned_with_lead', 'direction': 'LONG', 'entry_zone': [100.0, 110.0], 'entry_zone_reference': 'test demand zone', 'stop_loss': 95.0, 'targets': [135.0], 'risk_reward_stated': 0, 'risk_reward_blended': 3.0, 'risk_reward_best': 7.0, 'rr_corrected': False, 'risk_points': 10.0, 'entry_at_current_price': True, 'entry_structural_ref': None, 'confidence': None, 'wave_label': None, 'confirmation_tf': None, 'entry_model': 'model_1_poi_mss_fvg', 'confirmation_levels': {}, 'validity': '14d', 'scenario_ref': None}
+  ✗ the rejected one says issued false, with its check  None
+
+4. The scorer checks every issued row again, on its own prices
+  ✗ section raised AttributeError: module 'src.backtest' has no attribute 'checks_of'
+
+5. Shadow trades are scored, never counted as issued
+  ✗ A, B, C and E are played to a close  {'A': 'filled', 'B': 'filled', 'C': 'filled', 'E': 'repeat'}
+  ✓ D, rejected an hour after the issued A with the same levels, is a repeat of A
+  ✗ E, issued an hour after the rejected C with the same levels, is NOT a repeat: no trader saw C  repeat
+  ✗ accounting: 5 rows, 3 issued, 2 never issued; statuses of the issued rows  {'rows': 5, 'filled': 3, 'repeat': 2}
+  ✗ section raised TypeError: unsupported operand type(s) for +: 'float' and 'NoneType'
+
+6. End to end: a run's rejected signal reaches the scorer as a shadow trade
+  ✗ both rows load  ['pass']
+  ✗ section raised KeyError: 'issued'
+
+7. The stop-placement study uses the issued trades only
+  ✗ section raised AttributeError: module 'test_stop_placement' has no attribute 'issued_signals'
+
+════════════════════════════════════════════════════════════
+  20 check(s) FAILED
+   - src/engine/validation.py has final_check
+   - 1. One final check, shared by the runs and the scorer: TypeError
+   - three rows: the issued trade and the two rejected ones; the model's own NO_TRADE and the INVALIDATED signal hold no trade
+   - the one without targets is recorded as rejected for incomplete prices
+   - the issued trade: signal_type NEW, issued true, no rejection
+   - the rejected one: signal_type NO_TRADE, issued false, proposed NEW
+   - ...with the check it failed and why
+   - ...and the prices it would have traded
+   - 2. A live run records its rejected trades in trades.jsonl, never issued: TypeError
+   - both rows are written
+   - the issued one says issued true
+   - the rejected one says issued false, with its check
+   - 4. The scorer checks every issued row again, on its own prices: AttributeError
+   - A, B, C and E are played to a close
+   - E, issued an hour after the rejected C with the same levels, is NOT a repeat: no trader saw C
+   - accounting: 5 rows, 3 issued, 2 never issued; statuses of the issued rows
+   - 5. Shadow trades are scored, never counted as issued: TypeError
+   - both rows load
+   - 6. End to end: a run's rejected signal reaches the scorer as a shadow trade: KeyError
+   - 7. The stop-placement study uses the issued trades only: AttributeError

@@ -1,0 +1,37 @@
+Add the coin-flip test: is the system's direction better than chance?
+
+Nothing compared the results with chance. A total of +25R says little
+if random directions on the same signals would often have done as well.
+
+- src/baseline.py: every signal gets a twin, the same trade in the
+  other direction, mirrored around the price when it was issued
+  (entry zone, stop, targets, entry levels, break level and wave
+  prices; LONG and SHORT swapped; time, validity, entry model and
+  sizes kept). A pullback stays a pullback, a breakout a breakout,
+  and the reward to risk and the checks come out the same. A repeat
+  is mirrored around its first signal's price, so its twin repeats
+  the first twin and is not counted twice.
+- The twins are scored by the same scorer on the same prices. The
+  real total is compared with every total fair coins could give,
+  exactly over all combinations (in hundredths of R, so the totals
+  are exact) and by random draws (numpy, seed 20261218), which must
+  agree. Two ways to toss: one coin per signal, and one per market
+  and day, which flips a day's signals on a market together because
+  they share one view of the market (the stricter test).
+- Groups: all issued; passing today's checks; each without its
+  largest trade; and each market.
+- backtest_signals.py --baseline [--draws N] [--seed S] prints the
+  test and adds it to the --out file.
+
+On the price snapshot (0 rows changed): all issued +25.03R against a
+coin-flip mean of +3.09R; chance did as well in 1.5% of combinations
+(one coin per signal) or 3.0% (one per market and day). Without the
+largest trade, +6.65R against -5.45R: 3.1% or 4.3%. Passing today's
+checks: 5.2% or 7.4%. Gold 0.4%, Bitcoin 20%, S&P 500 18%.
+
+test_baseline.py (66 checks, worked out by hand, plus a brute force
+over 1024 combinations): on the code before this change every new
+check fails and the 3 controls pass. All 13 offline test files pass,
+with no Claude call and no network.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

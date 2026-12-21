@@ -1,0 +1,96 @@
+1. first_touch_orders — the order in which levels traded
+  ✓ levels on separate days give one order
+  ✓ ...each with the day it first traded
+  ✓ a level never reached is not in the order
+  ✓ bars ending before the horizon are flagged incomplete
+  ✓ ...and complete once they cover it
+  ✓ one bar through levels on BOTH sides keeps both possible orders
+  ✓ levels on ONE side of the start are ordered by distance (no ambiguity)
+  ✓ a level inside the gap between two bars was crossed
+  ✓ ...which the legacy high/low race misses
+  ✓ a level exactly at spot is touched first
+  ✓ bars on or before the as-of date are ignored
+  ✓ a touch beyond the horizon does not count
+
+2. first_confirmed / shared_credit — the rules on a known order
+  ✓ the first confirmation of a count still in wins
+  ✓ one touch can confirm a count and knock out its mirror at once
+  ✓ a count knocked out earlier cannot win when its confirmation trades later
+  ✓ two counts with the same confirmation price split the point
+  ✓ no confirmation, no winner
+  ✓ shared credit: every count that won its own race shares the point
+
+3. exclusive_outcome — several counts win their own race, one wins the race
+  ✓ legacy: three of the four alternatives 'win' at once
+  ✓ exclusive: exactly one winner, the count confirmed first (A, day 1)
+  ✓ shared credit splits the point among A, C and E
+  ✓ ...a split by design, so not flagged as a tie
+  ✓ one bar through A's and B's confirmations: a TIE, the point split
+  ✓ a bar that may have knocked X out before confirming it is flagged TIE
+  ✓ no winner once the horizon has passed: NO_VERDICT
+  ✓ no winner yet with bars missing: PENDING, not a loss
+
+4. fair_game_probs — gambler's ruin, worked by hand
+  ✓ a mirrored pair: (spot - low) / (high - low) = 20/25 = 80% for the upper
+  ✓ every order's chance adds up to 1
+  ✓ hand-worked: P(A first) = 1/3
+  ✓ hand-worked: P(B first) = 5/9
+  ✓ ...and conditional on a winner 3/8 vs 5/8
+  ✓ a count whose levels lie outside a nearer pair around spot can never win: 0
+  ✓ no level below: price can sink towards zero instead
+  ✓ on prices, 200 before 50 from 100: (100-50)/(200-50) = 1/3
+  ✓ on log prices: ln(100/50) / ln(200/50) = 1/2
+
+5. Scores — proper scoring rules
+  ✓ multi-class Brier: (.5,.3,.2) when the 2nd wins = .25+.49+.04 = .78
+  ✓ a perfect forecast scores 0
+  ✓ uniform over 4 counts scores 1 - 1/4 = 0.75
+  ✓ log score: -ln(0.3) when the 0.3 count wins
+  ✓ a stated 0% that wins costs -ln(0.005), not infinity
+  ✓ a split point weights the log score by its shares
+  ✓ Brier is proper: stating the true chances beats shading them
+  ✓ log is proper: stating the true chances beats shading them
+
+6. run_counts and score_exclusive — wiring
+  ✓ probabilities adding up to 101 are rescaled to 1
+  ✓ a run with a count lacking levels is unscoreable as a whole
+  ✓ ...and so is one with a level that is not a finite number
+  ✓ ...and so is one giving one price for both levels
+  ✓ each run's winner: A, B, A
+  ✓ the main count is the highest stated probability
+  ✓ fair game: A (4 above) before B (5 below) with 5/9; C, outside the pair, 0
+  ✓ ...and the model read for this race rescales A and B to 60/90 and 30/90
+  ✓ closest-level base rate, leave-one-out: date 1 gives A (1+1)/(2+2) = 0.5
+  ✓ ...date 2 (A won both others): (2+1)/(2+2) = 0.75, the rest 0.125 each
+  ✓ two confirmations equally close share the base rate: (2+1)/(2+2) split in two
+  ✓ main count first: 2 of 3
+  ✓ mean model Brier matches the hand sum
+  ✓ model's own expectation of main-count hits = 0.6 + 0.5 + 0.7
+  ✓ two runs on one date count as ONE date in the paired tests
+  ✓ an unscoreable run is listed, not scored
+
+7. Exact statistics
+  ✓ sign-flip: three equal wins -> only 1 of 8 patterns is as good: p = 1/8
+  ✓ sign-flip: one win, one loss -> 3 of 4 patterns at or below 0
+  ✓ above 16 dates the test samples patterns: 20 equal wins -> p near 2^-20
+  ✓ ...and 10 wins, 10 losses of one size -> p near one half
+  ✓ Poisson-binomial with equal chances is the binomial
+  ✓ two-sided exact binomial: 9 of 10 at 1/2 -> 22/1024
+  ✓ P(X >= 11 | 14 at 70%) = 0.355, the legacy row-1 p
+
+8. The legacy Brier's handicap, on the section-3 run
+  ✓ legacy constant: 0
+  ✓ best legacy Brier for numbers adding up to 100%, even clairvoyant: 4/9
+  ✓ ...while a forecaster all-in on the true winner scores 0 on the exclusive test
+
+9. Price snapshot — one fixed copy of the bars, checked by fingerprint
+  ✓ the fingerprint is the sha256 of the canonical CSV
+  ✓ rows and first/last bar in UTC are recorded
+  ✓ loading gives the same bars back (UTC days, tz-naive)
+  ✓ a changed bar no longer matches the fingerprint and is refused
+
+10. load_runs — choosing the runs to score
+  ✓ --as-of-to keeps the sweep and drops later runs
+  ✓ --as-of-from drops earlier runs
+
+✓ All checks passed

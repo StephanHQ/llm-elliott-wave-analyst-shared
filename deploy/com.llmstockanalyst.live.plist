@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.llmstockanalyst.live</string>
+  <!-- Weekly live analysis. This is what generates SIGNALS, and signals are
+       measured in R-multiples rather than binary hit/miss: the only layer that
+       reaches a decidable n in months rather than years.
+       launchd starts the gate (live_runs.sh, then deploy/live_schedule.py) at
+       login, every 15 minutes and at Monday 07:30. The gate decides: each
+       market once from Monday 07:30, catching up after sleep or a power-off
+       and retrying a failure hourly (6 tries at most) until Monday 23:59.
+       The rest of the week it does nothing and prints nothing. -->
+  <key>ProgramArguments</key>
+  <array>
+    <string>/Users/alisa/dev/LLM_Stock_Analyst/deploy/live_runs.sh</string>
+  </array>
+  <key>WorkingDirectory</key><string>/Users/alisa/dev/LLM_Stock_Analyst</string>
+  <key>EnvironmentVariables</key>
+  <dict><key>PATH</key><string>/Users/alisa/.local/bin:/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin</string></dict>
+  <key>RunAtLoad</key><true/>
+  <key>StartInterval</key><integer>900</integer>
+  <key>StartCalendarInterval</key>
+  <dict><key>Weekday</key><integer>1</integer><key>Hour</key><integer>7</integer><key>Minute</key><integer>30</integer></dict>
+  <key>StandardOutPath</key><string>/Users/alisa/dev/LLM_Stock_Analyst/_backtest_history/_accumulate_logs/launchd-live.out</string>
+  <key>StandardErrorPath</key><string>/Users/alisa/dev/LLM_Stock_Analyst/_backtest_history/_accumulate_logs/launchd-live.err</string>
+</dict>
+</plist>

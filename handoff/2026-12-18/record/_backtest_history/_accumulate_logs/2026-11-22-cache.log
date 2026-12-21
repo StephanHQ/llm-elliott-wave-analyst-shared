@@ -1,0 +1,131 @@
+[2026-11-22T03:22:56] ═══ accumulate.sh  2026-11-22  (cache_only=true dry_run=false) ═══
+[2026-11-22T03:22:56] → refreshing sentiment cache
+$DX-Y.NYB: possibly delisted; no price data found  (1d 2026-05-16 -> 2026-11-21)
+
+1 Failed download:
+['DX-Y.NYB']: possibly delisted; no price data found  (1d 2026-05-16 -> 2026-11-21)
+$^VIX: possibly delisted; no price data found  (1d 2026-05-16 -> 2026-11-21)
+
+1 Failed download:
+['^VIX']: possibly delisted; no price data found  (1d 2026-05-16 -> 2026-11-21)
+$^TNX: possibly delisted; no price data found  (1d 2026-05-16 -> 2026-11-21)
+
+1 Failed download:
+['^TNX']: possibly delisted; no price data found  (1d 2026-05-16 -> 2026-11-21)
+$TIP: possibly delisted; no price data found  (1d 2026-05-16 -> 2026-11-21)
+
+1 Failed download:
+['TIP']: possibly delisted; no price data found  (1d 2026-05-16 -> 2026-11-21)
+$RSP: possibly delisted; no price data found  (1d 2026-05-16 -> 2026-11-21)
+
+1 Failed download:
+['RSP']: possibly delisted; no price data found  (1d 2026-05-16 -> 2026-11-21)
+$SPY: possibly delisted; no price data found  (1d 2026-05-16 -> 2026-11-21)
+
+1 Failed download:
+['SPY']: possibly delisted; no price data found  (1d 2026-05-16 -> 2026-11-21)
+$IWM: possibly delisted; no price data found  (1d 2026-05-16 -> 2026-11-21)
+
+1 Failed download:
+['IWM']: possibly delisted; no price data found  (1d 2026-05-16 -> 2026-11-21)
+$XLU: possibly delisted; no price data found  (1d 2026-05-16 -> 2026-11-21)
+
+1 Failed download:
+['XLU']: possibly delisted; no price data found  (1d 2026-05-16 -> 2026-11-21)
+$XLK: possibly delisted; no price data found  (1d 2026-05-16 -> 2026-11-21)
+
+1 Failed download:
+['XLK']: possibly delisted; no price data found  (1d 2026-05-16 -> 2026-11-21)
+$HYG: possibly delisted; no price data found  (1d 2026-05-16 -> 2026-11-21)
+
+1 Failed download:
+['HYG']: possibly delisted; no price data found  (1d 2026-05-16 -> 2026-11-21)
+$GC=F: possibly delisted; no price data found  (1d 2026-05-16 -> 2026-11-21)
+
+1 Failed download:
+['GC=F']: possibly delisted; no price data found  (1d 2026-05-16 -> 2026-11-21)
+$SI=F: possibly delisted; no price data found  (1d 2026-05-16 -> 2026-11-21)
+
+1 Failed download:
+['SI=F']: possibly delisted; no price data found  (1d 2026-05-16 -> 2026-11-21)
+
+⏳ Building 180-day sentiment history (from 2026-05-26)
+
+  macro / breadth (yfinance)
+    ⚠ dxy (DX-Y.NYB): no data
+    ⚠ vix (^VIX): no data
+    ⚠ nominal_10y_yield (^TNX): no data
+    ⚠ tip_etf_price (TIP): no data
+    ⚠ rsp (RSP): no data
+    ⚠ spy (SPY): no data
+    ⚠ iwm (IWM): no data
+    ⚠ xlu (XLU): no data
+    ⚠ xlk (XLK): no data
+    ⚠ hyg (HYG): no data
+    ⚠ gold (GC=F): no data
+    ⚠ silver (SI=F): no data
+
+  crypto
+    ⚠ fear_greed failed: HTTPSConnectionPool(host='api.alternative.me', port=443): Ma
+    ⚠ funding failed: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max 
+    ⚠ open_interest failed: HTTPSConnectionPool(host='api.bybit.com', port=443): Max ret
+    ⚠ long_short_ratio failed: HTTPSConnectionPool(host='api.bybit.com', port=443): Max ret
+    ⚠ taker_buy_sell_ratio failed: HTTPSConnectionPool(host='www.okx.com', port=443): Max retri
+    ⚠ okx_ls_ratio failed: HTTPSConnectionPool(host='www.okx.com', port=443): Max retri
+    ⚠ okx_open_interest failed: HTTPSConnectionPool(host='www.okx.com', port=443): Max retri
+
+  index
+    ⚠ put_call failed: HTTPSConnectionPool(host='www.cboe.com', port=443): Max retr
+
+  commodity
+    ⚠ COT 2026 failed: HTTPSConnectionPool(host='www.cftc.gov', port=443): Max retr
+    ⚠ COT 2025 failed: HTTPSConnectionPool(host='www.cftc.gov', port=443): Max retr
+    ⚠ cot_managed_money_net: fetched 0 days in-window, cache holds 24 — kept the stored readings (fetch failure?)
+    ⚠ dxy: fetched 0 days in-window, cache holds 121 — kept the stored readings (fetch failure?)
+    ⚠ fear_greed_index: fetched 0 days in-window, cache holds 174 — kept the stored readings (fetch failure?)
+    ⚠ fear_greed_label: fetched 0 days in-window, cache holds 174 — kept the stored readings (fetch failure?)
+    ⚠ funding_rate: fetched 0 days in-window, cache holds 174 — kept the stored readings (fetch failure?)
+    ⚠ gold: fetched 0 days in-window, cache holds 121 — kept the stored readings (fetch failure?)
+    ⚠ hyg: fetched 0 days in-window, cache holds 121 — kept the stored readings (fetch failure?)
+    ⚠ iwm: fetched 0 days in-window, cache holds 121 — kept the stored readings (fetch failure?)
+    ⚠ ls_ratio: fetched 0 days in-window, cache holds 174 — kept the stored readings (fetch failure?)
+    ⚠ nominal_10y_yield: fetched 0 days in-window, cache holds 121 — kept the stored readings (fetch failure?)
+    ⚠ okx_ls_ratio: fetched 0 days in-window, cache holds 173 — kept the stored readings (fetch failure?)
+    ⚠ okx_open_interest: fetched 0 days in-window, cache holds 173 — kept the stored readings (fetch failure?)
+    ⚠ open_interest: fetched 0 days in-window, cache holds 174 — kept the stored readings (fetch failure?)
+    ⚠ rsp: fetched 0 days in-window, cache holds 121 — kept the stored readings (fetch failure?)
+    ⚠ silver: fetched 0 days in-window, cache holds 121 — kept the stored readings (fetch failure?)
+    ⚠ spy: fetched 0 days in-window, cache holds 121 — kept the stored readings (fetch failure?)
+    ⚠ taker_buy_sell_ratio: fetched 0 days in-window, cache holds 173 — kept the stored readings (fetch failure?)
+    ⚠ tip_etf_price: fetched 0 days in-window, cache holds 121 — kept the stored readings (fetch failure?)
+    ⚠ vix: fetched 0 days in-window, cache holds 122 — kept the stored readings (fetch failure?)
+    ⚠ xlk: fetched 0 days in-window, cache holds 121 — kept the stored readings (fetch failure?)
+    ⚠ xlu: fetched 0 days in-window, cache holds 121 — kept the stored readings (fetch failure?)
+    ✓ merged with existing cache: 266 stored dates, 266 of them now outside the 180-day window and preserved
+
+  📁 /Users/alisa/dev/LLM_Stock_Analyst/_cache/sentiment_history/daily.json  —  266 dates
+
+  field                     days covered
+  fear_greed_index                   261
+  fear_greed_label                   261
+  funding_rate                       261
+  taker_buy_sell_ratio               260
+  okx_ls_ratio                       260
+  okx_open_interest                  260
+  open_interest                      260
+  ls_ratio                           260
+  vix                                187
+  nominal_10y_yield                  185
+  tip_etf_price                      185
+  rsp                                185
+  spy                                185
+  iwm                                185
+  xlu                                185
+  xlk                                185
+  hyg                                185
+  gold                               185
+  silver                             185
+  dxy                                180
+  cot_managed_money_net               36
+[2026-11-22T03:23:01]   ✓ cache refreshed
+[2026-11-22T03:23:01] ═══ done (cache only) ═══

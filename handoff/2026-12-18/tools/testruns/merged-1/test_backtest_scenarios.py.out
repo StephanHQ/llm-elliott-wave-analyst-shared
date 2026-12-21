@@ -1,0 +1,60 @@
+1. resolve_scenario — the confirmation/invalidation race
+  ✓ confirmation touched first -> CONFIRMED
+  ✓ ...and reports the day it resolved
+  ✓ invalidation touched first -> INVALIDATED
+  ✓ ...on the correct later bar
+  ✓ both levels inside ONE bar -> AMBIGUOUS, not a win for either
+  ✓ neither level reached -> UNRESOLVED
+  ✓ an intraday wick through the level counts as touched
+
+2. Window boundaries
+  ✓ bars at or before the as-of date are ignored
+  ✓ a hit beyond the horizon does not count
+  ✓ ...but does inside a wider horizon
+  ✓ no forward bars at all -> UNRESOLVED with zero available
+
+3. distance_baseline — the geometry null model
+  ✓ predicts whichever level is nearer
+  ✓ asymmetry is the far/near ratio
+  ✓ distances are percentages of spot
+  ✓ the mirror case predicts the other side
+  ✓ near-equidistant levels are asymmetry ~1
+  ✓ the live BTCUSD-A case reproduces its 5.4x asymmetry
+  ✓ ...and the naive model would call it CONFIRMED on geometry alone
+
+4. score_runs — wiring
+  ✓ scenarios without usable numeric levels are skipped, not crashed on
+  ✓ each row carries outcome, baseline and the model's probability
+  ✓ scenario metadata is carried through for later slicing
+  ✓ a bearish scenario resolves on its own levels independently
+  ✓ opposite-side level pairs are not flagged same_side
+
+4b. same_side — a pair on one side of spot is not a race
+  ✓ both levels below spot is flagged
+  ✓ both levels above spot is flagged too
+  ✓ the ratio test alone would NOT have caught it — asymmetry is only 2.0x
+
+5. mark_coupled — scenarios are not independent observations
+  ✓ an inverted level pair is detected as coupled
+  ✓ a second independent pair couples separately, not to the first
+  ✓ the higher-probability member represents the pair
+  ✓ ...in the second pair too
+  ✓ 4 scenarios collapse to 2 independent events
+  ✓ small rounding differences still couple (within 1%)
+  ✓ genuinely different levels are NOT coupled
+  ✓ a scenario sharing only ONE level is not coupled
+  ✓ coupling never spans different as-of dates
+  ✓ an uncoupled scenario stays its own primary
+  ✓ mirrored levels in DIFFERENT runs on one date are not coupled
+  ✓ ...while the same mirror WITHIN one run still couples
+
+6. import_live_runs — live runs as sample points, without inflating n
+  ✓ the cascade progress archive is not imported as a second run
+  ✓ ...and both same-day runs are kept, but counted as one date
+  ✓ re-importing is idempotent
+  ✓ files are keyed by run_id so same-day runs cannot overwrite
+  ✓ imported runs carry as_of + source so the scorer can tell them apart
+  ✓ runs with no confirmation level are counted as unscoreable
+  ✓ ...while a normal run scores
+
+✓ All checks passed

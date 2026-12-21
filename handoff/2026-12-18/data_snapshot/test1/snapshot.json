@@ -1,0 +1,19 @@
+{
+  "source": "Yahoo Finance via yfinance",
+  "yfinance_version": "1.6.0",
+  "interval": "1d",
+  "bar_convention": "one bar per UTC calendar day, labelled with its 00:00 UTC; High/Low span the whole day",
+  "start": "2024-06-26",
+  "end_exclusive": "2026-12-17",
+  "downloaded_at_utc": "2026-12-17T11:22:19+00:00",
+  "markets": {
+    "BTCUSD": {
+      "ticker": "BTC-USD",
+      "rows": 904,
+      "first_bar_utc": "2024-06-26T00:00:00+00:00",
+      "last_bar_utc": "2026-12-16T00:00:00+00:00",
+      "sha256_canonical_csv": "eb9845062a49dfd6a54c90099b9124296ca6e8e516765d4d30ec88dbbfdc4bf8",
+      "file": "BTCUSD_1d.parquet"
+    }
+  }
+}

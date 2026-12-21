@@ -1,0 +1,1573 @@
+{
+  "structural_levels": {
+    "demand_zones": [
+      {
+        "price_low": 58601.7,
+        "price_high": 61000.0,
+        "type": "demand_zone",
+        "source": "accumulation",
+        "timeframe": "3M",
+        "formed_date": "2024-Q2",
+        "description": "Q2-2024 low, structural pivot for Primary 4",
+        "tested_count": 1
+      },
+      {
+        "price_low": 42265.19,
+        "price_high": 45000.0,
+        "type": "demand_zone",
+        "source": "order_block",
+        "timeframe": "3M",
+        "formed_date": "2023-Q4",
+        "description": "Q4-2023 breakout base, prior resistance turned support",
+        "tested_count": 0
+      },
+      {
+        "price_low": 15479.0,
+        "price_high": 18000.0,
+        "type": "demand_zone",
+        "source": "accumulation",
+        "timeframe": "3M",
+        "formed_date": "2022-Q4",
+        "description": "Cycle II / bear market low",
+        "tested_count": 1
+      },
+      {
+        "price_low": 58601.7,
+        "price_high": 61300.0,
+        "type": "demand_zone",
+        "source": "accumulation",
+        "timeframe": "1M",
+        "formed_date": "2024-07",
+        "description": "Int-(4) terminal low, 3-month base May-Jul-2024",
+        "tested_count": 2
+      },
+      {
+        "price_low": 38505.0,
+        "price_high": 42265.19,
+        "type": "demand_zone",
+        "source": "order_block",
+        "timeframe": "1M",
+        "formed_date": "2024-01",
+        "description": "Jan-2024 pre-breakout base / Int-(3) origin retest",
+        "tested_count": 1
+      },
+      {
+        "price_low": 24930.0,
+        "price_high": 26500.0,
+        "type": "demand_zone",
+        "source": "accumulation",
+        "timeframe": "1M",
+        "formed_date": "2023-09",
+        "description": "Int-(2) terminal low",
+        "tested_count": 1
+      },
+      {
+        "price_low": 15599.05,
+        "price_high": 17500.0,
+        "type": "demand_zone",
+        "source": "accumulation",
+        "timeframe": "1M",
+        "formed_date": "2022-11",
+        "description": "FTX capitulation, Cycle II terminal",
+        "tested_count": 1
+      },
+      {
+        "price_low": 53717.38,
+        "price_high": 56555.29,
+        "type": "demand_zone",
+        "source": "accumulation",
+        "timeframe": "1W",
+        "formed_date": "2024-07-01",
+        "description": "Int-(4)/Minor-C weekly wick low with FVG partial-fill",
+        "tested_count": 1
+      },
+      {
+        "price_low": 60208.78,
+        "price_high": 60919.11,
+        "type": "demand_zone",
+        "source": "order_block",
+        "timeframe": "1W",
+        "formed_date": "2024-05-06",
+        "description": "Minor A low / prior consolidation base",
+        "tested_count": 2
+      },
+      {
+        "price_low": 63113.23,
+        "price_high": 64703.33,
+        "type": "demand_zone",
+        "source": "order_block",
+        "timeframe": "1W",
+        "formed_date": "2024-04-29",
+        "description": "Minor 4 triangulation range low bar",
+        "tested_count": 3
+      },
+      {
+        "price_low": 53717.38,
+        "price_high": 54321.02,
+        "type": "demand_zone",
+        "source": "accumulation",
+        "timeframe": "1D",
+        "formed_date": "2024-07-05",
+        "description": "Minor-C capitulation double-bottom, vol 55.4B climax",
+        "tested_count": 2
+      },
+      {
+        "price_low": 58601.7,
+        "price_high": 60277.41,
+        "type": "demand_zone",
+        "source": "order_block",
+        "timeframe": "1D",
+        "formed_date": "2024-06-24",
+        "description": "Waterfall gap-down flush, vol 43.1B",
+        "tested_count": 1
+      },
+      {
+        "price_low": 63180.8,
+        "price_high": 63473.47,
+        "type": "demand_zone",
+        "source": "order_block",
+        "timeframe": "1D",
+        "formed_date": "2024-07-25",
+        "description": "Minute-iv terminal, aligns with 0.382 retrace of Minor-1",
+        "tested_count": 1
+      }
+    ],
+    "supply_zones": [
+      {
+        "price_low": 68789.0,
+        "price_high": 73750.07,
+        "type": "supply_zone",
+        "source": "distribution",
+        "timeframe": "3M",
+        "formed_date": "2024-Q1",
+        "description": "Q1-2024 ATH cluster, prior 2021 ATH resistance overlap",
+        "tested_count": 1
+      },
+      {
+        "price_low": 61683.0,
+        "price_high": 64619.25,
+        "type": "supply_zone",
+        "source": "distribution",
+        "timeframe": "3M",
+        "formed_date": "2021-Q1",
+        "description": "Prior Primary 1 top from 2021, now retested",
+        "tested_count": 2
+      },
+      {
+        "price_low": 52920.0,
+        "price_high": 55000.0,
+        "type": "supply_zone",
+        "source": "order_block",
+        "timeframe": "3M",
+        "formed_date": "2021-Q3",
+        "description": "2021 Primary 3-4 area, midpoint resistance",
+        "tested_count": 1
+      },
+      {
+        "price_low": 68789.0,
+        "price_high": 73750.07,
+        "type": "supply_zone",
+        "source": "distribution",
+        "timeframe": "1M",
+        "formed_date": "2024-03",
+        "description": "Int-(3) / Primary 3 ATH cluster",
+        "tested_count": 1
+      },
+      {
+        "price_low": 66454.45,
+        "price_high": 68300.0,
+        "type": "supply_zone",
+        "source": "order_block",
+        "timeframe": "1M",
+        "formed_date": "2024-05",
+        "description": "0.618 retrace zone / May-2024 rejection",
+        "tested_count": 2
+      },
+      {
+        "price_low": 31005.0,
+        "price_high": 31814.0,
+        "type": "supply_zone",
+        "source": "distribution",
+        "timeframe": "1M",
+        "formed_date": "2023-04",
+        "description": "Int-(1) terminal high",
+        "tested_count": 1
+      },
+      {
+        "price_low": 71727.69,
+        "price_high": 73750.07,
+        "type": "supply_zone",
+        "source": "distribution",
+        "timeframe": "1W",
+        "formed_date": "2024-03-11",
+        "description": "Int-(3)/Minor-3 ATH with high-vol rejection",
+        "tested_count": 2
+      },
+      {
+        "price_low": 68372.91,
+        "price_high": 71946.46,
+        "type": "supply_zone",
+        "source": "distribution",
+        "timeframe": "1W",
+        "formed_date": "2024-05-20",
+        "description": "Minor B rejection / Minor 5 truncation zone",
+        "tested_count": 3
+      },
+      {
+        "price_low": 66878.65,
+        "price_high": 68255.87,
+        "type": "supply_zone",
+        "source": "order_block",
+        "timeframe": "1W",
+        "formed_date": "2024-07-22",
+        "description": "Recent weekly rejection",
+        "tested_count": 1
+      },
+      {
+        "price_low": 68372.91,
+        "price_high": 69987.54,
+        "type": "supply_zone",
+        "source": "distribution",
+        "timeframe": "1D",
+        "formed_date": "2024-07-29",
+        "description": "Minor-1 of Int-(5) terminal; rejection wick 07-29",
+        "tested_count": 1
+      },
+      {
+        "price_low": 71047.41,
+        "price_high": 71907.85,
+        "type": "supply_zone",
+        "source": "distribution",
+        "timeframe": "1D",
+        "formed_date": "2024-06-07",
+        "description": "B-wave truncation top 39pts under Minor-5 print",
+        "tested_count": 2
+      },
+      {
+        "price_low": 66066.73,
+        "price_high": 66894.84,
+        "type": "supply_zone",
+        "source": "order_block",
+        "timeframe": "1D",
+        "formed_date": "2024-07-17",
+        "description": "Minute-iii intermediate resistance, prior week rejection",
+        "tested_count": 2
+      }
+    ],
+    "fvg_bullish": [
+      {
+        "price_low": 42265.19,
+        "price_high": 48969.0,
+        "type": "fvg_bullish",
+        "timeframe": "1M",
+        "formed_date": "2024-02",
+        "filled": false
+      },
+      {
+        "price_low": 52945.05,
+        "price_high": 59323.91,
+        "type": "fvg_bullish",
+        "timeframe": "1W",
+        "formed_date": "2024-03-04",
+        "filled": false
+      },
+      {
+        "price_low": 60399.68,
+        "price_high": 62487.97,
+        "type": "fvg_bullish",
+        "timeframe": "1D",
+        "formed_date": "2024-07-15",
+        "filled": false
+      },
+      {
+        "price_low": 63329.34,
+        "price_high": 65104.66,
+        "type": "fvg_bullish",
+        "timeframe": "1D",
+        "formed_date": "2024-07-19",
+        "filled": true
+      }
+    ],
+    "fvg_bearish": [
+      {
+        "price_low": 60800.0,
+        "price_high": 63200.0,
+        "type": "fvg_bearish",
+        "timeframe": "1M",
+        "formed_date": "2024-06",
+        "filled": true
+      },
+      {
+        "price_low": 60585.33,
+        "price_high": 60695.19,
+        "type": "fvg_bearish",
+        "timeframe": "1D",
+        "formed_date": "2024-06-27",
+        "filled": true
+      }
+    ],
+    "swing_highs": [
+      {
+        "price": 73750.07,
+        "type": "swing_high",
+        "timeframe": "3M",
+        "date": "2024-Q1",
+        "significance": "major"
+      },
+      {
+        "price": 68789.0,
+        "type": "swing_high",
+        "timeframe": "3M",
+        "date": "2021-Q4",
+        "significance": "major"
+      },
+      {
+        "price": 61683.0,
+        "type": "swing_high",
+        "timeframe": "3M",
+        "date": "2021-Q1",
+        "significance": "intermediate"
+      },
+      {
+        "price": 73750.07,
+        "type": "swing_high",
+        "timeframe": "1M",
+        "date": "2024-03",
+        "significance": "major"
+      },
+      {
+        "price": 71979.0,
+        "type": "swing_high",
+        "timeframe": "1M",
+        "date": "2024-05",
+        "significance": "intermediate"
+      },
+      {
+        "price": 31005.0,
+        "type": "swing_high",
+        "timeframe": "1M",
+        "date": "2023-04",
+        "significance": "intermediate"
+      },
+      {
+        "price": 28478.0,
+        "type": "swing_high",
+        "timeframe": "1M",
+        "date": "2023-03",
+        "significance": "minor"
+      },
+      {
+        "price": 73750.07,
+        "type": "swing_high",
+        "timeframe": "1W",
+        "date": "2024-03-11",
+        "significance": "major"
+      },
+      {
+        "price": 71946.46,
+        "type": "swing_high",
+        "timeframe": "1W",
+        "date": "2024-05-20",
+        "significance": "major"
+      },
+      {
+        "price": 71727.69,
+        "type": "swing_high",
+        "timeframe": "1W",
+        "date": "2024-03-25",
+        "significance": "intermediate"
+      },
+      {
+        "price": 69987.54,
+        "type": "swing_high",
+        "timeframe": "1W",
+        "date": "2024-07-29",
+        "significance": "intermediate"
+      },
+      {
+        "price": 68372.91,
+        "type": "swing_high",
+        "timeframe": "1W",
+        "date": "2024-07-15",
+        "significance": "minor"
+      },
+      {
+        "price": 44705.52,
+        "type": "swing_high",
+        "timeframe": "1W",
+        "date": "2023-12-04",
+        "significance": "intermediate"
+      },
+      {
+        "price": 71907.85,
+        "type": "swing_high",
+        "timeframe": "1D",
+        "date": "2024-06-07",
+        "significance": "major"
+      },
+      {
+        "price": 70230.82,
+        "type": "swing_high",
+        "timeframe": "1D",
+        "date": "2024-06-03",
+        "significance": "intermediate"
+      },
+      {
+        "price": 69987.54,
+        "type": "swing_high",
+        "timeframe": "1D",
+        "date": "2024-07-29",
+        "significance": "major"
+      },
+      {
+        "price": 68372.91,
+        "type": "swing_high",
+        "timeframe": "1D",
+        "date": "2024-07-21",
+        "significance": "intermediate"
+      },
+      {
+        "price": 66894.84,
+        "type": "swing_high",
+        "timeframe": "1D",
+        "date": "2024-06-16",
+        "significance": "minor"
+      }
+    ],
+    "swing_lows": [
+      {
+        "price": 58601.7,
+        "type": "swing_low",
+        "timeframe": "3M",
+        "date": "2024-Q2",
+        "significance": "intermediate"
+      },
+      {
+        "price": 15479.0,
+        "type": "swing_low",
+        "timeframe": "3M",
+        "date": "2022-Q4",
+        "significance": "major"
+      },
+      {
+        "price": 28893.0,
+        "type": "swing_low",
+        "timeframe": "3M",
+        "date": "2021-Q2",
+        "significance": "intermediate"
+      },
+      {
+        "price": 58601.7,
+        "type": "swing_low",
+        "timeframe": "1M",
+        "date": "2024-07",
+        "significance": "major"
+      },
+      {
+        "price": 60775.0,
+        "type": "swing_low",
+        "timeframe": "1M",
+        "date": "2024-05",
+        "significance": "intermediate"
+      },
+      {
+        "price": 24930.0,
+        "type": "swing_low",
+        "timeframe": "1M",
+        "date": "2023-09",
+        "significance": "intermediate"
+      },
+      {
+        "price": 15599.05,
+        "type": "swing_low",
+        "timeframe": "1M",
+        "date": "2022-11",
+        "significance": "major"
+      },
+      {
+        "price": 53717.38,
+        "type": "swing_low",
+        "timeframe": "1W",
+        "date": "2024-07-01",
+        "significance": "major"
+      },
+      {
+        "price": 60208.78,
+        "type": "swing_low",
+        "timeframe": "1W",
+        "date": "2024-05-06",
+        "significance": "intermediate"
+      },
+      {
+        "price": 60704.93,
+        "type": "swing_low",
+        "timeframe": "1W",
+        "date": "2024-07-15",
+        "significance": "minor"
+      },
+      {
+        "price": 60919.11,
+        "type": "swing_low",
+        "timeframe": "1W",
+        "date": "2024-04-15",
+        "significance": "intermediate"
+      },
+      {
+        "price": 38521.89,
+        "type": "swing_low",
+        "timeframe": "1W",
+        "date": "2024-01-22",
+        "significance": "intermediate"
+      },
+      {
+        "price": 34083.31,
+        "type": "swing_low",
+        "timeframe": "1W",
+        "date": "2023-10-30",
+        "significance": "minor"
+      },
+      {
+        "price": 53717.38,
+        "type": "swing_low",
+        "timeframe": "1D",
+        "date": "2024-07-05",
+        "significance": "major"
+      },
+      {
+        "price": 54321.02,
+        "type": "swing_low",
+        "timeframe": "1D",
+        "date": "2024-07-08",
+        "significance": "intermediate"
+      },
+      {
+        "price": 58601.7,
+        "type": "swing_low",
+        "timeframe": "1D",
+        "date": "2024-06-24",
+        "significance": "intermediate"
+      },
+      {
+        "price": 63180.8,
+        "type": "swing_low",
+        "timeframe": "1D",
+        "date": "2024-06-23",
+        "significance": "minor"
+      },
+      {
+        "price": 63473.47,
+        "type": "swing_low",
+        "timeframe": "1D",
+        "date": "2024-07-25",
+        "significance": "intermediate"
+      }
+    ],
+    "fib_levels": [
+      {
+        "price": 51584.0,
+        "type": "fib_level",
+        "ratio": "0.382",
+        "of_move": "15479 to 73750",
+        "direction": "retrace"
+      },
+      {
+        "price": 44614.5,
+        "type": "fib_level",
+        "ratio": "0.5",
+        "of_move": "15479 to 73750",
+        "direction": "retrace"
+      },
+      {
+        "price": 37645.0,
+        "type": "fib_level",
+        "ratio": "0.618",
+        "of_move": "15479 to 73750",
+        "direction": "retrace"
+      },
+      {
+        "price": 94289.0,
+        "type": "fib_level",
+        "ratio": "1.618",
+        "of_move": "15479 to 73750",
+        "direction": "extension"
+      },
+      {
+        "price": 64379.0,
+        "type": "fib_level",
+        "ratio": "0.382",
+        "of_move": "73750\u219258601",
+        "direction": "retrace"
+      },
+      {
+        "price": 66175.85,
+        "type": "fib_level",
+        "ratio": "0.5",
+        "of_move": "73750\u219258601",
+        "direction": "retrace"
+      },
+      {
+        "price": 67972.7,
+        "type": "fib_level",
+        "ratio": "0.618",
+        "of_move": "73750\u219258601",
+        "direction": "retrace"
+      },
+      {
+        "price": 44674.5,
+        "type": "fib_level",
+        "ratio": "0.5",
+        "of_move": "15599\u219273750",
+        "direction": "retrace"
+      },
+      {
+        "price": 64989.0,
+        "type": "fib_level",
+        "ratio": "0.618",
+        "of_move": "71946.46 to 53717.38",
+        "direction": "retrace"
+      },
+      {
+        "price": 62831.9,
+        "type": "fib_level",
+        "ratio": "0.5",
+        "of_move": "71946.46 to 53717.38",
+        "direction": "retrace"
+      },
+      {
+        "price": 60685.0,
+        "type": "fib_level",
+        "ratio": "0.382",
+        "of_move": "71946.46 to 53717.38",
+        "direction": "retrace"
+      },
+      {
+        "price": 68050.0,
+        "type": "fib_level",
+        "ratio": "0.786",
+        "of_move": "71946.46 to 53717.38",
+        "direction": "retrace"
+      },
+      {
+        "price": 82184.0,
+        "type": "fib_level",
+        "ratio": "1.618",
+        "of_move": "53717.38 impulse basis (Minor 1 = 44705-24930)",
+        "direction": "extension"
+      },
+      {
+        "price": 63771.0,
+        "type": "fib_level",
+        "ratio": "0.382",
+        "of_move": "53717.38\u219269987.54 Minor-1 of Int-(5)",
+        "direction": "retrace"
+      },
+      {
+        "price": 61852.0,
+        "type": "fib_level",
+        "ratio": "0.5",
+        "of_move": "53717.38\u219269987.54 Minor-1 of Int-(5)",
+        "direction": "retrace"
+      },
+      {
+        "price": 59932.0,
+        "type": "fib_level",
+        "ratio": "0.618",
+        "of_move": "53717.38\u219269987.54 Minor-1 of Int-(5)",
+        "direction": "retrace"
+      },
+      {
+        "price": 58527.0,
+        "type": "fib_level",
+        "ratio": "0.786",
+        "of_move": "53717.38\u219269987.54 Minor-1 of Int-(5)",
+        "direction": "retrace"
+      }
+    ],
+    "consolidation_ranges": [
+      {
+        "price_low": 58601.7,
+        "price_high": 73750.07,
+        "type": "consolidation_range",
+        "timeframe": "3M",
+        "start_date": "2024-Q1",
+        "end_date": "2024-Q3",
+        "bars": 3
+      },
+      {
+        "price_low": 58601.7,
+        "price_high": 71979.0,
+        "type": "consolidation_range",
+        "timeframe": "1M",
+        "start_date": "2024-03",
+        "end_date": "2024-07",
+        "bars": 5
+      },
+      {
+        "price_low": 56555.29,
+        "price_high": 71727.69,
+        "type": "consolidation_range",
+        "timeframe": "1W",
+        "start_date": "2024-03-18",
+        "end_date": "2024-07-29",
+        "bars": 20
+      },
+      {
+        "price_low": 63180.8,
+        "price_high": 66894.84,
+        "type": "consolidation_range",
+        "timeframe": "1D",
+        "start_date": "2024-06-14",
+        "end_date": "2024-06-23",
+        "bars": 10
+      }
+    ],
+    "equal_highs": [
+      {
+        "price": 71800.0,
+        "type": "equal_highs",
+        "timeframe": "1W",
+        "count": 2,
+        "description": "2024-03-25 71727.69 vs 2024-05-20 71946.46 \u2014 double top signature"
+      },
+      {
+        "price": 71047.41,
+        "type": "equal_highs",
+        "timeframe": "1D",
+        "count": 2,
+        "description": "2024-06-04 71047.41 and 2024-06-05 area near-equal with 06-07 71907 upper wick"
+      }
+    ],
+    "equal_lows": [
+      {
+        "price": 53717.38,
+        "type": "equal_lows",
+        "timeframe": "1D",
+        "count": 1,
+        "description": "Solitary capitulation low but double-bottom feel with 54321 on 07-08"
+      }
+    ]
+  },
+  "market_structure_read": {
+    "dominant_frameworks_used": [
+      "Elliott Wave",
+      "Fibonacci Retracement",
+      "Fibonacci Extension",
+      "Volume Analysis",
+      "FVG",
+      "Market Structure"
+    ],
+    "highest_tf_wave_read": "The 3M chart of BTCUSD covers the full post-2020 macro sequence in 16 quarterly bars. Q4-2020 (open 10795, close 29001) launched the Cycle-degree impulse from the March-2020 ~3800 low. Q1-2021 topped at 61683 (Primary 1 peak), Q2-2021 flushed to 28893 low as Primary 2, Q3-2021 rallied to 52920, and Q4-2021 printed the orthodox high at 68789 in November \u2014 completing Primary 5 / Cycle wave I. The 2022 bear market unfolded as a clean Primary A-B-C zigzag: Q1-Q2 2022 collapsed with Q2-2022 close near 19923 (A), Q3-2022 bounced (B) to 24276, and Q4-2022 completed C at the 15479 low (Nov 2022) \u2014 a 77.5% retrace of the entire Cycle I advance. From that low, a new Cycle II or Cycle III impulse has been building: Q1-2023 close 28466, Q2-Q3 2023 consolidated 24800-31800, Q4-2023 broke out to 42265 close, and Q1-2024 printed a new ATH at 73750 (March 2024) before Q2-2024 corrected to a 58601 low. Current Q3-2024 bar trades 64619 mid-range. Volume on Q4-2023 and Q1-2024 breakout bars was the highest of the entire post-2022 sequence, confirming impulsive character. The 73750 print exceeded the 68789 prior ATH by 7.2%, ruling out a truncated pattern and confirming the post-2022 advance is a completed 5-wave Primary structure OR is still mid-impulse at higher degree. Current price sits in a Primary 4-style correction zone, with 58601 as the key structural low that must hold for the bullish continuation count.\n\nThe 1M BTCUSD chart (Aug-2022 through Jul-2024, 24 bars) resolves the internal Intermediate-degree sub-structure of what the 3M tier labels Primary 1-2-3-4 of Cycle III. The Nov-2022 monthly bar prints the terminal capitulation low at 15599.05 (not the 3M's 15479 quarterly close-derived figure \u2014 the actual monthly low is 15599, volume 1.22T, the highest bear-phase bar). Intermediate (1) unfolds Nov-2022\u2192Apr-2023: 15599\u219231005, with Mar-2023's breakout bar (close 28478, volume 883B) marking Minor 3 of Int-(1). Intermediate (2) is a shallow flat Apr\u2192Sep-2023: 31005\u219224930, only 0.394 retrace \u2014 flag for alternation. Intermediate (3) Sep-2023\u2192Mar-2024: 24930\u219273750.07, an extended wave measuring 48820 pts = 3.17\u00d7 Int-(1)'s 15406 pts (textbook 2.618-3.236 extension). The Oct-2023 breakout bar (close 34667, volume 654B) and Feb-2024 (close 61199, volume 782B) confirm W3 personality. Intermediate (4) Mar\u2192Jul-2024: 73750\u219258601.70 (Jul low), a 0.31 retrace of Int-(3) \u2014 shallow, sideways, complex enough to satisfy alternation with Int-(2)'s sharp flat. The Jun-2024 bar (58601 low, 522B volume \u2014 declining vs W3 bars) reads as terminal C of the W4 correction. Current Jul-2024 close 64619.25 has reclaimed the 0.382 retrace of 73750\u219258601 (64379) \u2014 a first structural sign W4 is complete and Intermediate (5) is initiating. Confirmation is a monthly close above 66454 (0.618 of the same range). Cross-TF coherence with 3M is strong: same Primary 4 low, same targets, but 1M reveals the Int-(4) sub-structure was a running flat / triangle rather than a simple zigzag \u2014 volume compression May-Jul-2024 (average 480B vs W3's 700B+) supports triangulation.",
+    "mid_tf_wave_read": "The 1W chart (Oct-2023 through Jul-2024, 40 bars) resolves the Minor-degree sub-structure inside the higher-timeframe Intermediate count. Int-(3) up from the Sep-2023 24930 low unfolds as a clean five: Minor 1 tops 2023-12-04 week at 44705.52 (vol 188B), Minor 2 dips to 2024-01-22 low 38521.89 (0.47 retrace, valid sharp 2), Minor 3 extends to 2024-03-11 high 73750.07 on the highest volume bar of the entire visible sequence (405.9B \u2014 textbook W3 personality), Minor 4 triangulates 2024-03-18\u21922024-04-29 range 56555-71727, and Minor 5 truncates back into 2024-03-25 high territory around 71946.46 on 2024-05-20 (vol 225.7B, notably lighter than the Mar-11 print \u2014 bearish momentum divergence supporting completion). The Int-(4) correction from that 71946 secondary/orthodox high resolves on 1W as a Minor A-B-C zigzag: Minor A = 71946\u219260208.78 (2024-05-06 week, vol 161.6B), Minor B = 60208\u219268372.91 (2024-07-15 week rebound, 0.69 retrace), Minor C = 68372\u219253717.38 (2024-07-01 wick low, vol 213.1B \u2014 capitulation). Critically the weekly Int-(4) low is 53717.38, NOT the 58601.7 monthly close referenced in the higher-TF running scenarios; the wick pierced the FVG at 52945-59323 (formed 2024-02-19/2024-03-04) without filling it. The subsequent rally to current 64619.25 has already reclaimed the 0.618 retrace of the 71946\u219253717 leg (64989 \u2014 essentially at price), and volume on the 2024-07-15 bar (222.2B) is expansion-quality, consistent with early Int-(5). This refines the invalidation of the primary bull count to the exact weekly Minor-C low 53717.38, tightening the structural stop by ~5000 pts vs the 1M read. All EW rules hold: Minor 3 longest, Minor 4 above Minor 1 top, Minor 2 above origin.\n\nThe 1D chart (2024-06-02 \u2192 2024-07-31, 60 bars) resolves the Minute-degree sub-structure of the very move the 1W treated as a single Minor-C leg and the just-launched Int-(5). Working backwards from the 2024-07-05 wick low at 53717.38 (day range 57497\u219253717, close 56662, volume 55.4B \u2014 highest single-day volume of the entire window and a textbook selling-climax bar), the descent from 2024-05-20 71946 into 53717 subdivides cleanly at daily scale: an internal a-b-c with the b-bounce printing 2024-06-07 at 71907.85 (volume 36.2B \u2014 B-wave truncation signature, failing 39pts below the Minor-5 top), then a five-legged decline into 07-05 with two waterfall bars on 2024-06-24 (58601.70 low, vol 43.1B, gap-down) and 2024-07-04\u219207-05 (56777.80 \u2192 53717.38, combined vol 96.6B). This ratifies the 1W read of Minor-C completion at 53717.38 with capitulation personality rather than trend continuation.\n\nAbove 53717 the daily prints a clean five-wave Minute impulse: Minute-i 53717\u219258472 (Jul-06, +4755), Minute-ii 58472\u219254321 (Jul-08 low, 0.87 retrace \u2014 deep but valid), Minute-iii 54321\u219268372.91 (Jul-21, +14051 = 2.96\u00d7 i, textbook extended 3rd with the highest post-low volume bar on 2024-07-15 breakout close 64870, vol 38.1B), Minute-iv 68372\u219263473.47 (Jul-25 low, 0.35 retrace of iii \u2014 alternation with deep ii), Minute-v 63473\u219269987.54 (Jul-29 high, +6514, 1.37\u00d7 i, no truncation vs iii at 68372). The current pullback from 69987 to 64619.25 close (vol 31.3B on 07-31, expanding) is the opening leg of Minor-2 of Int-(5). Fib retrace of the completed Minor-1 (53717\u219269987 = 16270): 0.382 = 63771 (nearly touched at 07-31 low 64532), 0.5 = 61852, 0.618 = 59932. The 63180-64500 zone is thus the first live buy shelf; deeper pullback into 60208 (prior 1W Minor-A low, now inverse structure) invalidates a shallow Minor-2 and would open Scenario B's expanded-flat re-read. Daily volume trend from Jul-08 through Jul-29 rose from ~24B to ~35B average \u2014 impulsive expansion consistent with Int-(5) initiation, structurally hostile to Scenario B's Minor-X interpretation which requires drying volume."
+  },
+  "narratives": {
+    "3M": "The 3M chart of BTCUSD covers the full post-2020 macro sequence in 16 quarterly bars. Q4-2020 (open 10795, close 29001) launched the Cycle-degree impulse from the March-2020 ~3800 low. Q1-2021 topped at 61683 (Primary 1 peak), Q2-2021 flushed to 28893 low as Primary 2, Q3-2021 rallied to 52920, and Q4-2021 printed the orthodox high at 68789 in November \u2014 completing Primary 5 / Cycle wave I. The 2022 bear market unfolded as a clean Primary A-B-C zigzag: Q1-Q2 2022 collapsed with Q2-2022 close near 19923 (A), Q3-2022 bounced (B) to 24276, and Q4-2022 completed C at the 15479 low (Nov 2022) \u2014 a 77.5% retrace of the entire Cycle I advance. From that low, a new Cycle II or Cycle III impulse has been building: Q1-2023 close 28466, Q2-Q3 2023 consolidated 24800-31800, Q4-2023 broke out to 42265 close, and Q1-2024 printed a new ATH at 73750 (March 2024) before Q2-2024 corrected to a 58601 low. Current Q3-2024 bar trades 64619 mid-range. Volume on Q4-2023 and Q1-2024 breakout bars was the highest of the entire post-2022 sequence, confirming impulsive character. The 73750 print exceeded the 68789 prior ATH by 7.2%, ruling out a truncated pattern and confirming the post-2022 advance is a completed 5-wave Primary structure OR is still mid-impulse at higher degree. Current price sits in a Primary 4-style correction zone, with 58601 as the key structural low that must hold for the bullish continuation count.",
+    "1M": "The 1M BTCUSD chart (Aug-2022 through Jul-2024, 24 bars) resolves the internal Intermediate-degree sub-structure of what the 3M tier labels Primary 1-2-3-4 of Cycle III. The Nov-2022 monthly bar prints the terminal capitulation low at 15599.05 (not the 3M's 15479 quarterly close-derived figure \u2014 the actual monthly low is 15599, volume 1.22T, the highest bear-phase bar). Intermediate (1) unfolds Nov-2022\u2192Apr-2023: 15599\u219231005, with Mar-2023's breakout bar (close 28478, volume 883B) marking Minor 3 of Int-(1). Intermediate (2) is a shallow flat Apr\u2192Sep-2023: 31005\u219224930, only 0.394 retrace \u2014 flag for alternation. Intermediate (3) Sep-2023\u2192Mar-2024: 24930\u219273750.07, an extended wave measuring 48820 pts = 3.17\u00d7 Int-(1)'s 15406 pts (textbook 2.618-3.236 extension). The Oct-2023 breakout bar (close 34667, volume 654B) and Feb-2024 (close 61199, volume 782B) confirm W3 personality. Intermediate (4) Mar\u2192Jul-2024: 73750\u219258601.70 (Jul low), a 0.31 retrace of Int-(3) \u2014 shallow, sideways, complex enough to satisfy alternation with Int-(2)'s sharp flat. The Jun-2024 bar (58601 low, 522B volume \u2014 declining vs W3 bars) reads as terminal C of the W4 correction. Current Jul-2024 close 64619.25 has reclaimed the 0.382 retrace of 73750\u219258601 (64379) \u2014 a first structural sign W4 is complete and Intermediate (5) is initiating. Confirmation is a monthly close above 66454 (0.618 of the same range). Cross-TF coherence with 3M is strong: same Primary 4 low, same targets, but 1M reveals the Int-(4) sub-structure was a running flat / triangle rather than a simple zigzag \u2014 volume compression May-Jul-2024 (average 480B vs W3's 700B+) supports triangulation.",
+    "1W": "The 1W chart (Oct-2023 through Jul-2024, 40 bars) resolves the Minor-degree sub-structure inside the higher-timeframe Intermediate count. Int-(3) up from the Sep-2023 24930 low unfolds as a clean five: Minor 1 tops 2023-12-04 week at 44705.52 (vol 188B), Minor 2 dips to 2024-01-22 low 38521.89 (0.47 retrace, valid sharp 2), Minor 3 extends to 2024-03-11 high 73750.07 on the highest volume bar of the entire visible sequence (405.9B \u2014 textbook W3 personality), Minor 4 triangulates 2024-03-18\u21922024-04-29 range 56555-71727, and Minor 5 truncates back into 2024-03-25 high territory around 71946.46 on 2024-05-20 (vol 225.7B, notably lighter than the Mar-11 print \u2014 bearish momentum divergence supporting completion). The Int-(4) correction from that 71946 secondary/orthodox high resolves on 1W as a Minor A-B-C zigzag: Minor A = 71946\u219260208.78 (2024-05-06 week, vol 161.6B), Minor B = 60208\u219268372.91 (2024-07-15 week rebound, 0.69 retrace), Minor C = 68372\u219253717.38 (2024-07-01 wick low, vol 213.1B \u2014 capitulation). Critically the weekly Int-(4) low is 53717.38, NOT the 58601.7 monthly close referenced in the higher-TF running scenarios; the wick pierced the FVG at 52945-59323 (formed 2024-02-19/2024-03-04) without filling it. The subsequent rally to current 64619.25 has already reclaimed the 0.618 retrace of the 71946\u219253717 leg (64989 \u2014 essentially at price), and volume on the 2024-07-15 bar (222.2B) is expansion-quality, consistent with early Int-(5). This refines the invalidation of the primary bull count to the exact weekly Minor-C low 53717.38, tightening the structural stop by ~5000 pts vs the 1M read. All EW rules hold: Minor 3 longest, Minor 4 above Minor 1 top, Minor 2 above origin.",
+    "1D": "The 1D chart (2024-06-02 \u2192 2024-07-31, 60 bars) resolves the Minute-degree sub-structure of the very move the 1W treated as a single Minor-C leg and the just-launched Int-(5). Working backwards from the 2024-07-05 wick low at 53717.38 (day range 57497\u219253717, close 56662, volume 55.4B \u2014 highest single-day volume of the entire window and a textbook selling-climax bar), the descent from 2024-05-20 71946 into 53717 subdivides cleanly at daily scale: an internal a-b-c with the b-bounce printing 2024-06-07 at 71907.85 (volume 36.2B \u2014 B-wave truncation signature, failing 39pts below the Minor-5 top), then a five-legged decline into 07-05 with two waterfall bars on 2024-06-24 (58601.70 low, vol 43.1B, gap-down) and 2024-07-04\u219207-05 (56777.80 \u2192 53717.38, combined vol 96.6B). This ratifies the 1W read of Minor-C completion at 53717.38 with capitulation personality rather than trend continuation.\n\nAbove 53717 the daily prints a clean five-wave Minute impulse: Minute-i 53717\u219258472 (Jul-06, +4755), Minute-ii 58472\u219254321 (Jul-08 low, 0.87 retrace \u2014 deep but valid), Minute-iii 54321\u219268372.91 (Jul-21, +14051 = 2.96\u00d7 i, textbook extended 3rd with the highest post-low volume bar on 2024-07-15 breakout close 64870, vol 38.1B), Minute-iv 68372\u219263473.47 (Jul-25 low, 0.35 retrace of iii \u2014 alternation with deep ii), Minute-v 63473\u219269987.54 (Jul-29 high, +6514, 1.37\u00d7 i, no truncation vs iii at 68372). The current pullback from 69987 to 64619.25 close (vol 31.3B on 07-31, expanding) is the opening leg of Minor-2 of Int-(5). Fib retrace of the completed Minor-1 (53717\u219269987 = 16270): 0.382 = 63771 (nearly touched at 07-31 low 64532), 0.5 = 61852, 0.618 = 59932. The 63180-64500 zone is thus the first live buy shelf; deeper pullback into 60208 (prior 1W Minor-A low, now inverse structure) invalidates a shallow Minor-2 and would open Scenario B's expanded-flat re-read. Daily volume trend from Jul-08 through Jul-29 rose from ~24B to ~35B average \u2014 impulsive expansion consistent with Int-(5) initiation, structurally hostile to Scenario B's Minor-X interpretation which requires drying volume."
+  },
+  "scenarios": [
+    {
+      "scenario_id": "A",
+      "label": "Int-(5) Underway \u2014 Minor-1 Complete at 69987, Minor-2 Buying Shelf 63.2-59.9K, Target 78-84K",
+      "probability_pct": 63,
+      "direction_bias": "BULLISH",
+      "supporting_timeframes": [
+        "3M",
+        "1M",
+        "1W",
+        "1D"
+      ],
+      "frameworks_used": [
+        "Elliott Wave",
+        "Fibonacci Extension",
+        "Fibonacci Retracement",
+        "Volume Analysis",
+        "FVG",
+        "Market Structure"
+      ],
+      "key_levels": {
+        "invalidation": 53717.38,
+        "confirmation": 69987.54
+      },
+      "wave_count": {
+        "wave_position_detail": "1D resolves what 1W called 'early Int-(5)' into an explicit five-wave Minute impulse forming Minor-1 of Int-(5): Minute-i 53717.38 (2024-07-05) \u2192 58472.55 (2024-07-06, +4755); Minute-ii 58472 \u2192 54321.02 (2024-07-08, 0.87 retrace, deep sharp); Minute-iii 54321 \u2192 68372.91 (2024-07-21, +14051 = 2.96\u00d7i \u2014 extended 3, canonical), with vol 38.1B breakout bar 2024-07-15; Minute-iv 68372 \u2192 63473.47 (2024-07-25, 0.35 retrace, sideways-shallow alternating with deep ii); Minute-v 63473 \u2192 69987.54 (2024-07-29, +6514, 1.37\u00d7i, non-truncated vs Minute-iii top). Present pullback 69987 \u2192 64619.25 close (07-31) is Minor-2 of Int-(5) unfolding. Minor-1 length = 16270; retrace zones 0.382=63771 (nearly touched at 07-31 low 64532), 0.5=61852, 0.618=59932, 0.786=58527. Alternation vs 1W Minor-4 triangulation argues for a sharp-simple Minor-2 (zigzag preferred), landing between 63771 and 59932. Int-(5) projections from 53717.38 basis and Minor-2 terminal (assume 61852): Minor-3 at 1.618\u00d7Minor-1 = 61852 + 26325 = 88177; at 1.0\u00d7 = 78122; Int-(5) grand total at 1.0\u00d7Int-1 (from 1M basis 15406) = 69123 (already exceeded \u2014 favors extension); at 1.618\u00d7Int-1 = 78644; at 0.618\u00d7Int-3 = 83888.",
+        "pattern_type": "Impulse",
+        "degree": "Minute",
+        "wave_completion_pct": 22,
+        "fibonacci_targets": [
+          "Minor-2 target 0.382: 69987 - 0.382\u00d716270 = 63771",
+          "Minor-2 target 0.5: 69987 - 8135 = 61852 (preferred zigzag terminal)",
+          "Minor-2 target 0.618: 69987 - 10055 = 59932",
+          "Minor-3 at 1.0\u00d7Minor-1 from 61852: 61852 + 16270 = 78122",
+          "Minor-3 at 1.618\u00d7Minor-1 from 61852: 61852 + 26325 = 88177",
+          "Int-(5) grand 1.618\u00d7Int-1: 53717 + 24927 = 78644",
+          "Int-(5) 0.618\u00d7Int-3 projection: 53717 + 30171 = 83888"
+        ],
+        "ew_rule_violations": "none \u2014 Minute-iii longest, Minute-iv above Minute-i top (54321 > invalid zone, no overlap), sharp-shallow alternation preserved",
+        "wave_pivots": [
+          {
+            "label": "0",
+            "price": 15599.05,
+            "date": "2022-11-01"
+          },
+          {
+            "label": "(3)",
+            "price": 73750.07,
+            "date": "2024-03-11"
+          },
+          {
+            "label": "(4)",
+            "price": 53717.38,
+            "date": "2024-07-05"
+          },
+          {
+            "label": "i",
+            "price": 58472.55,
+            "date": "2024-07-06"
+          },
+          {
+            "label": "ii",
+            "price": 54321.02,
+            "date": "2024-07-08"
+          },
+          {
+            "label": "iii",
+            "price": 68372.91,
+            "date": "2024-07-21"
+          },
+          {
+            "label": "iv",
+            "price": 63473.47,
+            "date": "2024-07-25"
+          },
+          {
+            "label": "v=1",
+            "price": 69987.54,
+            "date": "2024-07-29"
+          },
+          {
+            "label": "2?",
+            "price": 64619.25,
+            "date": "2024-07-31"
+          }
+        ]
+      },
+      "reasoning": "The 1D delivers the cleanest confirmation yet of Scenario A: an unambiguous five-wave Minute impulse launched precisely from the 1W-identified Minor-C low at 53717.38, with textbook internal Fibonacci proportions (Minute-iii 2.96\u00d7 Minute-i, Minute-v 1.37\u00d7 Minute-i, no truncation) and rising volume across the impulse (Jul-08 avg ~24B \u2192 Jul-29 avg ~35B). This volume expansion is structurally hostile to Scenario B's Minor-X read (X-waves show drying volume, not expansion) and to Scenario D's terminal-distribution read. The 2024-07-05 low prints the highest single-day volume of the visible sequence (55.4B) \u2014 this is capitulation, not the middle of a larger correction, tightening my prior conviction that Int-(4) is complete. Degree narrows to Minute because the 1D subdivides what 1W treated as a single 'early Int-(5) rally' into an explicit i-ii-iii-iv-v \u2014 this is the exact subdivision test the degree_rule specifies. Probability lifts +3 to 63% reflecting concrete 1D structural + volume corroboration. The live tactical setup is now sharper than at higher TFs: Minor-2 is underway, and the buy shelf is 63.2K (0.382 + Minute-iv terminal cluster) with primary target 61.85K (0.5 + confluence with 1W Minor-A pivot at 60208 nearby) and hard invalidation at 53717.38. A daily close above 69987.54 before any deeper retrace would signal Minor-2 as a shallow flat (already complete around 63.5K) and accelerate Minor-3 directly. Alternates rejected: (i) that 69987 was itself only Minute-iii with iv/v still pending \u2014 rejected because Minute-v 6514pts already exceeded Minute-i and printed a clean rejection wick with declining momentum; (ii) that the entire 53717 rally is only Minor-B of a still-forming Int-(4) expanded flat \u2014 held live as Scenario B at 20%.",
+      "wave_continuation": {
+        "basis_wave_start_price": 53717.38,
+        "basis_wave_end_price": 69987.54,
+        "projection_origin_price": 61852.0,
+        "extending_probability_pct": 78,
+        "targets": [
+          {
+            "price": 78122.0,
+            "ext_ratio": 1.0
+          },
+          {
+            "price": 88177.0,
+            "ext_ratio": 1.618
+          },
+          {
+            "price": 96448.0,
+            "ext_ratio": 2.126
+          }
+        ],
+        "invalidation_price": 53717.38
+      },
+      "wave_count_history": [
+        {
+          "timeframe": "3M",
+          "wave_position_detail": "From the Q4-2022 Cycle II low at 15479, a five-wave Primary-degree impulse is unfolding as Cycle III. Primary 1 = 15479\u219231814 (Q2-2023 high). Primary 2 = 31814\u219224800 (Q3-2023 low), a 0.44 retrace. Primary 3 = 24800\u219273750 (Q1-2024 ATH), measuring 48950 pts = 3.0\u00d7 Primary 1 (16335 pts) \u2014 textbook extended W3. Primary 4 currently unfolding as shallow flat/zigzag: 73750\u219258601 (Q2-2024 low), 0.31 retrace of W3 \u2014 shallow but valid, respecting the W1 top at 31814. Current Q3-2024 bar at 64619 sits mid-range as W4 completes. Primary 5 projection: W5 = W1 measured from W4 low = 58601 + 16335 = 74936, minimum. Extended W5 at 1.618\u00d7W1 = 58601 + 26430 = 85031. Fib extension of 0-3 from W4: 0.382\u00d748950 + 58601 = 77300; 0.618\u00d7 = 88855.",
+          "pattern_type": "Impulse",
+          "degree": "Primary",
+          "wave_completion_pct": 80,
+          "fibonacci_targets": [
+            "W5 min (=W1): 58601 + (31814-15479) = 74936",
+            "W5 1.618\u00d7W1: 58601 + 26430 = 85031",
+            "0.618 ext of W1-W3 from W4: 58601 + 0.618\u00d748271 = 88437",
+            "W4 retrace of W3 = 0.31 (shallow, bullish for W5 extension)"
+          ],
+          "ew_rule_violations": "none \u2014 W2 (24800) > W1 origin (15479); W4 low (58601) > W1 top (31814); W3 is longest",
+          "wave_pivots": [
+            {
+              "label": "0",
+              "price": 15479.0,
+              "date": "2022-Q4"
+            },
+            {
+              "label": "1",
+              "price": 31814.0,
+              "date": "2023-Q2"
+            },
+            {
+              "label": "2",
+              "price": 24800.0,
+              "date": "2023-Q3"
+            },
+            {
+              "label": "3",
+              "price": 73750.07,
+              "date": "2024-Q1"
+            },
+            {
+              "label": "4",
+              "price": 58601.7,
+              "date": "2024-Q2"
+            }
+          ]
+        },
+        {
+          "timeframe": "1M",
+          "wave_position_detail": "1M sub-structure of the 3M Primary count. Cycle III from Nov-2022 15599.05 low: Intermediate (1) 15599\u219231005 (Apr-2023, +15406 pts), Int (2) 31005\u219224930 (Sep-2023, 0.394 retrace, flat), Int (3) 24930\u219273750.07 (Mar-2024, +48820 pts = 3.17\u00d7 Int-1 \u2014 extended W3), Int (4) 73750\u219258601.70 (Jul-2024, 0.31 retrace of Int-3, complex sideways). The 1M resolution shows Int-(4) as a running flat/triangle terminating Jul-2024, with declining volume (Jun-Jul avg 480B vs Mar 720B) confirming corrective personality. Current Jul-close 64619 already sits above the 0.382 retrace 64379 \u2014 the first bullish structural reclaim. Int (5) projection from 58601: min (=Int-1) = 58601+15406 = 74007; 0.618\u00d7Int-3 from W4 = 58601+30171 = 88772; 1.0\u00d7Int-3 = 58601+48820 = 107421 (only if Int-5 extends, unusual after extended W3).",
+          "pattern_type": "Impulse",
+          "degree": "Intermediate",
+          "wave_completion_pct": 82,
+          "fibonacci_targets": [
+            "Int-(5) min: 58601 + 15406 = 74007",
+            "Int-(5) 1.618\u00d7Int-1: 58601 + 24927 = 83528",
+            "Int-(5) 0.618\u00d7Int-3 projection: 58601 + 30171 = 88772",
+            "0.382 retrace reclaim @ 64379 (already achieved Jul-2024 close 64619)"
+          ],
+          "ew_rule_violations": "none \u2014 Int-(4) low 58601 > Int-(1) top 31005; Int-(3) is longest; Int-(2) > Int-(1) origin",
+          "wave_pivots": [
+            {
+              "label": "0",
+              "price": 15599.05,
+              "date": "2022-11"
+            },
+            {
+              "label": "1",
+              "price": 31005.0,
+              "date": "2023-04"
+            },
+            {
+              "label": "2",
+              "price": 24930.0,
+              "date": "2023-09"
+            },
+            {
+              "label": "3",
+              "price": 73750.07,
+              "date": "2024-03"
+            },
+            {
+              "label": "4",
+              "price": 58601.7,
+              "date": "2024-07"
+            }
+          ]
+        },
+        {
+          "timeframe": "1W",
+          "wave_position_detail": "1W refines the Intermediate count with Minor-degree resolution. Int-(3) 24930\u219273750.07 subdivides as: Minor 1 = 24930\u219244705.52 (2023-12-04, +19775), Minor 2 = 44705\u219238521.89 (2024-01-22, 0.31 retrace, running flat), Minor 3 = 38521\u219273750.07 (2024-03-11, +35228 = 1.78\u00d7 Minor 1, vol 405.9B \u2014 highest bar of sequence), Minor 4 = 73750\u219256555.29 triangulation (2024-03-18\u21922024-04-29), Minor 5 = 56555\u219271946.46 (2024-05-20, truncated below Minor 3 top \u2014 bearish momentum divergence, textbook 5th-wave failure). Int-(4) then unfolds as Minor A-B-C zigzag: A = 71946\u219260208.78 (2024-05-06), B = 60208\u219268372.91 (2024-07-15, 0.69 retrace), C = 68372\u219253717.38 (2024-07-01 wick low, vol 213B). C/A ratio = 14655/11737 = 1.25 \u2014 canonical zigzag. Int-(4) retraces 0.32 of Int-(3), FVG at 52945-59323 partially filled. Current 64619.25 sits at 0.618 retrace of 71946\u219253717 leg (64989) \u2014 first structural reclaim of C-leg midpoint. Int-(5) projections from 53717.38: min (=Int-1 length 15406) = 69123; 1.0\u00d7Int-1 measured from Int-4 low with 1M pivot = alt 74007; 1.618\u00d7Int-1 = 82650; 0.618\u00d7Int-3 = 83907.",
+          "pattern_type": "Impulse",
+          "degree": "Minor",
+          "wave_completion_pct": 15,
+          "fibonacci_targets": [
+            "Int-(5) min (=Int-1 from weekly Int-4 low): 53717 + 15406 = 69123",
+            "Int-(5) 1.0\u00d7Int-1 from 1M-referenced 58601: 74007",
+            "Int-(5) 1.618\u00d7Int-1: 53717 + 24927 = 78644",
+            "Int-(5) 0.618\u00d7Int-3: 53717 + 30171 = 83888",
+            "0.618 retrace of Int-4 (already reclaimed): 64989"
+          ],
+          "ew_rule_violations": "none \u2014 Int-(4) low 53717 > Int-(1) top 31005; Minor 3 longest within Int-(3); Minor 5 truncation permitted",
+          "wave_pivots": [
+            {
+              "label": "0",
+              "price": 15599.05,
+              "date": "2022-11-01"
+            },
+            {
+              "label": "(1)",
+              "price": 31005.0,
+              "date": "2023-04-01"
+            },
+            {
+              "label": "(2)",
+              "price": 24930.0,
+              "date": "2023-09-01"
+            },
+            {
+              "label": "1",
+              "price": 44705.52,
+              "date": "2023-12-04"
+            },
+            {
+              "label": "2",
+              "price": 38521.89,
+              "date": "2024-01-22"
+            },
+            {
+              "label": "3",
+              "price": 73750.07,
+              "date": "2024-03-11"
+            },
+            {
+              "label": "4",
+              "price": 56555.29,
+              "date": "2024-04-29"
+            },
+            {
+              "label": "5=(3)",
+              "price": 71946.46,
+              "date": "2024-05-20"
+            },
+            {
+              "label": "A",
+              "price": 60208.78,
+              "date": "2024-05-06"
+            },
+            {
+              "label": "B",
+              "price": 68372.91,
+              "date": "2024-07-15"
+            },
+            {
+              "label": "C=(4)",
+              "price": 53717.38,
+              "date": "2024-07-01"
+            }
+          ]
+        },
+        {
+          "timeframe": "1D",
+          "wave_position_detail": "1D resolves what 1W called 'early Int-(5)' into an explicit five-wave Minute impulse forming Minor-1 of Int-(5): Minute-i 53717.38 (2024-07-05) \u2192 58472.55 (2024-07-06, +4755); Minute-ii 58472 \u2192 54321.02 (2024-07-08, 0.87 retrace, deep sharp); Minute-iii 54321 \u2192 68372.91 (2024-07-21, +14051 = 2.96\u00d7i \u2014 extended 3, canonical), with vol 38.1B breakout bar 2024-07-15; Minute-iv 68372 \u2192 63473.47 (2024-07-25, 0.35 retrace, sideways-shallow alternating with deep ii); Minute-v 63473 \u2192 69987.54 (2024-07-29, +6514, 1.37\u00d7i, non-truncated vs Minute-iii top). Present pullback 69987 \u2192 64619.25 close (07-31) is Minor-2 of Int-(5) unfolding. Minor-1 length = 16270; retrace zones 0.382=63771 (nearly touched at 07-31 low 64532), 0.5=61852, 0.618=59932, 0.786=58527. Alternation vs 1W Minor-4 triangulation argues for a sharp-simple Minor-2 (zigzag preferred), landing between 63771 and 59932. Int-(5) projections from 53717.38 basis and Minor-2 terminal (assume 61852): Minor-3 at 1.618\u00d7Minor-1 = 61852 + 26325 = 88177; at 1.0\u00d7 = 78122; Int-(5) grand total at 1.0\u00d7Int-1 (from 1M basis 15406) = 69123 (already exceeded \u2014 favors extension); at 1.618\u00d7Int-1 = 78644; at 0.618\u00d7Int-3 = 83888.",
+          "pattern_type": "Impulse",
+          "degree": "Minute",
+          "wave_completion_pct": 22,
+          "fibonacci_targets": [
+            "Minor-2 target 0.382: 69987 - 0.382\u00d716270 = 63771",
+            "Minor-2 target 0.5: 69987 - 8135 = 61852 (preferred zigzag terminal)",
+            "Minor-2 target 0.618: 69987 - 10055 = 59932",
+            "Minor-3 at 1.0\u00d7Minor-1 from 61852: 61852 + 16270 = 78122",
+            "Minor-3 at 1.618\u00d7Minor-1 from 61852: 61852 + 26325 = 88177",
+            "Int-(5) grand 1.618\u00d7Int-1: 53717 + 24927 = 78644",
+            "Int-(5) 0.618\u00d7Int-3 projection: 53717 + 30171 = 83888"
+          ],
+          "ew_rule_violations": "none \u2014 Minute-iii longest, Minute-iv above Minute-i top (54321 > invalid zone, no overlap), sharp-shallow alternation preserved",
+          "wave_pivots": [
+            {
+              "label": "0",
+              "price": 15599.05,
+              "date": "2022-11-01"
+            },
+            {
+              "label": "(3)",
+              "price": 73750.07,
+              "date": "2024-03-11"
+            },
+            {
+              "label": "(4)",
+              "price": 53717.38,
+              "date": "2024-07-05"
+            },
+            {
+              "label": "i",
+              "price": 58472.55,
+              "date": "2024-07-06"
+            },
+            {
+              "label": "ii",
+              "price": 54321.02,
+              "date": "2024-07-08"
+            },
+            {
+              "label": "iii",
+              "price": 68372.91,
+              "date": "2024-07-21"
+            },
+            {
+              "label": "iv",
+              "price": 63473.47,
+              "date": "2024-07-25"
+            },
+            {
+              "label": "v=1",
+              "price": 69987.54,
+              "date": "2024-07-29"
+            },
+            {
+              "label": "2?",
+              "price": 64619.25,
+              "date": "2024-07-31"
+            }
+          ]
+        }
+      ],
+      "last_refined_timeframe": "1D",
+      "timeframes_since_refined": 0
+    },
+    {
+      "scenario_id": "B",
+      "label": "Int-(4) Still Extending \u2014 Rally is Minor-X to 66-68K Supply, Y-Wave Target 49-45K",
+      "probability_pct": 20,
+      "direction_bias": "BEARISH",
+      "supporting_timeframes": [
+        "3M",
+        "1M",
+        "1W",
+        "1D"
+      ],
+      "frameworks_used": [
+        "Elliott Wave",
+        "Fibonacci Retracement",
+        "Volume Analysis",
+        "FVG"
+      ],
+      "key_levels": {
+        "invalidation": 73750.07,
+        "confirmation": 53717.38
+      },
+      "wave_count": {
+        "wave_position_detail": "Same overall Int-(4) WXY frame. Under this read the 1D-visible five-wave rally 53717\u219269987 is not Minor-1 of Int-(5) but is Minor-X of a Minor W-X-Y double-three (or Minor-B of a running expanded flat), and the internal 5-count is either a leading diagonal masquerading as an impulse or a 3-3-5 zigzag substructure of X. Key tension: X-waves are corrective and typically show drying volume, whereas the 1D rally showed rising volume (24B\u219235B) \u2014 this is the strongest single argument against Scenario B and forces a probability trim. However, Minor-X terminated (or nearly so) at 69987.54 sits at 0.891 retrace of the 71946\u219253717 W-leg (0.786 = 68042, exceeded) \u2014 an unusually deep X but still within double-three tolerance. If 07-29 was the X-terminal, the incipient Minor-Y down should target the FVG at 52945-59323, the 1W FVG at 42265-48969, and the 0.5 macro retrace 44675. Minor-Y = Minor-W length = 69987 - 18229 = 51758; alt Y = 0.618\u00d7W = 69987 - 11265 = 58722 (shallower stop).",
+        "pattern_type": "WXY",
+        "degree": "Minor",
+        "wave_completion_pct": 60,
+        "fibonacci_targets": [
+          "Minor-Y = 1.0\u00d7Minor-W length: 69987 - 18229 = 51758",
+          "Minor-Y = 1.318\u00d7W: 69987 - 24026 = 45961",
+          "0.5 retrace of macro 15599\u219273750: 44675",
+          "1W FVG fill 42265-48969",
+          "0.618\u00d7W (shallow): 69987 - 11265 = 58722"
+        ],
+        "ew_rule_violations": "Minor-X retrace of 0.89 is on the extreme boundary \u2014 a stricter reading would already prefer the impulse interpretation",
+        "wave_pivots": [
+          {
+            "label": "0",
+            "price": 15599.05,
+            "date": "2022-11-01"
+          },
+          {
+            "label": "(3)",
+            "price": 73750.07,
+            "date": "2024-03-11"
+          },
+          {
+            "label": "W",
+            "price": 53717.38,
+            "date": "2024-07-05"
+          },
+          {
+            "label": "X",
+            "price": 69987.54,
+            "date": "2024-07-29"
+          }
+        ]
+      },
+      "reasoning": "The 1D materially weakens Scenario B rather than strengthens it. Three specific pieces of daily evidence pull weight down (-2 from 22% \u2192 20%): (1) volume expansion across the 53717\u219269987 rally is impulsive, not corrective \u2014 Jul-15 breakout bar 38.1B, Jul-29 top vol 40.8B, both well above the Jun 25-Jul 08 corrective average of ~24B; (2) the 5-count is proportionally clean (Minute-iii = 2.96\u00d7i, non-truncated Minute-v) rather than the 3-3-5 or 3-3-3-3-3 patterns X-waves typically show; (3) Minor-X retracing 0.89 of Minor-W is on the outer edge of tolerance \u2014 deep enough to prefer the impulse read on Occam's razor alone. What keeps this scenario alive at 20% is: the unfilled bullish FVG at 52945-59323 remains a structural magnet, the double-supply cluster 68372-71047 still caps the whole 1D rally, and confirmation would come cleanly on a daily close below 63180.80 followed by 60208 (breaks the Minute-iv terminal and the 1W Minor-A pivot, structurally invalidating any Int-(5) impulse read). Hard invalidation is 73750.07 close above \u2014 that print terminates B and forces mass reallocation to A. Alternates within B considered: X could be still forming and target 70600-71047 supply retest \u2014 this is minor variation, folded into the wave_continuation extending probability.",
+      "wave_count_history": [
+        {
+          "timeframe": "3M",
+          "wave_position_detail": "Same overall Primary impulse from 15479, but Primary 4 is still developing as a complex correction \u2014 likely a running triangle or expanded flat rather than the shallow flat of Scenario A. Under this read, Q2-2024 low at 58601 was only wave-A of Primary 4; current Q3-2024 rally to 64619 is wave-B (bearish B, three-wave); wave-C of Primary 4 targets the 0.382-0.5 retrace of the 15479\u219273750 advance = 51584-44614, aligning with the Q4-2023 breakout base at 42265. This gives proper alternation with Primary 2 (which was sharp and shallow, 44% zigzag) \u2014 here Primary 4 is deep and complex, satisfying the alternation guideline more strictly than Scenario A's shallow read.",
+          "pattern_type": "Expanded Flat",
+          "degree": "Primary",
+          "wave_completion_pct": 55,
+          "fibonacci_targets": [
+            "0.382 retrace of 15479\u219273750 = 73750 - 0.382\u00d758271 = 51584",
+            "0.5 retrace = 44614",
+            "Q4-2023 breakout base retest: 42265",
+            "wave-C of expanded flat = wave-A length from B top: 64619 - (73750-58601) = 49470"
+          ],
+          "ew_rule_violations": "none \u2014 W4 low would not enter W1 territory (31814) provided low holds above 32K",
+          "wave_pivots": [
+            {
+              "label": "0",
+              "price": 15479.0,
+              "date": "2022-Q4"
+            },
+            {
+              "label": "1",
+              "price": 31814.0,
+              "date": "2023-Q2"
+            },
+            {
+              "label": "2",
+              "price": 24800.0,
+              "date": "2023-Q3"
+            },
+            {
+              "label": "3",
+              "price": 73750.07,
+              "date": "2024-Q1"
+            },
+            {
+              "label": "A",
+              "price": 58601.7,
+              "date": "2024-Q2"
+            },
+            {
+              "label": "B",
+              "price": 64619.25,
+              "date": "2024-Q3"
+            }
+          ]
+        },
+        {
+          "timeframe": "1M",
+          "wave_position_detail": "Same 1M Intermediate sub-structure through Int-(3) top at 73750 as Scenario A, but Int-(4) is not complete. Reading Mar-Jul-2024 as A-B of an expanded flat: 73750\u219258601 = Minor A (Mar-Jul), current 58601\u219264619+ = Minor B (still developing), pending Minor C targets the 0.382-0.5 retrace of 15599\u219273750 = 51584-44675, aligning with the Jan-2024 pre-breakout base at 42265-48969 (the unfilled bullish FVG). Volume in May-Jul-2024 average 480B is consistent with mid-correction B-wave dryness, not terminal accumulation. Provides fuller alternation with Int-(2)'s sharp flat: Int-(4) becomes deep and time-consuming (potentially 5-6 months of complex correction).",
+          "pattern_type": "Expanded Flat",
+          "degree": "Intermediate",
+          "wave_completion_pct": 55,
+          "fibonacci_targets": [
+            "Minor B typical top: 0.618 of A = 58601 + 0.618\u00d715149 = 67963",
+            "0.382 retrace of Int-(0\u21923): 51584",
+            "0.5 retrace: 44675",
+            "Jan-2024 FVG fill zone: 42265-48969"
+          ],
+          "ew_rule_violations": "none \u2014 Int-(4) terminal low would remain above Int-(1) top 31005 if it holds >32K",
+          "wave_pivots": [
+            {
+              "label": "0",
+              "price": 15599.05,
+              "date": "2022-11"
+            },
+            {
+              "label": "1",
+              "price": 31005.0,
+              "date": "2023-04"
+            },
+            {
+              "label": "2",
+              "price": 24930.0,
+              "date": "2023-09"
+            },
+            {
+              "label": "3",
+              "price": 73750.07,
+              "date": "2024-03"
+            },
+            {
+              "label": "A",
+              "price": 58601.7,
+              "date": "2024-07"
+            },
+            {
+              "label": "B",
+              "price": 64619.25,
+              "date": "2024-07"
+            }
+          ]
+        },
+        {
+          "timeframe": "1W",
+          "wave_position_detail": "Same Minor sub-structure through Int-(3) top at 73750/Minor-5 truncation at 71946 as Scenario A, but the completed zigzag 71946\u219253717 is only Minor W of a larger W-X-Y double-three or Minor A of a running expanded flat at Int-degree. The current 53717\u219264619 rally is Minor X (or B) targeting the 66878-68372 supply zone (0.786-0.82 retrace of the W-leg = 68042). Pending Minor Y (or C) then targets the FVG fill at 52945 and continues to the 0.5 retrace of the 15599\u219273750 macro advance = 44675, aligning with the Jan-2024 pre-breakout base and the higher-TF C-target zone. The FVG at 52945-59323 remains unfilled \u2014 a structural magnet. Alternation strengthens vs Int-(2)'s shallow flat: Int-(4) becomes a full complex correction spanning 6-8 months.",
+          "pattern_type": "WXY",
+          "degree": "Minor",
+          "wave_completion_pct": 50,
+          "fibonacci_targets": [
+            "Minor X terminal: 68042 (0.786 retrace of 71946\u219253717)",
+            "Minor Y = Minor W length: 68042 - 18229 = 49813",
+            "0.5 retrace of macro 15599\u219273750: 44675",
+            "FVG fill: 52945",
+            "Jan-2024 breakout base retest: 42265-48969"
+          ],
+          "ew_rule_violations": "none \u2014 provided Int-(4) terminal holds above Int-(1) top 31005",
+          "wave_pivots": [
+            {
+              "label": "0",
+              "price": 15599.05,
+              "date": "2022-11-01"
+            },
+            {
+              "label": "(1)",
+              "price": 31005.0,
+              "date": "2023-04-01"
+            },
+            {
+              "label": "(2)",
+              "price": 24930.0,
+              "date": "2023-09-01"
+            },
+            {
+              "label": "(3)",
+              "price": 73750.07,
+              "date": "2024-03-11"
+            },
+            {
+              "label": "W",
+              "price": 53717.38,
+              "date": "2024-07-01"
+            },
+            {
+              "label": "X",
+              "price": 64619.25,
+              "date": "2024-07-29"
+            }
+          ]
+        },
+        {
+          "timeframe": "1D",
+          "wave_position_detail": "Same overall Int-(4) WXY frame. Under this read the 1D-visible five-wave rally 53717\u219269987 is not Minor-1 of Int-(5) but is Minor-X of a Minor W-X-Y double-three (or Minor-B of a running expanded flat), and the internal 5-count is either a leading diagonal masquerading as an impulse or a 3-3-5 zigzag substructure of X. Key tension: X-waves are corrective and typically show drying volume, whereas the 1D rally showed rising volume (24B\u219235B) \u2014 this is the strongest single argument against Scenario B and forces a probability trim. However, Minor-X terminated (or nearly so) at 69987.54 sits at 0.891 retrace of the 71946\u219253717 W-leg (0.786 = 68042, exceeded) \u2014 an unusually deep X but still within double-three tolerance. If 07-29 was the X-terminal, the incipient Minor-Y down should target the FVG at 52945-59323, the 1W FVG at 42265-48969, and the 0.5 macro retrace 44675. Minor-Y = Minor-W length = 69987 - 18229 = 51758; alt Y = 0.618\u00d7W = 69987 - 11265 = 58722 (shallower stop).",
+          "pattern_type": "WXY",
+          "degree": "Minor",
+          "wave_completion_pct": 60,
+          "fibonacci_targets": [
+            "Minor-Y = 1.0\u00d7Minor-W length: 69987 - 18229 = 51758",
+            "Minor-Y = 1.318\u00d7W: 69987 - 24026 = 45961",
+            "0.5 retrace of macro 15599\u219273750: 44675",
+            "1W FVG fill 42265-48969",
+            "0.618\u00d7W (shallow): 69987 - 11265 = 58722"
+          ],
+          "ew_rule_violations": "Minor-X retrace of 0.89 is on the extreme boundary \u2014 a stricter reading would already prefer the impulse interpretation",
+          "wave_pivots": [
+            {
+              "label": "0",
+              "price": 15599.05,
+              "date": "2022-11-01"
+            },
+            {
+              "label": "(3)",
+              "price": 73750.07,
+              "date": "2024-03-11"
+            },
+            {
+              "label": "W",
+              "price": 53717.38,
+              "date": "2024-07-05"
+            },
+            {
+              "label": "X",
+              "price": 69987.54,
+              "date": "2024-07-29"
+            }
+          ]
+        }
+      ],
+      "wave_continuation": {
+        "basis_wave_start_price": 71946.46,
+        "basis_wave_end_price": 53717.38,
+        "projection_origin_price": 69987.54,
+        "extending_probability_pct": 35,
+        "targets": [
+          {
+            "price": 51758.0,
+            "ext_ratio": 1.0
+          },
+          {
+            "price": 45961.0,
+            "ext_ratio": 1.318
+          },
+          {
+            "price": 40128.0,
+            "ext_ratio": 1.618
+          }
+        ],
+        "invalidation_price": 73750.07
+      },
+      "last_refined_timeframe": "1D",
+      "timeframes_since_refined": 0
+    },
+    {
+      "scenario_id": "C",
+      "label": "Cycle II Complete at 15479 \u2014 Currently Cycle III Wave 1, Not Primary 4",
+      "probability_pct": 13,
+      "direction_bias": "BULLISH",
+      "supporting_timeframes": [
+        "3M",
+        "1M",
+        "1W",
+        "1D"
+      ],
+      "frameworks_used": [
+        "Elliott Wave",
+        "Fibonacci Extension"
+      ],
+      "key_levels": {
+        "invalidation": 42265.19,
+        "confirmation": 73750.07
+      },
+      "wave_count": {
+        "wave_position_detail": "Degree challenge: the entire 15479\u219273750 advance is Cycle III wave 1 (not a completed 5-wave Primary sequence). Under this read, the sub-structure I labeled Primary 1-2-3-4 in Scenario A is actually the internal i-ii-iii-iv-v of Cycle III wave 1 at Intermediate degree, and Q1-2024's 73750 completed Intermediate (5) of Cycle III-1. The 58601 Q2-2024 low is therefore Cycle III wave 2, and the coming rally is Cycle III wave 3 \u2014 the most powerful wave of the entire supercycle. W3 = 1.618\u00d7W1 = 58601 + 0.618\u00d7(73750-15479) + (73750-15479) = 58601 + 58271 + 36050 = target ~152K+. Even at 1.0\u00d7W1 conservative, target = 58601 + 58271 = 116872.",
+        "pattern_type": "Impulse",
+        "degree": "Cycle",
+        "wave_completion_pct": 20,
+        "fibonacci_targets": [
+          "Cycle-III-3 at 1.0\u00d7W1: 58601 + 58271 = 116872",
+          "Cycle-III-3 at 1.618\u00d7W1: 58601 + 94283 = 152884",
+          "Cycle-III-3 at 2.618\u00d7W1: 58601 + 152553 = 211154"
+        ],
+        "ew_rule_violations": "none \u2014 Cycle II (15479) > Cycle I (68789) origin at 2020 low (~3800); wave 2 retraced only 0.26 of wave 1 (shallow but permitted)",
+        "wave_pivots": [
+          {
+            "label": "0",
+            "price": 3800.0,
+            "date": "2020-Q1"
+          },
+          {
+            "label": "I",
+            "price": 68789.0,
+            "date": "2021-Q4"
+          },
+          {
+            "label": "II",
+            "price": 15479.0,
+            "date": "2022-Q4"
+          },
+          {
+            "label": "1",
+            "price": 73750.07,
+            "date": "2024-Q1"
+          },
+          {
+            "label": "2",
+            "price": 58601.7,
+            "date": "2024-Q2"
+          }
+        ]
+      },
+      "reasoning": "This scenario challenges the degree assignment of the primary count and is the most bullish long-term read. The argument: 77.5% retrace at Cycle degree is unusually deep for a wave 2 within a wave 3, but perfectly acceptable for a Cycle-degree wave II following a completed Cycle I. If Cycle II is complete, then Cycle III has only just begun, and the 15479\u219273750 advance is merely its wave 1. The shallow 0.26 retrace at 58601 (of the 15479-73750 move) is consistent with wave 2 of a strong impulse \u2014 deep enough to be corrective, shallow enough to reflect underlying strength. This reads as a live setup: the same 58601 hold that Scenario A requires is doubly critical here. Confirmation is a quarterly close above 73750 \u2014 that print alone essentially rules out Scenario B and makes this at least equal to Scenario A. I weight it 15% only because I cannot yet rule out that 73750 was the terminal wave-5 of Cycle III (Scenario D) rather than wave-1 of Cycle III. Alternate rejected: I considered Cycle I ended in 2017 at 19783 (making 2021-2024 Cycle III already), but the 2018-2020 structure lacks a clean 3-wave corrective \u2014 it's better read as Cycle I terminal 5-wave into 2021. [1M] 1M sub-structure resolves Primary-degree pivots but does not change the Cycle-III-wave-1 vs Primary-4 degree question, which is decided at 3M and above. -1 vs 3M as 1M volume behavior at 58601 marginally favors an in-progress Intermediate correction (Scenarios A/B framework) over a completed one-larger Cycle III wave 1. [1W] 1W cannot resolve Cycle-degree question \u2014 the Cycle-III-wave-1 vs Primary-4 debate is decided above 3M. 1W's Minor-degree refinement is agnostic to this framing (both A/C use identical price pivots, only labels differ). Weight held. [1D] 1D cannot resolve the Cycle-vs-Primary degree question \u2014 that's decided at 3M and above. The 1D's confirmation of a clean 5-wave impulse off 53717 is directionally consistent with both A and C (both are bullish from here); C is trimmed 1pt only to fund A's uplift given A absorbs the incremental 1D confirmation more directly.",
+      "wave_count_history": [
+        {
+          "timeframe": "3M",
+          "wave_position_detail": "Degree challenge: the entire 15479\u219273750 advance is Cycle III wave 1 (not a completed 5-wave Primary sequence). Under this read, the sub-structure I labeled Primary 1-2-3-4 in Scenario A is actually the internal i-ii-iii-iv-v of Cycle III wave 1 at Intermediate degree, and Q1-2024's 73750 completed Intermediate (5) of Cycle III-1. The 58601 Q2-2024 low is therefore Cycle III wave 2, and the coming rally is Cycle III wave 3 \u2014 the most powerful wave of the entire supercycle. W3 = 1.618\u00d7W1 = 58601 + 0.618\u00d7(73750-15479) + (73750-15479) = 58601 + 58271 + 36050 = target ~152K+. Even at 1.0\u00d7W1 conservative, target = 58601 + 58271 = 116872.",
+          "pattern_type": "Impulse",
+          "degree": "Cycle",
+          "wave_completion_pct": 20,
+          "fibonacci_targets": [
+            "Cycle-III-3 at 1.0\u00d7W1: 58601 + 58271 = 116872",
+            "Cycle-III-3 at 1.618\u00d7W1: 58601 + 94283 = 152884",
+            "Cycle-III-3 at 2.618\u00d7W1: 58601 + 152553 = 211154"
+          ],
+          "ew_rule_violations": "none \u2014 Cycle II (15479) > Cycle I (68789) origin at 2020 low (~3800); wave 2 retraced only 0.26 of wave 1 (shallow but permitted)",
+          "wave_pivots": [
+            {
+              "label": "0",
+              "price": 3800.0,
+              "date": "2020-Q1"
+            },
+            {
+              "label": "I",
+              "price": 68789.0,
+              "date": "2021-Q4"
+            },
+            {
+              "label": "II",
+              "price": 15479.0,
+              "date": "2022-Q4"
+            },
+            {
+              "label": "1",
+              "price": 73750.07,
+              "date": "2024-Q1"
+            },
+            {
+              "label": "2",
+              "price": 58601.7,
+              "date": "2024-Q2"
+            }
+          ]
+        }
+      ],
+      "last_refined_timeframe": "3M",
+      "timeframes_since_refined": 3
+    },
+    {
+      "scenario_id": "D",
+      "label": "Supercycle Wave I Complete at 73.7K \u2014 Deep Multi-Year Bear to 30-15K",
+      "probability_pct": 4,
+      "direction_bias": "BEARISH",
+      "supporting_timeframes": [
+        "3M",
+        "1M",
+        "1W",
+        "1D"
+      ],
+      "frameworks_used": [
+        "Elliott Wave",
+        "Fibonacci Retracement"
+      ],
+      "key_levels": {
+        "invalidation": 73750.07,
+        "confirmation": 42265.19
+      },
+      "wave_count": {
+        "wave_position_detail": "Alternate degree challenge in the bearish direction. Under this read, the entire 2010\u21922024 advance from sub-$1 to 73750 is a completed Supercycle wave I (or Grand Supercycle wave 1), with the 68789\u219215479 drop in 2022 being merely Cycle wave 4 within Supercycle I, and 15479\u219273750 being Cycle wave 5. The 73750 print therefore terminates Supercycle I, and the current decline from 73750 initiates Supercycle wave II \u2014 a multi-year A-B-C zigzag that should target the 0.382-0.618 retrace of the entire post-2018 (or post-2010) advance. Conservative 0.382 retrace of 15479\u219273750 = 51584; 0.618 = 37645. Deeper Supercycle-II targets = 30000, 20000, potentially back to 15479. Timeframe: multiple years, potentially into 2026-2027.",
+        "pattern_type": "Zigzag",
+        "degree": "Supercycle",
+        "wave_completion_pct": 10,
+        "fibonacci_targets": [
+          "0.382 retrace of 15479\u219273750: 51584 (min Supercycle II)",
+          "0.5 retrace: 44614",
+          "0.618 retrace: 37645 (typical zigzag target)",
+          "0.786 retrace: 27960 (deep zigzag)"
+        ],
+        "ew_rule_violations": "none at Supercycle degree",
+        "wave_pivots": [
+          {
+            "label": "0",
+            "price": 3800.0,
+            "date": "2020-Q1"
+          },
+          {
+            "label": "I",
+            "price": 73750.07,
+            "date": "2024-Q1"
+          },
+          {
+            "label": "A",
+            "price": 58601.7,
+            "date": "2024-Q2"
+          },
+          {
+            "label": "B",
+            "price": 64619.25,
+            "date": "2024-Q3"
+          }
+        ]
+      },
+      "reasoning": "The most bearish credible read. It requires viewing the 2022 bear market as a nested Cycle-4 rather than a Cycle II \u2014 which is structurally possible (a deep 4th wave is unorthodox but not disqualifying if wave-2 was shallow, which it was in 2019-2020). If accepted, we're at the top of a multi-decade advance and starting a Supercycle correction. Confirmation is a quarterly close below 42265, which breaks the Q4-2023 breakout base and would signal capitulation of the bullish thesis. I weight it low (5%) because: (a) volume on Q4-2023 and Q1-2024 breakout bars was expansive, not distributional, arguing against a terminal 5th wave; (b) the 2022 bear at 77.5% is too deep for a conventional Cycle-4 and reads better as Cycle II; (c) no divergent momentum or classic distributional signals at 73750. However, it must be tracked \u2014 a quarterly close below 58601 followed by rejection at 66K would materially raise this probability. Prior scenario D at 5% is preserved at same weight with the same structural argument. [1M] Supercycle bearish degree challenge unchanged from 3M \u2014 1M timeframe cannot resolve Supercycle-degree questions. -1 because the Jun-Jul volume drying is inconsistent with terminal-5th-wave distribution personality that this scenario would predict at the 73750 top. [1W] Supercycle degree challenge unaffected by 1W resolution. 1W volume expansion on the 2024-07-15 recovery bar (222B) is mildly inconsistent with terminal-5th-wave distribution personality, but insufficient to change weight at this scale. Held at 4%. [1D] Supercycle bearish degree challenge unaffected by 1D. The daily volume expansion on the rally off 53717 is mildly inconsistent with terminal-Supercycle-I distribution but the read is decided at quarterly resolution. Weight held.",
+      "wave_count_history": [
+        {
+          "timeframe": "3M",
+          "wave_position_detail": "Alternate degree challenge in the bearish direction. Under this read, the entire 2010\u21922024 advance from sub-$1 to 73750 is a completed Supercycle wave I (or Grand Supercycle wave 1), with the 68789\u219215479 drop in 2022 being merely Cycle wave 4 within Supercycle I, and 15479\u219273750 being Cycle wave 5. The 73750 print therefore terminates Supercycle I, and the current decline from 73750 initiates Supercycle wave II \u2014 a multi-year A-B-C zigzag that should target the 0.382-0.618 retrace of the entire post-2018 (or post-2010) advance. Conservative 0.382 retrace of 15479\u219273750 = 51584; 0.618 = 37645. Deeper Supercycle-II targets = 30000, 20000, potentially back to 15479. Timeframe: multiple years, potentially into 2026-2027.",
+          "pattern_type": "Zigzag",
+          "degree": "Supercycle",
+          "wave_completion_pct": 10,
+          "fibonacci_targets": [
+            "0.382 retrace of 15479\u219273750: 51584 (min Supercycle II)",
+            "0.5 retrace: 44614",
+            "0.618 retrace: 37645 (typical zigzag target)",
+            "0.786 retrace: 27960 (deep zigzag)"
+          ],
+          "ew_rule_violations": "none at Supercycle degree",
+          "wave_pivots": [
+            {
+              "label": "0",
+              "price": 3800.0,
+              "date": "2020-Q1"
+            },
+            {
+              "label": "I",
+              "price": 73750.07,
+              "date": "2024-Q1"
+            },
+            {
+              "label": "A",
+              "price": 58601.7,
+              "date": "2024-Q2"
+            },
+            {
+              "label": "B",
+              "price": 64619.25,
+              "date": "2024-Q3"
+            }
+          ]
+        }
+      ],
+      "last_refined_timeframe": "3M",
+      "timeframes_since_refined": 3
+    }
+  ],
+  "signals": [],
+  "run_id": "BTCUSD-BT-2024-07-31",
+  "run_mode": "full",
+  "current_price": 64619.25,
+  "_validations": [],
+  "analyzed_at": "2024-07-31T16:00:00+00:00",
+  "run_trigger": "historical_backtest",
+  "_backtest_meta": {
+    "as_of_date": "2024-07-31",
+    "cost_usd": 0.74661,
+    "generated_at": "2026-08-27T10:02:02.899105+00:00"
+  }
+}

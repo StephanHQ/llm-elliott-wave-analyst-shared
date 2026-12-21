@@ -1,0 +1,3613 @@
+{
+  "structural_levels": {
+    "demand_zones": [
+      {
+        "price_low": 3600.6,
+        "price_high": 3747.2,
+        "type": "demand_zone",
+        "source": "fvg_retest",
+        "timeframe": "3M",
+        "formed_date": "2025-12-31",
+        "description": "C=0.618A 3747.2 down to the 0.5 Supercycle retrace at 3600.6; currently being penetrated by the Q4 C-leg (price 3683.9)",
+        "tested_count": 1
+      },
+      {
+        "price_low": 3263.9,
+        "price_high": 3485.6,
+        "type": "demand_zone",
+        "source": "accumulation",
+        "timeframe": "3M",
+        "formed_date": "2025-09-30",
+        "description": "2025-Q2 high 3485.6 / 2025-Q3 low 3263.9 shelf; C=0.786A at 3473.2; Cycle IV non-overlap floor",
+        "tested_count": 0
+      },
+      {
+        "price_low": 3124.2,
+        "price_high": 3132.1,
+        "type": "demand_zone",
+        "source": "accumulation",
+        "timeframe": "3M",
+        "formed_date": "2025-06-30",
+        "description": "C=A 3124.2 confluent with the 0.618 Supercycle retrace at 3132.1; maximal Supercycle (II) / Y target",
+        "tested_count": 0
+      },
+      {
+        "price_low": 3600.6,
+        "price_high": 3747.2,
+        "type": "demand_zone",
+        "source": "fvg_retest",
+        "timeframe": "1M",
+        "formed_date": "2026-11",
+        "description": "Confluence of C=0.618A (3747.2) and the 0.5 retrace of 1615.1\u21925586.2 (3600.6); price is trading inside it now",
+        "tested_count": 1
+      },
+      {
+        "price_low": 3473.2,
+        "price_high": 3485.6,
+        "type": "demand_zone",
+        "source": "order_block",
+        "timeframe": "1M",
+        "formed_date": "2025-06",
+        "description": "2025 monthly pivot high at 3485.6 combined with C=0.786A at 3473.2; Cycle IV overlap floor for scenario B",
+        "tested_count": 0
+      },
+      {
+        "price_low": 3263.9,
+        "price_high": 3263.9,
+        "type": "demand_zone",
+        "source": "accumulation",
+        "timeframe": "1M",
+        "formed_date": "2025-09",
+        "description": "2025 correction low, the base of the 3263.9\u21925586.2 advance",
+        "tested_count": 0
+      },
+      {
+        "price_low": 3124.2,
+        "price_high": 3132.1,
+        "type": "demand_zone",
+        "source": "fvg_retest",
+        "timeframe": "1M",
+        "formed_date": "2026-11",
+        "description": "Y=W at 3124.2 and the 0.618 retrace of (I) at 3132.1; deep target for scenario C",
+        "tested_count": 0
+      },
+      {
+        "price_low": 3425.2,
+        "price_high": 3502.9,
+        "type": "demand_zone",
+        "source": "order_block",
+        "timeframe": "1W",
+        "formed_date": "2026-11-23",
+        "description": "Hammer sweep low of the 2026-11-23 week (close 3639.6, 858,576 vol). Wave (iii) terminal and the current reaction base.",
+        "tested_count": 1
+      },
+      {
+        "price_low": 3955.4,
+        "price_high": 4032.5,
+        "type": "demand_zone",
+        "source": "accumulation",
+        "timeframe": "1W",
+        "formed_date": "2026-06-29",
+        "description": "A/W terminal base (3955.4/3963.0 equal lows). Broken on 2026-10-26 and 2026-11-16, now flipped toward resistance.",
+        "tested_count": 2
+      },
+      {
+        "price_low": 3993.8,
+        "price_high": 4107.0,
+        "type": "demand_zone",
+        "source": "order_block",
+        "timeframe": "1W",
+        "formed_date": "2026-07-27",
+        "description": "Last down-close-range bar before the 2026-08-03 impulsive launch. Broken by the C leg.",
+        "tested_count": 2
+      },
+      {
+        "price_low": 4100.0,
+        "price_high": 4413.4,
+        "type": "demand_zone",
+        "source": "order_block",
+        "timeframe": "1W",
+        "formed_date": "2026-03-23",
+        "description": "Wave a/1 low of the A leg on 1,175,377 vol. Historical demand, now broken.",
+        "tested_count": 3
+      },
+      {
+        "price_low": 3425.2,
+        "price_high": 3535.8,
+        "type": "demand_zone",
+        "source": "accumulation",
+        "timeframe": "1D",
+        "formed_date": "2026-11-25",
+        "description": "Low-volume marginal new low (124,601) under the 3502.9 climax low; long lower wick closed at 3535.8",
+        "tested_count": 0
+      },
+      {
+        "price_low": 3545.4,
+        "price_high": 3570.5,
+        "type": "demand_zone",
+        "source": "order_block",
+        "timeframe": "1D",
+        "formed_date": "2026-11-23",
+        "description": "Open of the 11-23 reversal bar and the 11-24 low; base of the first impulsive bounce",
+        "tested_count": 1
+      },
+      {
+        "price_low": 3588.9,
+        "price_high": 3672.6,
+        "type": "demand_zone",
+        "source": "fvg_retest",
+        "timeframe": "1D",
+        "formed_date": "2026-11-30",
+        "description": "Gap-up FVG between the 11-25 high and the 11-30 low; first pullback support for any wave-1/a",
+        "tested_count": 0
+      },
+      {
+        "price_low": 3453.8,
+        "price_high": 3511.8,
+        "type": "demand_zone",
+        "source": "accumulation",
+        "timeframe": "4H",
+        "formed_date": "2026-11-25",
+        "description": "Selling-climax base: the 3453.8 low on 96,900 volume (2026-11-25 07:00) plus the 3511.3/3511.8 shelf lows; engulfed by the 2026-11-25 11:00 bar",
+        "tested_count": 0
+      },
+      {
+        "price_low": 3571.6,
+        "price_high": 3585.2,
+        "type": "demand_zone",
+        "source": "order_block",
+        "timeframe": "4H",
+        "formed_date": "2026-11-25",
+        "description": "Breakaway block: 2026-11-25 11:00 high 3585.2 / 15:00 low 3571.6; would-be wave 1 / wave 2 of the 4H five-wave count",
+        "tested_count": 0
+      },
+      {
+        "price_low": 3601.4,
+        "price_high": 3626.7,
+        "type": "demand_zone",
+        "source": "accumulation",
+        "timeframe": "4H",
+        "formed_date": "2026-11-25",
+        "description": "Holiday consolidation (2026-11-25 19:00\u201323:00) before the gap up; aligns with the 0.382 retrace of the rally at 3625.3",
+        "tested_count": 0
+      },
+      {
+        "price_low": 3672.6,
+        "price_high": 3691.6,
+        "type": "demand_zone",
+        "source": "fvg_retest",
+        "timeframe": "4H",
+        "formed_date": "2026-11-29",
+        "description": "2026-11-29 gap zone, being retested now by the 3672.6 low; also the former 3691.0 swing high flipped to support",
+        "tested_count": 1
+      },
+      {
+        "price_low": 3453.8,
+        "price_high": 3482.9,
+        "type": "demand_zone",
+        "source": "accumulation",
+        "timeframe": "30m",
+        "formed_date": "2026-11-25 10:00",
+        "description": "Selling-climax low bar (18,492 vol, window max) plus 10:30 automatic-rally bar; origin of the whole rebound",
+        "tested_count": 0
+      },
+      {
+        "price_low": 3562.9,
+        "price_high": 3571.6,
+        "type": "demand_zone",
+        "source": "order_block",
+        "timeframe": "30m",
+        "formed_date": "2026-11-25 14:30",
+        "description": "Last down-bar before the 15:00 breakout to 3615.2; D's wave-2 low",
+        "tested_count": 1
+      },
+      {
+        "price_low": 3578.8,
+        "price_high": 3597.8,
+        "type": "demand_zone",
+        "source": "order_block",
+        "timeframe": "30m",
+        "formed_date": "2026-11-25 20:00",
+        "description": "Shakeout wick at 3578.8 (5,638 vol) inside the 11-25 range; (b)/sub-(ii) low",
+        "tested_count": 1
+      },
+      {
+        "price_low": 3642.7,
+        "price_high": 3654.3,
+        "type": "demand_zone",
+        "source": "order_block",
+        "timeframe": "30m",
+        "formed_date": "2026-11-27 10:30",
+        "description": "11-27 session pullback lows before the push to 3675.9; sits on top of the unfilled 3626.7\u20133651.9 gap",
+        "tested_count": 0
+      }
+    ],
+    "supply_zones": [
+      {
+        "price_low": 3955.4,
+        "price_high": 4091.2,
+        "type": "supply_zone",
+        "source": "distribution",
+        "timeframe": "3M",
+        "formed_date": "2026-12-31",
+        "description": "Broken Q2/Q3 equal-low shelf; a Q4 close back above 3955.4 negates C acceleration",
+        "tested_count": 0
+      },
+      {
+        "price_low": 4259.0,
+        "price_high": 4260.9,
+        "type": "supply_zone",
+        "source": "order_block",
+        "timeframe": "3M",
+        "formed_date": "2026-12-31",
+        "description": "Q4 high 4259.0 at the 0.382 retrace of B\u2192A; C-wave internal lower high and Scenario A invalidation",
+        "tested_count": 1
+      },
+      {
+        "price_low": 4697.7,
+        "price_high": 4755.0,
+        "type": "supply_zone",
+        "source": "distribution",
+        "timeframe": "3M",
+        "formed_date": "2026-09-30",
+        "description": "Q3 B/X terminal; Scenario C invalidation",
+        "tested_count": 1
+      },
+      {
+        "price_low": 4556.3,
+        "price_high": 4917.7,
+        "type": "supply_zone",
+        "source": "distribution",
+        "timeframe": "3M",
+        "formed_date": "2026-06-30",
+        "description": "Q2 rebound high 4917.7 and the Q3 lower-high cluster",
+        "tested_count": 2
+      },
+      {
+        "price_low": 5000.0,
+        "price_high": 5586.2,
+        "type": "supply_zone",
+        "source": "distribution",
+        "timeframe": "3M",
+        "formed_date": "2026-03-31",
+        "description": "Supercycle (I) blow-off wick; absolute ceiling",
+        "tested_count": 1
+      },
+      {
+        "price_low": 3955.4,
+        "price_high": 3963.0,
+        "type": "supply_zone",
+        "source": "distribution",
+        "timeframe": "1M",
+        "formed_date": "2026-06",
+        "description": "Former equal-low support, now broken; first resistance on any bounce",
+        "tested_count": 0
+      },
+      {
+        "price_low": 4259.0,
+        "price_high": 4259.0,
+        "type": "supply_zone",
+        "source": "order_block",
+        "timeframe": "1M",
+        "formed_date": "2026-10",
+        "description": "Q4 lower high (wave 2 of C); a reclaim invalidates scenario A",
+        "tested_count": 0
+      },
+      {
+        "price_low": 4745.1,
+        "price_high": 4755.0,
+        "type": "supply_zone",
+        "source": "distribution",
+        "timeframe": "1M",
+        "formed_date": "2026-01",
+        "description": "Close of the 2026-01 top month (4745.1) and the B/X high (4755.0)",
+        "tested_count": 1
+      },
+      {
+        "price_low": 3856.7,
+        "price_high": 3904.3,
+        "type": "supply_zone",
+        "source": "order_block",
+        "timeframe": "1W",
+        "formed_date": "2026-11-16",
+        "description": "Origin of the 1,108,843-vol capitulation bar. First wave (iv) resistance, overlapping the bearish FVG.",
+        "tested_count": 0
+      },
+      {
+        "price_low": 4091.2,
+        "price_high": 4157.7,
+        "type": "supply_zone",
+        "source": "distribution",
+        "timeframe": "1W",
+        "formed_date": "2026-11-09",
+        "description": "4155.8/4157.7 equal-high failure plus the 4091.2/4095.0 shelf. Weekly CHoCH trigger.",
+        "tested_count": 2
+      },
+      {
+        "price_low": 4233.7,
+        "price_high": 4278.3,
+        "type": "supply_zone",
+        "source": "fvg_retest",
+        "timeframe": "1W",
+        "formed_date": "2026-10-05",
+        "description": "Bearish FVG plus the 4242.3 lower high. Proxy for the HTF 4259.0 invalidation.",
+        "tested_count": 1
+      },
+      {
+        "price_low": 4673.4,
+        "price_high": 4755.0,
+        "type": "supply_zone",
+        "source": "distribution",
+        "timeframe": "1W",
+        "formed_date": "2026-08-24",
+        "description": "B/X top outside-down bar on 949,950 vol.",
+        "tested_count": 0
+      },
+      {
+        "price_low": 3759.5,
+        "price_high": 3839.2,
+        "type": "supply_zone",
+        "source": "fvg_retest",
+        "timeframe": "1D",
+        "formed_date": "2026-11-18",
+        "description": "Unfilled bearish FVG from the 11-17 low and 11-19 high, overlapping the 0.382 of (iii) at 3831.5",
+        "tested_count": 0
+      },
+      {
+        "price_low": 3839.2,
+        "price_high": 3904.3,
+        "type": "supply_zone",
+        "source": "order_block",
+        "timeframe": "1D",
+        "formed_date": "2026-11-16",
+        "description": "Last consolidation before the 11-18 breakdown; contains the 3879.3 pivot and the 0.618 of the final leg at 3877.9",
+        "tested_count": 0
+      },
+      {
+        "price_low": 4067.0,
+        "price_high": 4157.7,
+        "type": "supply_zone",
+        "source": "distribution",
+        "timeframe": "1D",
+        "formed_date": "2026-11-05",
+        "description": "Failed counter-rally top with 4155.8/4157.7 equal highs; daily CHoCH level",
+        "tested_count": 2
+      },
+      {
+        "price_low": 4233.7,
+        "price_high": 4259.0,
+        "type": "supply_zone",
+        "source": "distribution",
+        "timeframe": "1D",
+        "formed_date": "2026-10-02",
+        "description": "Range-box highs from 10-02 and 10-09",
+        "tested_count": 2
+      },
+      {
+        "price_low": 3720.9,
+        "price_high": 3759.5,
+        "type": "supply_zone",
+        "source": "distribution",
+        "timeframe": "4H",
+        "formed_date": "2026-11-18",
+        "description": "Origin of the 2026-11-18/19 breakdown (3759.5 high, 2026-11-18 19:00); rejected the 3731.3 high on 2026-11-29 19:00",
+        "tested_count": 1
+      },
+      {
+        "price_low": 3638.5,
+        "price_high": 3691.0,
+        "type": "supply_zone",
+        "source": "order_block",
+        "timeframe": "4H",
+        "formed_date": "2026-11-23",
+        "description": "2026-11-23 07:00 (88,590 vol) wave-iv high and the 2026-11-24 07:00 breakdown bar; broken upward on 2026-11-29",
+        "tested_count": 2
+      },
+      {
+        "price_low": 3566.8,
+        "price_high": 3596.7,
+        "type": "supply_zone",
+        "source": "order_block",
+        "timeframe": "4H",
+        "formed_date": "2026-11-20",
+        "description": "2026-11-20 03:00 high 3596.7 and the 2026-11-24 11:00\u201315:00 lower-high cluster; reclaimed on 2026-11-25 11:00",
+        "tested_count": 2
+      },
+      {
+        "price_low": 3706.4,
+        "price_high": 3731.3,
+        "type": "supply_zone",
+        "source": "distribution",
+        "timeframe": "30m",
+        "formed_date": "2026-11-29 18:00",
+        "description": "11-29 opening distribution; the 20:00 bar's 3731.3 rejection wick on 6,389 vol is the swing top",
+        "tested_count": 1
+      },
+      {
+        "price_low": 3700.2,
+        "price_high": 3703.5,
+        "type": "supply_zone",
+        "source": "order_block",
+        "timeframe": "30m",
+        "formed_date": "2026-11-29 21:00",
+        "description": "Equal-high bounce ceiling (21:00 3700.2, 00:00 3703.5, 01:00 3701.3); the breakdown origin to 3672.6",
+        "tested_count": 2
+      },
+      {
+        "price_low": 3542.9,
+        "price_high": 3558.8,
+        "type": "supply_zone",
+        "source": "order_block",
+        "timeframe": "30m",
+        "formed_date": "2026-11-25 07:30",
+        "description": "Origin bar of the final capitulation leg; reclaimed by the 12:30 bar and now flipped to support",
+        "tested_count": 1
+      }
+    ],
+    "fvg_bullish": [
+      {
+        "price_low": 4170.7,
+        "price_high": 4365.5,
+        "type": "fvg_bullish",
+        "timeframe": "1W",
+        "formed_date": "2026-08-10",
+        "filled": true
+      },
+      {
+        "price_low": 4601.0,
+        "price_high": 4626.2,
+        "type": "fvg_bullish",
+        "timeframe": "1W",
+        "formed_date": "2026-04-06",
+        "filled": true
+      },
+      {
+        "price_low": 3588.9,
+        "price_high": 3672.6,
+        "type": "fvg_bullish",
+        "timeframe": "1D",
+        "formed_date": "2026-11-27",
+        "filled": false
+      },
+      {
+        "price_low": 3626.7,
+        "price_high": 3645.2,
+        "type": "fvg_bullish",
+        "timeframe": "4H",
+        "formed_date": "2026-11-27",
+        "filled": false
+      },
+      {
+        "price_low": 3558.8,
+        "price_high": 3571.6,
+        "type": "fvg_bullish",
+        "timeframe": "4H",
+        "formed_date": "2026-11-25",
+        "filled": false
+      },
+      {
+        "price_low": 3675.9,
+        "price_high": 3691.6,
+        "type": "fvg_bullish",
+        "timeframe": "4H",
+        "formed_date": "2026-11-29",
+        "filled": true
+      },
+      {
+        "price_low": 3544.3,
+        "price_high": 3567.8,
+        "type": "fvg_bullish",
+        "timeframe": "4H",
+        "formed_date": "2026-11-22",
+        "filled": true
+      },
+      {
+        "price_low": 3496.8,
+        "price_high": 3523.4,
+        "type": "fvg_bullish",
+        "timeframe": "30m",
+        "formed_date": "2026-11-25 12:00",
+        "filled": false
+      },
+      {
+        "price_low": 3626.7,
+        "price_high": 3651.9,
+        "type": "fvg_bullish",
+        "timeframe": "30m",
+        "formed_date": "2026-11-27 09:30",
+        "filled": false
+      },
+      {
+        "price_low": 3675.9,
+        "price_high": 3691.6,
+        "type": "fvg_bullish",
+        "timeframe": "30m",
+        "formed_date": "2026-11-29 18:00",
+        "filled": true
+      },
+      {
+        "price_low": 3581.3,
+        "price_high": 3592.8,
+        "type": "fvg_bullish",
+        "timeframe": "30m",
+        "formed_date": "2026-11-25 15:00",
+        "filled": true
+      }
+    ],
+    "fvg_bearish": [
+      {
+        "price_low": 3691.0,
+        "price_high": 3856.7,
+        "type": "fvg_bearish",
+        "timeframe": "1W",
+        "formed_date": "2026-11-23",
+        "filled": false
+      },
+      {
+        "price_low": 4233.7,
+        "price_high": 4278.3,
+        "type": "fvg_bearish",
+        "timeframe": "1W",
+        "formed_date": "2026-10-05",
+        "filled": false
+      },
+      {
+        "price_low": 4488.8,
+        "price_high": 4495.0,
+        "type": "fvg_bearish",
+        "timeframe": "1W",
+        "formed_date": "2026-09-07",
+        "filled": false
+      },
+      {
+        "price_low": 4601.0,
+        "price_high": 5014.1,
+        "type": "fvg_bearish",
+        "timeframe": "1W",
+        "formed_date": "2026-03-23",
+        "filled": false
+      },
+      {
+        "price_low": 3759.5,
+        "price_high": 3839.2,
+        "type": "fvg_bearish",
+        "timeframe": "1D",
+        "formed_date": "2026-11-18",
+        "filled": false
+      },
+      {
+        "price_low": 3927.2,
+        "price_high": 3989.6,
+        "type": "fvg_bearish",
+        "timeframe": "1D",
+        "formed_date": "2026-11-12",
+        "filled": false
+      },
+      {
+        "price_low": 4218.1,
+        "price_high": 4289.2,
+        "type": "fvg_bearish",
+        "timeframe": "1D",
+        "formed_date": "2026-09-28",
+        "filled": false
+      },
+      {
+        "price_low": 3638.1,
+        "price_high": 3721.8,
+        "type": "fvg_bearish",
+        "timeframe": "1D",
+        "formed_date": "2026-11-19",
+        "filled": true
+      },
+      {
+        "price_low": 3693.8,
+        "price_high": 3719.9,
+        "type": "fvg_bearish",
+        "timeframe": "4H",
+        "formed_date": "2026-11-19",
+        "filled": true
+      },
+      {
+        "price_low": 3628.0,
+        "price_high": 3667.1,
+        "type": "fvg_bearish",
+        "timeframe": "4H",
+        "formed_date": "2026-11-19",
+        "filled": true
+      },
+      {
+        "price_low": 3574.6,
+        "price_high": 3606.4,
+        "type": "fvg_bearish",
+        "timeframe": "4H",
+        "formed_date": "2026-11-24",
+        "filled": true
+      },
+      {
+        "price_low": 3558.8,
+        "price_high": 3567.7,
+        "type": "fvg_bearish",
+        "timeframe": "4H",
+        "formed_date": "2026-11-20",
+        "filled": true
+      },
+      {
+        "price_low": 3517.1,
+        "price_high": 3525.2,
+        "type": "fvg_bearish",
+        "timeframe": "30m",
+        "formed_date": "2026-11-25 08:30",
+        "filled": true
+      }
+    ],
+    "swing_highs": [
+      {
+        "price": 5586.2,
+        "type": "swing_high",
+        "timeframe": "3M",
+        "date": "2026-03-31",
+        "significance": "major"
+      },
+      {
+        "price": 4917.7,
+        "type": "swing_high",
+        "timeframe": "3M",
+        "date": "2026-06-30",
+        "significance": "intermediate"
+      },
+      {
+        "price": 4755.0,
+        "type": "swing_high",
+        "timeframe": "3M",
+        "date": "2026-09-30",
+        "significance": "major"
+      },
+      {
+        "price": 4259.0,
+        "type": "swing_high",
+        "timeframe": "3M",
+        "date": "2026-12-31",
+        "significance": "minor"
+      },
+      {
+        "price": 3485.6,
+        "type": "swing_high",
+        "timeframe": "3M",
+        "date": "2025-06-30",
+        "significance": "major"
+      },
+      {
+        "price": 5586.2,
+        "type": "swing_high",
+        "timeframe": "1M",
+        "date": "2026-01",
+        "significance": "major"
+      },
+      {
+        "price": 5434.1,
+        "type": "swing_high",
+        "timeframe": "1M",
+        "date": "2026-03",
+        "significance": "intermediate"
+      },
+      {
+        "price": 4755.0,
+        "type": "swing_high",
+        "timeframe": "1M",
+        "date": "2026-09",
+        "significance": "major"
+      },
+      {
+        "price": 4259.0,
+        "type": "swing_high",
+        "timeframe": "1M",
+        "date": "2026-10",
+        "significance": "intermediate"
+      },
+      {
+        "price": 3485.6,
+        "type": "swing_high",
+        "timeframe": "1M",
+        "date": "2025-06",
+        "significance": "major"
+      },
+      {
+        "price": 5434.1,
+        "type": "swing_high",
+        "timeframe": "1W",
+        "date": "2026-03-02",
+        "significance": "major"
+      },
+      {
+        "price": 4917.7,
+        "type": "swing_high",
+        "timeframe": "1W",
+        "date": "2026-04-13",
+        "significance": "major"
+      },
+      {
+        "price": 4755.0,
+        "type": "swing_high",
+        "timeframe": "1W",
+        "date": "2026-08-24",
+        "significance": "major"
+      },
+      {
+        "price": 4627.1,
+        "type": "swing_high",
+        "timeframe": "1W",
+        "date": "2026-05-25",
+        "significance": "minor"
+      },
+      {
+        "price": 4488.8,
+        "type": "swing_high",
+        "timeframe": "1W",
+        "date": "2026-09-07",
+        "significance": "intermediate"
+      },
+      {
+        "price": 4242.3,
+        "type": "swing_high",
+        "timeframe": "1W",
+        "date": "2026-10-12",
+        "significance": "intermediate"
+      },
+      {
+        "price": 4157.7,
+        "type": "swing_high",
+        "timeframe": "1W",
+        "date": "2026-11-09",
+        "significance": "intermediate"
+      },
+      {
+        "price": 3731.3,
+        "type": "swing_high",
+        "timeframe": "1W",
+        "date": "2026-11-30",
+        "significance": "minor"
+      },
+      {
+        "price": 4488.8,
+        "type": "swing_high",
+        "timeframe": "1D",
+        "date": "2026-09-08",
+        "significance": "major"
+      },
+      {
+        "price": 4439.8,
+        "type": "swing_high",
+        "timeframe": "1D",
+        "date": "2026-09-18",
+        "significance": "intermediate"
+      },
+      {
+        "price": 4259.0,
+        "type": "swing_high",
+        "timeframe": "1D",
+        "date": "2026-10-02",
+        "significance": "intermediate"
+      },
+      {
+        "price": 4233.7,
+        "type": "swing_high",
+        "timeframe": "1D",
+        "date": "2026-10-09",
+        "significance": "minor"
+      },
+      {
+        "price": 4157.7,
+        "type": "swing_high",
+        "timeframe": "1D",
+        "date": "2026-11-09",
+        "significance": "major"
+      },
+      {
+        "price": 3904.3,
+        "type": "swing_high",
+        "timeframe": "1D",
+        "date": "2026-11-16",
+        "significance": "minor"
+      },
+      {
+        "price": 3691.0,
+        "type": "swing_high",
+        "timeframe": "1D",
+        "date": "2026-11-23",
+        "significance": "minor"
+      },
+      {
+        "price": 3731.3,
+        "type": "swing_high",
+        "timeframe": "1D",
+        "date": "2026-11-30",
+        "significance": "minor"
+      },
+      {
+        "price": 3759.5,
+        "type": "swing_high",
+        "timeframe": "4H",
+        "date": "2026-11-18 19:00",
+        "significance": "major"
+      },
+      {
+        "price": 3731.3,
+        "type": "swing_high",
+        "timeframe": "4H",
+        "date": "2026-11-29 19:00",
+        "significance": "intermediate"
+      },
+      {
+        "price": 3691.0,
+        "type": "swing_high",
+        "timeframe": "4H",
+        "date": "2026-11-23 07:00",
+        "significance": "intermediate"
+      },
+      {
+        "price": 3676.7,
+        "type": "swing_high",
+        "timeframe": "4H",
+        "date": "2026-11-23 19:00",
+        "significance": "minor"
+      },
+      {
+        "price": 3651.4,
+        "type": "swing_high",
+        "timeframe": "4H",
+        "date": "2026-11-24 07:00",
+        "significance": "minor"
+      },
+      {
+        "price": 3634.7,
+        "type": "swing_high",
+        "timeframe": "4H",
+        "date": "2026-11-25 19:00",
+        "significance": "minor"
+      },
+      {
+        "price": 3596.7,
+        "type": "swing_high",
+        "timeframe": "4H",
+        "date": "2026-11-20 03:00",
+        "significance": "minor"
+      },
+      {
+        "price": 3585.2,
+        "type": "swing_high",
+        "timeframe": "4H",
+        "date": "2026-11-25 11:00",
+        "significance": "minor"
+      },
+      {
+        "price": 3731.3,
+        "type": "swing_high",
+        "timeframe": "30m",
+        "date": "2026-11-29 20:00",
+        "significance": "major"
+      },
+      {
+        "price": 3703.5,
+        "type": "swing_high",
+        "timeframe": "30m",
+        "date": "2026-11-30 00:00",
+        "significance": "minor"
+      },
+      {
+        "price": 3675.9,
+        "type": "swing_high",
+        "timeframe": "30m",
+        "date": "2026-11-27 12:30",
+        "significance": "minor"
+      },
+      {
+        "price": 3634.7,
+        "type": "swing_high",
+        "timeframe": "30m",
+        "date": "2026-11-25 21:30",
+        "significance": "minor"
+      },
+      {
+        "price": 3619.8,
+        "type": "swing_high",
+        "timeframe": "30m",
+        "date": "2026-11-25 18:00",
+        "significance": "intermediate"
+      },
+      {
+        "price": 3585.2,
+        "type": "swing_high",
+        "timeframe": "30m",
+        "date": "2026-11-25 14:00",
+        "significance": "intermediate"
+      },
+      {
+        "price": 3558.8,
+        "type": "swing_high",
+        "timeframe": "30m",
+        "date": "2026-11-25 07:30",
+        "significance": "minor"
+      }
+    ],
+    "swing_lows": [
+      {
+        "price": 1615.1,
+        "type": "swing_low",
+        "timeframe": "3M",
+        "date": "2022-12-31",
+        "significance": "major"
+      },
+      {
+        "price": 3263.9,
+        "type": "swing_low",
+        "timeframe": "3M",
+        "date": "2025-09-30",
+        "significance": "intermediate"
+      },
+      {
+        "price": 3955.4,
+        "type": "swing_low",
+        "timeframe": "3M",
+        "date": "2026-06-30",
+        "significance": "major"
+      },
+      {
+        "price": 3963.0,
+        "type": "swing_low",
+        "timeframe": "3M",
+        "date": "2026-09-30",
+        "significance": "intermediate"
+      },
+      {
+        "price": 3683.9,
+        "type": "swing_low",
+        "timeframe": "3M",
+        "date": "2026-12-31",
+        "significance": "intermediate"
+      },
+      {
+        "price": 1615.1,
+        "type": "swing_low",
+        "timeframe": "1M",
+        "date": "2022-12",
+        "significance": "major"
+      },
+      {
+        "price": 3263.9,
+        "type": "swing_low",
+        "timeframe": "1M",
+        "date": "2025-09",
+        "significance": "major"
+      },
+      {
+        "price": 3955.4,
+        "type": "swing_low",
+        "timeframe": "1M",
+        "date": "2026-06",
+        "significance": "major"
+      },
+      {
+        "price": 3683.9,
+        "type": "swing_low",
+        "timeframe": "1M",
+        "date": "2026-11",
+        "significance": "intermediate"
+      },
+      {
+        "price": 4100.0,
+        "type": "swing_low",
+        "timeframe": "1W",
+        "date": "2026-03-23",
+        "significance": "major"
+      },
+      {
+        "price": 4510.1,
+        "type": "swing_low",
+        "timeframe": "1W",
+        "date": "2026-05-04",
+        "significance": "minor"
+      },
+      {
+        "price": 3955.4,
+        "type": "swing_low",
+        "timeframe": "1W",
+        "date": "2026-06-29",
+        "significance": "major"
+      },
+      {
+        "price": 3963.0,
+        "type": "swing_low",
+        "timeframe": "1W",
+        "date": "2026-07-13",
+        "significance": "intermediate"
+      },
+      {
+        "price": 4329.2,
+        "type": "swing_low",
+        "timeframe": "1W",
+        "date": "2026-08-31",
+        "significance": "intermediate"
+      },
+      {
+        "price": 4091.2,
+        "type": "swing_low",
+        "timeframe": "1W",
+        "date": "2026-10-05",
+        "significance": "minor"
+      },
+      {
+        "price": 3879.3,
+        "type": "swing_low",
+        "timeframe": "1W",
+        "date": "2026-10-26",
+        "significance": "intermediate"
+      },
+      {
+        "price": 3425.2,
+        "type": "swing_low",
+        "timeframe": "1W",
+        "date": "2026-11-23",
+        "significance": "major"
+      },
+      {
+        "price": 4273.3,
+        "type": "swing_low",
+        "timeframe": "1D",
+        "date": "2026-09-16",
+        "significance": "intermediate"
+      },
+      {
+        "price": 4143.1,
+        "type": "swing_low",
+        "timeframe": "1D",
+        "date": "2026-09-28",
+        "significance": "minor"
+      },
+      {
+        "price": 4091.2,
+        "type": "swing_low",
+        "timeframe": "1D",
+        "date": "2026-10-07",
+        "significance": "intermediate"
+      },
+      {
+        "price": 3989.1,
+        "type": "swing_low",
+        "timeframe": "1D",
+        "date": "2026-10-23",
+        "significance": "minor"
+      },
+      {
+        "price": 3879.3,
+        "type": "swing_low",
+        "timeframe": "1D",
+        "date": "2026-10-30",
+        "significance": "major"
+      },
+      {
+        "price": 3856.7,
+        "type": "swing_low",
+        "timeframe": "1D",
+        "date": "2026-11-12",
+        "significance": "minor"
+      },
+      {
+        "price": 3502.9,
+        "type": "swing_low",
+        "timeframe": "1D",
+        "date": "2026-11-20",
+        "significance": "intermediate"
+      },
+      {
+        "price": 3425.2,
+        "type": "swing_low",
+        "timeframe": "1D",
+        "date": "2026-11-25",
+        "significance": "major"
+      },
+      {
+        "price": 3453.8,
+        "type": "swing_low",
+        "timeframe": "4H",
+        "date": "2026-11-25 07:00",
+        "significance": "major"
+      },
+      {
+        "price": 3502.9,
+        "type": "swing_low",
+        "timeframe": "4H",
+        "date": "2026-11-20 11:00",
+        "significance": "intermediate"
+      },
+      {
+        "price": 3511.3,
+        "type": "swing_low",
+        "timeframe": "4H",
+        "date": "2026-11-24 23:00",
+        "significance": "minor"
+      },
+      {
+        "price": 3515.4,
+        "type": "swing_low",
+        "timeframe": "4H",
+        "date": "2026-11-22 23:00",
+        "significance": "minor"
+      },
+      {
+        "price": 3571.6,
+        "type": "swing_low",
+        "timeframe": "4H",
+        "date": "2026-11-25 15:00",
+        "significance": "minor"
+      },
+      {
+        "price": 3606.4,
+        "type": "swing_low",
+        "timeframe": "4H",
+        "date": "2026-11-24 03:00",
+        "significance": "minor"
+      },
+      {
+        "price": 3672.6,
+        "type": "swing_low",
+        "timeframe": "4H",
+        "date": "2026-11-29 23:00",
+        "significance": "minor"
+      },
+      {
+        "price": 3694.5,
+        "type": "swing_low",
+        "timeframe": "4H",
+        "date": "2026-11-18 19:00",
+        "significance": "minor"
+      },
+      {
+        "price": 3453.8,
+        "type": "swing_low",
+        "timeframe": "30m",
+        "date": "2026-11-25 10:00",
+        "significance": "major"
+      },
+      {
+        "price": 3562.9,
+        "type": "swing_low",
+        "timeframe": "30m",
+        "date": "2026-11-25 14:30",
+        "significance": "intermediate"
+      },
+      {
+        "price": 3578.8,
+        "type": "swing_low",
+        "timeframe": "30m",
+        "date": "2026-11-25 20:00",
+        "significance": "intermediate"
+      },
+      {
+        "price": 3642.7,
+        "type": "swing_low",
+        "timeframe": "30m",
+        "date": "2026-11-27 10:30",
+        "significance": "minor"
+      },
+      {
+        "price": 3685.7,
+        "type": "swing_low",
+        "timeframe": "30m",
+        "date": "2026-11-29 21:30",
+        "significance": "minor"
+      },
+      {
+        "price": 3672.6,
+        "type": "swing_low",
+        "timeframe": "30m",
+        "date": "2026-11-30 00:30",
+        "significance": "intermediate"
+      }
+    ],
+    "fib_levels": [
+      {
+        "price": 4069.4,
+        "type": "fib_level",
+        "ratio": "0.382",
+        "of_move": "1615.1 to 5586.2",
+        "direction": "retrace"
+      },
+      {
+        "price": 3600.6,
+        "type": "fib_level",
+        "ratio": "0.5",
+        "of_move": "1615.1 to 5586.2",
+        "direction": "retrace"
+      },
+      {
+        "price": 3132.1,
+        "type": "fib_level",
+        "ratio": "0.618",
+        "of_move": "1615.1 to 5586.2",
+        "direction": "retrace"
+      },
+      {
+        "price": 3747.2,
+        "type": "fib_level",
+        "ratio": "0.618",
+        "of_move": "A 5586.2 to 3955.4 projected from B 4755.0",
+        "direction": "extension"
+      },
+      {
+        "price": 3473.2,
+        "type": "fib_level",
+        "ratio": "0.786",
+        "of_move": "A 5586.2 to 3955.4 projected from B 4755.0",
+        "direction": "extension"
+      },
+      {
+        "price": 3124.2,
+        "type": "fib_level",
+        "ratio": "1.0",
+        "of_move": "A 5586.2 to 3955.4 projected from B 4755.0",
+        "direction": "extension"
+      },
+      {
+        "price": 4260.9,
+        "type": "fib_level",
+        "ratio": "0.382",
+        "of_move": "4755.0 to 3955.4",
+        "direction": "retrace"
+      },
+      {
+        "price": 4578.4,
+        "type": "fib_level",
+        "ratio": "0.382",
+        "of_move": "5586.2 to 3955.4",
+        "direction": "retrace"
+      },
+      {
+        "price": 4164.2,
+        "type": "fib_level",
+        "ratio": "0.382",
+        "of_move": "4755.0 to 3683.9 (C leg so far)",
+        "direction": "retrace"
+      },
+      {
+        "price": 3933.2,
+        "type": "fib_level",
+        "ratio": "0.382",
+        "of_move": "4755.0 to 3425.2",
+        "direction": "retrace"
+      },
+      {
+        "price": 4090.1,
+        "type": "fib_level",
+        "ratio": "0.5",
+        "of_move": "4755.0 to 3425.2",
+        "direction": "retrace"
+      },
+      {
+        "price": 4247.0,
+        "type": "fib_level",
+        "ratio": "0.618",
+        "of_move": "4755.0 to 3425.2",
+        "direction": "retrace"
+      },
+      {
+        "price": 4470.4,
+        "type": "fib_level",
+        "ratio": "0.786",
+        "of_move": "4755.0 to 3425.2",
+        "direction": "retrace"
+      },
+      {
+        "price": 4192.6,
+        "type": "fib_level",
+        "ratio": "0.382",
+        "of_move": "5434.1 to 3425.2",
+        "direction": "retrace"
+      },
+      {
+        "price": 4429.7,
+        "type": "fib_level",
+        "ratio": "0.5",
+        "of_move": "5434.1 to 3425.2",
+        "direction": "retrace"
+      },
+      {
+        "price": 4666.7,
+        "type": "fib_level",
+        "ratio": "0.618",
+        "of_move": "5434.1 to 3425.2",
+        "direction": "retrace"
+      },
+      {
+        "price": 3305.5,
+        "type": "fib_level",
+        "ratio": "1.0",
+        "of_move": "wave (i) 4755.0 to 4329.2 projected from 3731.3",
+        "direction": "extension"
+      },
+      {
+        "price": 3042.4,
+        "type": "fib_level",
+        "ratio": "1.618",
+        "of_move": "wave (i) 4755.0 to 4329.2 projected from 3731.3",
+        "direction": "extension"
+      },
+      {
+        "price": 3676.2,
+        "type": "fib_level",
+        "ratio": "0.236",
+        "of_move": "4488.8 high (2026-09-08) to 3425.2 low (2026-11-25)",
+        "direction": "retrace"
+      },
+      {
+        "price": 3831.5,
+        "type": "fib_level",
+        "ratio": "0.382",
+        "of_move": "4488.8 high to 3425.2 low",
+        "direction": "retrace"
+      },
+      {
+        "price": 3957.0,
+        "type": "fib_level",
+        "ratio": "0.5",
+        "of_move": "4488.8 high to 3425.2 low",
+        "direction": "retrace"
+      },
+      {
+        "price": 4082.5,
+        "type": "fib_level",
+        "ratio": "0.618",
+        "of_move": "4488.8 high to 3425.2 low",
+        "direction": "retrace"
+      },
+      {
+        "price": 3705.0,
+        "type": "fib_level",
+        "ratio": "0.382",
+        "of_move": "4157.7 high (2026-11-09) to 3425.2 low",
+        "direction": "retrace"
+      },
+      {
+        "price": 3791.5,
+        "type": "fib_level",
+        "ratio": "0.5",
+        "of_move": "4157.7 high to 3425.2 low",
+        "direction": "retrace"
+      },
+      {
+        "price": 3877.9,
+        "type": "fib_level",
+        "ratio": "0.618",
+        "of_move": "4157.7 high to 3425.2 low",
+        "direction": "retrace"
+      },
+      {
+        "price": 4000.9,
+        "type": "fib_level",
+        "ratio": "0.786",
+        "of_move": "4157.7 high to 3425.2 low",
+        "direction": "retrace"
+      },
+      {
+        "price": 3570.6,
+        "type": "fib_level",
+        "ratio": "0.382",
+        "of_move": "3759.5 high to 3453.8 low",
+        "direction": "retrace"
+      },
+      {
+        "price": 3606.7,
+        "type": "fib_level",
+        "ratio": "0.5",
+        "of_move": "3759.5 high to 3453.8 low",
+        "direction": "retrace"
+      },
+      {
+        "price": 3642.7,
+        "type": "fib_level",
+        "ratio": "0.618",
+        "of_move": "3759.5 high to 3453.8 low",
+        "direction": "retrace"
+      },
+      {
+        "price": 3694.1,
+        "type": "fib_level",
+        "ratio": "0.786",
+        "of_move": "3759.5 high to 3453.8 low",
+        "direction": "retrace"
+      },
+      {
+        "price": 3759.5,
+        "type": "fib_level",
+        "ratio": "1.0",
+        "of_move": "3759.5 high to 3453.8 low",
+        "direction": "retrace"
+      },
+      {
+        "price": 3625.3,
+        "type": "fib_level",
+        "ratio": "0.382",
+        "of_move": "3453.8 low to 3731.3 high",
+        "direction": "retrace"
+      },
+      {
+        "price": 3592.6,
+        "type": "fib_level",
+        "ratio": "0.5",
+        "of_move": "3453.8 low to 3731.3 high",
+        "direction": "retrace"
+      },
+      {
+        "price": 3559.8,
+        "type": "fib_level",
+        "ratio": "0.618",
+        "of_move": "3453.8 low to 3731.3 high",
+        "direction": "retrace"
+      },
+      {
+        "price": 3513.2,
+        "type": "fib_level",
+        "ratio": "0.786",
+        "of_move": "3453.8 low to 3731.3 high",
+        "direction": "retrace"
+      },
+      {
+        "price": 3870.1,
+        "type": "fib_level",
+        "ratio": "1.0",
+        "of_move": "c = a (277.5) projected from a 3592.6 wave-b low",
+        "direction": "extension"
+      },
+      {
+        "price": 3804.0,
+        "type": "fib_level",
+        "ratio": "1.0",
+        "of_move": "wave 5 = wave 1 (131.4) projected from 3672.6",
+        "direction": "extension"
+      },
+      {
+        "price": 3667.0,
+        "type": "fib_level",
+        "ratio": "0.382",
+        "of_move": "3562.9 to 3731.3",
+        "direction": "retrace"
+      },
+      {
+        "price": 3647.1,
+        "type": "fib_level",
+        "ratio": "0.5",
+        "of_move": "3562.9 to 3731.3",
+        "direction": "retrace"
+      },
+      {
+        "price": 3627.2,
+        "type": "fib_level",
+        "ratio": "0.618",
+        "of_move": "3562.9 to 3731.3",
+        "direction": "retrace"
+      },
+      {
+        "price": 3885.2,
+        "type": "fib_level",
+        "ratio": "1.618",
+        "of_move": "3453.8 to 3585.2 projected from 3672.6",
+        "direction": "extension"
+      }
+    ],
+    "consolidation_ranges": [
+      {
+        "price_low": 3955.4,
+        "price_high": 4917.7,
+        "type": "consolidation_range",
+        "timeframe": "3M",
+        "start_date": "2026-06-30",
+        "end_date": "2026-09-30",
+        "bars": 2
+      },
+      {
+        "price_low": 3955.4,
+        "price_high": 4755.0,
+        "type": "consolidation_range",
+        "timeframe": "1M",
+        "start_date": "2026-04",
+        "end_date": "2026-10",
+        "bars": 7
+      },
+      {
+        "price_low": 3955.4,
+        "price_high": 4215.5,
+        "type": "consolidation_range",
+        "timeframe": "1W",
+        "start_date": "2026-06-22",
+        "end_date": "2026-07-27",
+        "bars": 6
+      },
+      {
+        "price_low": 4273.3,
+        "price_high": 4488.8,
+        "type": "consolidation_range",
+        "timeframe": "1W",
+        "start_date": "2026-09-07",
+        "end_date": "2026-09-21",
+        "bars": 3
+      },
+      {
+        "price_low": 4510.1,
+        "price_high": 4783.4,
+        "type": "consolidation_range",
+        "timeframe": "1W",
+        "start_date": "2026-04-27",
+        "end_date": "2026-05-11",
+        "bars": 3
+      },
+      {
+        "price_low": 4091.2,
+        "price_high": 4259.0,
+        "type": "consolidation_range",
+        "timeframe": "1D",
+        "start_date": "2026-09-28",
+        "end_date": "2026-10-21",
+        "bars": 18
+      },
+      {
+        "price_low": 3856.7,
+        "price_high": 4157.7,
+        "type": "consolidation_range",
+        "timeframe": "1D",
+        "start_date": "2026-10-30",
+        "end_date": "2026-11-12",
+        "bars": 10
+      },
+      {
+        "price_low": 3599.9,
+        "price_high": 3691.0,
+        "type": "consolidation_range",
+        "timeframe": "4H",
+        "start_date": "2026-11-23 03:00",
+        "end_date": "2026-11-24 03:00",
+        "bars": 7
+      },
+      {
+        "price_low": 3511.3,
+        "price_high": 3574.6,
+        "type": "consolidation_range",
+        "timeframe": "4H",
+        "start_date": "2026-11-24 11:00",
+        "end_date": "2026-11-25 03:00",
+        "bars": 5
+      },
+      {
+        "price_low": 3571.6,
+        "price_high": 3634.7,
+        "type": "consolidation_range",
+        "timeframe": "4H",
+        "start_date": "2026-11-25 15:00",
+        "end_date": "2026-11-25 23:00",
+        "bars": 3
+      },
+      {
+        "price_low": 3578.8,
+        "price_high": 3634.7,
+        "type": "consolidation_range",
+        "timeframe": "30m",
+        "start_date": "2026-11-25 15:00",
+        "end_date": "2026-11-25 23:30",
+        "bars": 16
+      },
+      {
+        "price_low": 3642.7,
+        "price_high": 3675.9,
+        "type": "consolidation_range",
+        "timeframe": "30m",
+        "start_date": "2026-11-27 09:30",
+        "end_date": "2026-11-27 12:30",
+        "bars": 7
+      },
+      {
+        "price_low": 3672.6,
+        "price_high": 3703.5,
+        "type": "consolidation_range",
+        "timeframe": "30m",
+        "start_date": "2026-11-29 21:00",
+        "end_date": "2026-11-30 01:30",
+        "bars": 7
+      }
+    ],
+    "equal_highs": [
+      {
+        "price": 4157.7,
+        "type": "equal_highs",
+        "timeframe": "1W",
+        "count": 2,
+        "description": "4155.8 (2026-11-02) and 4157.7 (2026-11-09). Failed wave-(iii) internal rally, sell-side trap high."
+      },
+      {
+        "price": 4171.4,
+        "type": "equal_highs",
+        "timeframe": "1W",
+        "count": 2,
+        "description": "4170.7/4171.4 (2026-07-20 and 2026-07-27). Base ceiling, cleared 2026-08-03."
+      },
+      {
+        "price": 4157.7,
+        "type": "equal_highs",
+        "timeframe": "1D",
+        "count": 2,
+        "description": "4155.8 (2026-11-05) and 4157.7 (2026-11-09); buy-side liquidity and daily CHoCH trigger"
+      },
+      {
+        "price": 3731.3,
+        "type": "equal_highs",
+        "timeframe": "4H",
+        "count": 2,
+        "description": "3729.4 (2026-11-29 15:00) and 3731.3 (2026-11-29 19:00): buy-side liquidity under the 3759.5 supply"
+      },
+      {
+        "price": 3676.7,
+        "type": "equal_highs",
+        "timeframe": "4H",
+        "count": 2,
+        "description": "3676.2 (2026-11-23 11:00) and 3676.7 (2026-11-23 19:00): taken out on 2026-11-29"
+      },
+      {
+        "price": 3701.3,
+        "type": "equal_highs",
+        "timeframe": "30m",
+        "count": 3,
+        "description": "3700.2 (11-29 21:00), 3703.5 (11-30 00:00), 3701.3 (11-30 01:00); pullback ceiling with resting buy-stop liquidity"
+      },
+      {
+        "price": 3615.2,
+        "type": "equal_highs",
+        "timeframe": "30m",
+        "count": 3,
+        "description": "3615.2 / 3617.8 / 3619.8 (11-25 15:00\u201318:00); broken, now support"
+      }
+    ],
+    "equal_lows": [
+      {
+        "price": 3959.2,
+        "type": "equal_lows",
+        "timeframe": "3M",
+        "count": 2,
+        "description": "3955.4 (Q2) / 3963.0 (Q3) sell-side pool, swept by the Q4 C-leg; now flipped resistance"
+      },
+      {
+        "price": 3955.4,
+        "type": "equal_lows",
+        "timeframe": "1M",
+        "count": 2,
+        "description": "Lows at 3955.4 and 3963.0, swept by the C leg in 2026-11"
+      },
+      {
+        "price": 3955.4,
+        "type": "equal_lows",
+        "timeframe": "1W",
+        "count": 2,
+        "description": "3955.4/3963.0 A/W terminal pool. Swept 2026-10-26."
+      },
+      {
+        "price": 4091.2,
+        "type": "equal_lows",
+        "timeframe": "1W",
+        "count": 2,
+        "description": "4091.2/4095.0 (2026-10-05 and 2026-10-12). Swept 2026-10-19."
+      },
+      {
+        "price": 4091.2,
+        "type": "equal_lows",
+        "timeframe": "1D",
+        "count": 2,
+        "description": "4091.2 (2026-10-07) and 4095.0 (2026-10-14); swept on 2026-10-22"
+      },
+      {
+        "price": 3989.1,
+        "type": "equal_lows",
+        "timeframe": "1D",
+        "count": 2,
+        "description": "3989.1 (2026-10-23) and 3990.9 (2026-10-26); swept on 2026-10-30"
+      },
+      {
+        "price": 3502.9,
+        "type": "equal_lows",
+        "timeframe": "4H",
+        "count": 2,
+        "description": "3502.9 (2026-11-20 11:00) and 3503.8 (2026-11-20 15:00): swept by the 2026-11-25 flush"
+      },
+      {
+        "price": 3511.3,
+        "type": "equal_lows",
+        "timeframe": "4H",
+        "count": 2,
+        "description": "3511.3 (2026-11-24 23:00) and 3511.8 (2026-11-25 03:00): shelf lows swept into the 3453.8 climax"
+      },
+      {
+        "price": 3686.1,
+        "type": "equal_lows",
+        "timeframe": "30m",
+        "count": 3,
+        "description": "3686.1 / 3685.7 / 3686.5 (11-29 21:00 to 11-30 00:00); swept by the 00:30 bar to 3672.6"
+      }
+    ]
+  },
+  "market_structure_read": {
+    "dominant_frameworks_used": [
+      "Elliott Wave",
+      "Fibonacci Retracement",
+      "Fibonacci Extension",
+      "Liquidity / Market Structure",
+      "Intermarket (real yields, DXY, gold/silver ratio)",
+      "Fibonacci",
+      "Market Structure (BOS/liquidity)",
+      "Intermarket",
+      "Market Structure (BOS/CHoCH)",
+      "Volume Analysis",
+      "Fair Value Gaps",
+      "Wyckoff"
+    ],
+    "highest_tf_wave_read": "3M (quarterly) read, refreshed from the cached snapshot. 41 quarterly bars are on file; no fresh quarterly OHLCV was supplied, so the developing 2026-Q4 bar is described from the known Q4 high (4259.0) and the current print of 3683.9, which is the lowest price of the quarter so far. The Supercycle structure is: Supercycle (I) ran from the 2022-Q4 low at 1615.1 (2022-12-31) to the 2026-Q1 blow-off wick at 5586.2 (2026-03-31), a 3971.1-point advance. The top month (2026-01) printed a shooting star on 6.08M volume and closed at 4745.1, more than 840 points below its high, which is classic terminal-wave exhaustion. The decline since then is clearly corrective at quarterly degree. 2026-Q2 dropped to 3955.4 (2026-06-30), printing a 4917.7 rebound high inside the quarter, for Leg A = 5586.2\u22123955.4 = 1630.8 points. 2026-Q3 retested from below to 4755.0 (2026-09-30), a 0.49 retrace of A, which is a normal zigzag B. Q3 held a 3963.0 low that formed a 3955.4/3963.0 equal-low pool. 2026-Q4 opened with a lower high at 4259.0, exactly the 0.382 retrace of 4755.0\u21923955.4 (4260.9). It then swept the equal-low pool, broke the 3835.2 November low that the prior run used as Scenario A's confirmation trigger, and is now trading at 3683.9. That puts price inside the 3600.6\u20133747.2 quarterly demand. It has already traded through C=0.618A (4755.0\u22121007.8 = 3747.2) and sits 83 points above the 0.5 retrace of Supercycle (I) (5586.2\u22121985.6 = 3600.6). The next confluences are C=0.786A at 3473.2, the 2025-Q2 Cycle I/III pivot at 3485.6 (the hard floor for the Cycle IV degree alternative), and then C=A at 3124.2, which overlaps the 0.618 retrace at 3132.1. Quarterly closes: Q2 and Q3 both closed inside 3955\u20134917. A Q4 close below 3955.4 would be the first quarterly close beneath the A-wave low, confirming C-wave acceleration rather than a flat. Macro inputs support the downside read: the nominal 10Y is 4.94% and rising on both the 5d and 20d windows, inflation expectations are falling (a real-yield headwind), DXY is firm at 104.19, and the gold/silver ratio has expanded from 78.3 to 82.8, which is deflationary and risk-off. The COT block is zero-filled and unusable. The quarterly volume series was not resupplied, so volume confirmation leans on the 6.08M 2026-01 blow-off month only. Net: a three-wave decline from the Supercycle top with C in progress. The open question is degree and depth: 3600\u20133473 (Supercycle (II) C=0.786A, or Cycle IV holding above 3485.6) versus 3124\u20133132 (C=A / double three).\n\nNo new monthly OHLCV was supplied for this step. The source holds 52 monthly bars, but the payload carries only a cached snapshot, and no new 1M period has opened since the 2026-10 analysis. This read therefore refines the prior monthly structure using prices already established on file; it does not re-derive bar-level detail. The secular structure is anchored at the 2022-12 low of 1615.1. The blow-off top at 5586.2 printed in the 2026-01 month as a shooting star on 6.08M volume. That bar closed at 4745.1, more than 840 points below its high, which is the highest-volume distribution bar on the chart and the terminal signature of Supercycle (I) or Cycle III. The highest weekly print visible on the lower-tier window is 5434.1 (2026-03-02), consistent with the January top having been retested and failing. The first monthly decline leg went through 4100.0 in late 2026-03 and bottomed at 3955.4 in Q2 2026, where it formed equal lows with 3963.0. The counter-rally then carried to 4755.0 in Q3, a 0.49 retrace that fits zigzag norms rather than a flat, which would need a retrace of 0.9 or more. The current leg from 4755.0 produced a lower high at 4259.0 early in Q4, then broke the 3955.4/3963.0 equal-low liquidity pool and the 3835.2 lower-tier confirmation. It now trades at 3683.9, 1071.1 points below 4755.0, or 0.657 of the first leg. That leg has already overshot the C=0.618A level at 3747.2 without monthly hesitation, which is impulsive C-wave personality. The developing 2026-11 bar is the widest-range bearish month since the top. Its monthly close relative to 3747.2 matters: a close back above it would hint at an exhaustion wick, while a close near the lows keeps the 3600.6 (0.5 of (I)) and 3473.2/3485.6 (C=0.786A plus the 2025 pivot) cluster magnetic. Macro remains a headwind for gold: the 10Y yield is 4.94% and rising, inflation expectations are falling, DXY is 104.19, and the gold/silver ratio has expanded from 78.3 to 82.8. The COT fields are all zero, so positioning data is unusable this run. Limitations: no monthly volume beyond 2026-01 was supplied, and pivot dates for 3955.4 and 4755.0 are carried at quarterly resolution, so confidence in exact monthly timing is reduced.",
+    "mid_tf_wave_read": "The 1W window holds 40 bars from 2026-03-02 to the partial 2026-11-30 bar. It changes the higher-timeframe picture in one critical way. The 3M/1M reads treated 3683.9 as the quarter's low, but the weekly data shows the week of 2026-11-23 printed a low of 3425.2. That is already below the 3485.6 Cycle I/IV overlap floor, below C=0.786A at 3473.2, and below 0.5 of (I) at 3600.6.\n\nA leg structure: The 5586.2 top sits before this window. The first visible bar (2026-03-02, high 5434.1, close 5158.7, 960,060 volume) is the failed retest. The decline to 4100.0 (2026-03-23, 1,175,377 volume, the second-highest in the window) was impulsive. It was followed by a three-week corrective rally to 4917.7 (2026-04-13). A drawn-out, overlapping grind then ran to 3955.4 (2026-06-29) with a near-equal low at 3963.0 (2026-07-13). That final push was only 144.6 points beyond the 4100.0 low, after an 817.7-point bounce. This is weak for a third/fifth sequence. The weekly evidence therefore favors the A leg (5586.2\u21923955.4) being a three: a=4100.0, b=4917.7, c=3955.4, with c=0.648a. That weakens the single 5-3-5 zigzag reading and strengthens the double-zigzag interpretation.\n\nB leg: A six-bar base (3955.4\u20134215.5, 2026-06-22 to 2026-07-27) launched a rally on 2026-08-03 (+292.6 points, 782,281 volume) and 2026-08-17 (884,725 volume). It peaked at 4755.0 (2026-08-24) with a bearish outside close at 4529.9 on 949,950 volume. That bar was the distribution bar and the B/X terminal, a 0.49 retrace of A.\n\nC/Y leg from 4755.0: wave (i) fell to 4329.2 (2026-08-31, 937,167 volume) and wave (ii) bounced to 4488.8 (2026-09-07). Wave (iii) then unfolded as a stair-step of lower highs and lower lows: 4143.1 (2026-09-28), 4091.2/4095.0 equal lows, the 4242.3 lower high (2026-10-12), 3879.3 (2026-10-26), and a failed rally to 4155.8/4157.7 (equal highs, 2026-11-02 and 2026-11-09). The capitulation week of 2026-11-16 broke from 3904.3 to 3502.9 and closed at 3515.4 on 1,108,843 volume, the highest of the C leg. That is a third-wave volume signature. The week of 2026-11-23 swept to 3425.2 and then closed at 3639.6, a hammer with a 214-point lower wick on 858,576 volume. The partial current bar (3672.6\u20133731.3, 40,203 volume so far) is probing the bearish FVG at 3691.0\u20133856.7.\n\nC so far measures 4755.0\u21923425.2 = 1329.8 points = 0.815\u00d7A. Wave (iii) = 4488.8\u21923425.2 = 1063.6 = 2.50\u00d7(i) (425.8). That is a textbook extended third, which implies the current bounce is wave (iv), with room up to the 3879.3 breakdown pivot. The 4329.2 overlap limit is far above. A final (v) toward 3305.5 (v=i from 3731.3) would then follow.\n\nMarket structure: weekly BOS is bearish at every lower low. A CHoCH requires a weekly close above 4155.8/4157.7. Above 3879.3 would be the first warning.\n\nMacro backdrop: the 10Y is at 4.94% and rising, breakevens are falling, DXY is 104.19, and the G/S ratio expanded from 78.3 to 82.8. This is consistent with liquidation. COT data is zeroed and unusable.\n\nData-integrity notes: the HTF '4259.0' internal high does not appear on weekly bars; the nearest Q4 high is 4242.3 (2026-10-12). The HTF key levels are carried as given but should be reconciled downstream.\n\nThe 1D window covers 60 bars from 2026-09-04 to the partial 2026-11-30 bar. The whole window is the C/Y leg off the 4755.0 high (2026-08-24), and the daily chart subdivides it cleanly. The (ii) high prints on the daily at 4488.8 (2026-09-08, 217,162 volume). Price then ran a first decline to 4273.3 (2026-09-16), which carried the highest volume of that phase at 249,081. A corrective bounce reached 4439.8 (2026-09-18) on the lightest volume of the swing (142,919), which is classic wave-2 personality. The acceleration came on 2026-09-28: a 4315.6 to 4143.1 range bar on 229,031 volume, a break of structure below the 4278.3 low of 2026-09-24. After that, price spent 18 sessions (2026-09-28 to 2026-10-21) inside a 4091.2 to 4259.0 box. That box holds equal lows at 4091.2 (2026-10-07) and 4095.0 (2026-10-14), and its volume decayed to 102,772 on 2026-10-12. This is a sideways continuation range, not a base. The box broke on 2026-10-22 (4164.3 to 4036.8, 214,607 volume) and extended to 3879.3 on 2026-10-30 (237,470 volume). Price then made the only meaningful counter-rally of the leg: 3889.0 to 4155.8 (2026-11-05) on 232,561 volume on 2026-11-04. It failed at 4157.7 (2026-11-09), forming 4155.8/4157.7 equal highs. Those equal highs are the daily CHoCH trigger. Volume on the failure rally faded from 232,561 to 190,642, so the rally was corrective. The final thrust began 2026-11-10. Price fell 4156.2 to 4020.8, then 3856.7 (2026-11-12, 229,442), 3721.8 (2026-11-18, 244,253) and 3620.6 (2026-11-19), and climaxed on 2026-11-20 at 3638.1 to 3502.9. That bar carried 336,479 volume, the largest of the entire 60-bar window, which makes it the selling climax. On 2026-11-23 price reversed sharply (3552.3 to 3691.0, close 3651.4, 263,138 volume). It then slipped back to a marginal new low at 3425.2 on 2026-11-25 on only 124,601 volume. That bar closed at 3535.8, 110 points off its low. The new low came on 37% of the climax-bar volume, a textbook bullish volume divergence of the kind that marks a fifth wave or a terminal sub-wave. One data caveat applies: 2026-11-25 and 2026-11-27 report identical volume (124,601), which suggests a holiday-session data artifact. The divergence should therefore be weighted with some caution. Since the low, 2026-11-27 rallied to 3683.5. Today, 2026-11-30, opened with a gap above the 3588.9 high of 11-25, leaving a bullish FVG from 3588.9 to 3672.6. Price took out the 3691.0 swing high of 11-23 and reached 3731.3, a minor bullish BOS. Today's volume is only 40,203 because the bar is partial. Price is now pressing the 0.382 retrace of the final leg (4157.7 to 3425.2) at 3705.0 and has filled the 3638.1 to 3721.8 bearish FVG. Overhead, the 3759.5 to 3839.2 bearish FVG (formed 2026-11-18) and the 3831.5 to 3877.9 cluster are next. That cluster combines the 0.382 retrace of 4488.8 to 3425.2 with the 0.618 retrace of the final leg, and sits beside the 3879.3 pivot. Daily structure is still bearish: lower highs at 4439.8, 4259.0, 4233.7 and 4157.7. Only a daily close above 4157.7 would be a true CHoCH. The daily evidence is that a five-wave sequence from 4157.7 completed at 3425.2 with divergence. Whether that five ends C/Y (scenario D) or only (iii) of C (scenarios A and C) is the central question. The answer lies in the character of the bounce: a three into 3831.5 to 3877.9 favours A/C, while an impulsive five through 3879.3 favours D. Macro is unchanged and bearish for gold: the 10Y is at 4.94% and rising, breakevens are falling, and the G/S ratio has expanded to 82.8.\n\nThe 4H window covers 40 bars from 2026-11-18 11:00 to the live 2026-11-29 23:00 bar. It confirms the late-November liquidation-and-rebound sequence seen on the daily chart, but it corrects one key fact and adds a meaningful volume nuance.\n\nDATA CONFLICT: the lowest 4H print in this feed is 3453.8, on the 2026-11-25 07:00 bar (O 3518.7 / H 3558.8 / L 3453.8 / C 3472.6). That is not the 3425.2 carried by the 1W and 1D steps. The 28.6-point difference looks like a feed or contract mismatch. It does not rescue Scenario B, because 3453.8 is still 31.8 points below the 3485.6 Cycle I high. Below, I anchor 4H pivots to 3453.8 and treat 3425.2 as the HTF extreme.\n\nThe decline into that low starts at the 3759.5 high (2026-11-18 19:00). The leg broke down through 3672.6 on 2026-11-19 07:00 (55,574 volume). It then extended on the 2026-11-19 19:00 bar, a 109.5-point range down to 3518.5 on 73,072 volume. The 2026-11-20 07:00 bar (81,956) and 11:00 bar (62,104) printed the 3502.9 low, which ties with the 3503.8 low at 15:00 as equal lows.\n\nThe rebound to 3691.0 came on the 2026-11-23 07:00 bar, on 88,590 volume. That was wave iv on the daily count. It failed through the 3651.4\u21923564.5 bar on 2026-11-24 07:00 (83,870). Price then built a tight 3511.3\u20133574.6 shelf before the flush to 3453.8.\n\nCritically, the 3453.8 bar carried 96,900 volume, the highest in the window. The daily step described the final low as a low-volume divergence. On 4H it is the opposite: a high-volume selling climax. The next bar (2026-11-25 11:00, 3472.4\u21923573.9, 76,164) is a full bullish engulfing that reclaimed the whole shelf. That pairing (SC followed by an automatic rally) is the strongest 4H evidence for Scenario D.\n\nThe rally since then has a corrective personality:\n- Volume is thin. The 2026-11-25 15:00 bar printed 14,999, the 23:00 bar 4,449, and the 2026-11-29 15:00 bar 7,546.\n- It travels by gaps, not displacement. Price gapped from 3620.4 (2026-11-25 23:00) to 3671.2 (2026-11-27 07:00), leaving a 3626.7\u20133645.2 bullish FVG. A second gap opened on 2026-11-29 15:00 at 3692.8.\n- The leg topped at 3731.3 (2026-11-29 19:00, 17,987 volume). That bar rejected 69 points into the close, making 3729.4/3731.3 equal highs just under the 3720.9\u20133759.5 supply that originated the 2026-11-18 sell-off.\n- The current bar has pulled back to 3672.6 and is closing at 3683.9 on 9,101 volume. It has filled the 3675.9\u20133691.6 gap and is sitting on the top of the 2026-11-27 consolidation.\n\nThe advance 3453.8\u21923731.3 measures 277.5 points. It retraced 0.909 of the 3759.5\u21923453.8 leg (305.7 points). Internally it can be read two ways:\n- Five waves: 1 = 3585.2, 2 = 3571.6, 3 = 3731.3, 4 = 3672.6 now. This bullish reading is not yet complete and needs one more high. Wave 3 (159.7 points) is longer than wave 1 (131.4).\n- A completed wave a of a larger three, with wave b now starting.\n\nStructurally, the 3691.0 swing high (2026-11-23 07:00) is broken, a minor 4H BOS. No CHoCH of the higher downtrend exists until the 3759.5 origin is cleared.\n\nThe decisive 4H levels are:\n- 3585.2\u20133571.6 below. Losing this overlaps the would-be wave 1 and kills the five-wave bullish reading.\n- The 0.382\u20130.618 retrace band of the rally at 3625.3\u20133559.8, where a wave b would normally finish.\n- 3759.5 above, the 1.0 retrace of the last down-leg and the gateway to the daily 3831.5\u20133877.9 (iv) cluster.\n\nMacro remains a headwind: 10Y at 4.94% and rising, falling breakevens, and the G/S ratio expanding from 78.3 to 82.8. That backdrop sits better with a corrective bounce than with the start of a multi-quarter Cycle B.",
+    "lowest_tf_wave_read": "The 30m window runs from 2026-11-25 07:30 to the live 2026-11-30 01:30 bar, 50 bars across holiday-thinned sessions with gaps at 11-25 23:30 to 11-27 09:30 and 11-27 12:30 to 11-29 18:00. It covers the capitulation low, the rebound and the first pullback. It also pins three pivots more precisely than the 4H step did.\n\nCAPITULATION LOW. Selling accelerated from the 2026-11-25 07:30 open (3550.0). The 08:30 bar fell to 3493.8 on 16,733 volume, and the 09:30 bar probed 3481.1 on 16,359. The low printed on the 10:00 bar: O 3499.3 / H 3500.8 / L 3453.8 / C 3463.0. Its 18,492 volume is the heaviest of the entire window, which marks a classic selling climax. This 30m feed confirms 3453.8, not the 3425.2 carried by 1W/1D, so the feed discrepancy persists.\n\nTHE REBOUND. The 10:30 bar (3482.9 high, 10,916 volume) began an automatic rally. The thrust came at 12:00, a 3494.7\u21923527.6 bar to a 3546.1 high on 15,718 volume, which left an unfilled bullish FVG at 3496.8\u20133523.4. The 13:00 bar (3568.8 high, 15,205) extended it, and 14:00 topped at 3585.2 on only 5,430. The 14:30 bar dipped to 3562.9, which is lower than the 3571.6 the 4H step used for its wave 2 (3571.6 is the 15:00 bar's low). The 15:00 bar then broke out to 3615.2 on 6,227.\n\nThe rest of 11-25 was a 16-bar consolidation, 15:00\u201323:30, between 3578.8 and 3634.7:\n- An initial high at 3619.8 (18:00).\n- A shakeout to 3578.8 on the 20:00 bar (5,638 volume, a long lower wick).\n- A spike to 3634.7 at 21:30.\n- Volume shrinking to 1,400\u20133,000 throughout.\n\nThe 11-27 session gapped up to 3664.0, leaving a 3626.7\u20133651.9 gap that is still unfilled. It dipped to 3642.7 (10:30) and closed at 3674.6 under a 3675.9 high, all on 3.5\u20138.6k volume. The 11-29 session gapped again to 3692.8 and ran to 3729.4 on the 18:00 bar (5,085). It made the final high at 3731.3 on the 20:00 bar, which shows a 32-point upper wick and 6,389 volume, the session's heaviest bar. That is a rejection at the 4H 3720.9\u20133759.5 supply.\n\nTHE PULLBACK. Price fell from 3731.3 to equal lows at 3686.1/3685.7/3686.5 (21:00, 21:30, 00:00), bounced to equal highs near 3700.2\u20133703.5, then broke the equal lows. The 00:30 bar hit 3672.6 on 4,208 volume, filling the 3675.9\u20133691.6 weekend gap. A 01:00 retest stalled at 3701.3, and price now sits at 3683.9.\n\nThe pullback is so far a three: 3731.3\u21923685.7, then 3703.5, then 3672.6, with the last leg at 0.68\u00d7 the first. Its depth is 58.7 points, 0.35 of 3562.9\u21923731.3 and 0.21 of the whole 277.5-point rebound.\n\nWAVE STRUCTURE OF THE REBOUND. The rebound 3453.8\u21923731.3 subdivides most naturally as a three, with the second leg at 0.92\u00d7 the first:\n- (a) = 3453.8\u21923619.8, 166.0 points.\n- (b) = 3578.8, a 0.25 retrace.\n- (c) = 3731.3, 152.5 points.\n\nIt also carries corrective personality. The two thrust bars (15.2k and 15.7k) came in the first two hours, and every later advance progressed by gaps on 2\u20136k volume. This favours a corrective (iv) for A/C. A three-wave first leg specifically suggests that (iv) is unfolding as a flat (3-3-5) rather than a zigzag, which allows a deeper b.\n\nA valid impulse count also exists, and it keeps D alive:\n- Wave 1 = 3585.2.\n- Wave 2 = 3562.9.\n- Wave 3 = 3731.3, which is 168.4 points or 1.28\u00d7 wave 1, and subdivides with sub-(i) 3619.8 and sub-(ii) 3578.8.\n- Wave 4 is testing at 3672.6, roughly the 0.382 retrace at 3667.0.\n\nKEY TRIGGERS.\n- For D, the 3642.7\u20133654.3 demand block and the 3626.7\u20133651.9 gap must hold. A break of 3585.2 voids D's impulse.\n- For A/C, a 30m close back above 3703.5 with expanding volume would argue the pullback is finished early. A loss of 3642.7 opens the b target band at 3625.3\u20133559.8.",
+    "cross_tf_coherence": "transitional"
+  },
+  "narratives": {
+    "3M": "3M (quarterly) read, refreshed from the cached snapshot. 41 quarterly bars are on file; no fresh quarterly OHLCV was supplied, so the developing 2026-Q4 bar is described from the known Q4 high (4259.0) and the current print of 3683.9, which is the lowest price of the quarter so far. The Supercycle structure is: Supercycle (I) ran from the 2022-Q4 low at 1615.1 (2022-12-31) to the 2026-Q1 blow-off wick at 5586.2 (2026-03-31), a 3971.1-point advance. The top month (2026-01) printed a shooting star on 6.08M volume and closed at 4745.1, more than 840 points below its high, which is classic terminal-wave exhaustion. The decline since then is clearly corrective at quarterly degree. 2026-Q2 dropped to 3955.4 (2026-06-30), printing a 4917.7 rebound high inside the quarter, for Leg A = 5586.2\u22123955.4 = 1630.8 points. 2026-Q3 retested from below to 4755.0 (2026-09-30), a 0.49 retrace of A, which is a normal zigzag B. Q3 held a 3963.0 low that formed a 3955.4/3963.0 equal-low pool. 2026-Q4 opened with a lower high at 4259.0, exactly the 0.382 retrace of 4755.0\u21923955.4 (4260.9). It then swept the equal-low pool, broke the 3835.2 November low that the prior run used as Scenario A's confirmation trigger, and is now trading at 3683.9. That puts price inside the 3600.6\u20133747.2 quarterly demand. It has already traded through C=0.618A (4755.0\u22121007.8 = 3747.2) and sits 83 points above the 0.5 retrace of Supercycle (I) (5586.2\u22121985.6 = 3600.6). The next confluences are C=0.786A at 3473.2, the 2025-Q2 Cycle I/III pivot at 3485.6 (the hard floor for the Cycle IV degree alternative), and then C=A at 3124.2, which overlaps the 0.618 retrace at 3132.1. Quarterly closes: Q2 and Q3 both closed inside 3955\u20134917. A Q4 close below 3955.4 would be the first quarterly close beneath the A-wave low, confirming C-wave acceleration rather than a flat. Macro inputs support the downside read: the nominal 10Y is 4.94% and rising on both the 5d and 20d windows, inflation expectations are falling (a real-yield headwind), DXY is firm at 104.19, and the gold/silver ratio has expanded from 78.3 to 82.8, which is deflationary and risk-off. The COT block is zero-filled and unusable. The quarterly volume series was not resupplied, so volume confirmation leans on the 6.08M 2026-01 blow-off month only. Net: a three-wave decline from the Supercycle top with C in progress. The open question is degree and depth: 3600\u20133473 (Supercycle (II) C=0.786A, or Cycle IV holding above 3485.6) versus 3124\u20133132 (C=A / double three).",
+    "1M": "No new monthly OHLCV was supplied for this step. The source holds 52 monthly bars, but the payload carries only a cached snapshot, and no new 1M period has opened since the 2026-10 analysis. This read therefore refines the prior monthly structure using prices already established on file; it does not re-derive bar-level detail. The secular structure is anchored at the 2022-12 low of 1615.1. The blow-off top at 5586.2 printed in the 2026-01 month as a shooting star on 6.08M volume. That bar closed at 4745.1, more than 840 points below its high, which is the highest-volume distribution bar on the chart and the terminal signature of Supercycle (I) or Cycle III. The highest weekly print visible on the lower-tier window is 5434.1 (2026-03-02), consistent with the January top having been retested and failing. The first monthly decline leg went through 4100.0 in late 2026-03 and bottomed at 3955.4 in Q2 2026, where it formed equal lows with 3963.0. The counter-rally then carried to 4755.0 in Q3, a 0.49 retrace that fits zigzag norms rather than a flat, which would need a retrace of 0.9 or more. The current leg from 4755.0 produced a lower high at 4259.0 early in Q4, then broke the 3955.4/3963.0 equal-low liquidity pool and the 3835.2 lower-tier confirmation. It now trades at 3683.9, 1071.1 points below 4755.0, or 0.657 of the first leg. That leg has already overshot the C=0.618A level at 3747.2 without monthly hesitation, which is impulsive C-wave personality. The developing 2026-11 bar is the widest-range bearish month since the top. Its monthly close relative to 3747.2 matters: a close back above it would hint at an exhaustion wick, while a close near the lows keeps the 3600.6 (0.5 of (I)) and 3473.2/3485.6 (C=0.786A plus the 2025 pivot) cluster magnetic. Macro remains a headwind for gold: the 10Y yield is 4.94% and rising, inflation expectations are falling, DXY is 104.19, and the gold/silver ratio has expanded from 78.3 to 82.8. The COT fields are all zero, so positioning data is unusable this run. Limitations: no monthly volume beyond 2026-01 was supplied, and pivot dates for 3955.4 and 4755.0 are carried at quarterly resolution, so confidence in exact monthly timing is reduced.",
+    "1W": "The 1W window holds 40 bars from 2026-03-02 to the partial 2026-11-30 bar. It changes the higher-timeframe picture in one critical way. The 3M/1M reads treated 3683.9 as the quarter's low, but the weekly data shows the week of 2026-11-23 printed a low of 3425.2. That is already below the 3485.6 Cycle I/IV overlap floor, below C=0.786A at 3473.2, and below 0.5 of (I) at 3600.6.\n\nA leg structure: The 5586.2 top sits before this window. The first visible bar (2026-03-02, high 5434.1, close 5158.7, 960,060 volume) is the failed retest. The decline to 4100.0 (2026-03-23, 1,175,377 volume, the second-highest in the window) was impulsive. It was followed by a three-week corrective rally to 4917.7 (2026-04-13). A drawn-out, overlapping grind then ran to 3955.4 (2026-06-29) with a near-equal low at 3963.0 (2026-07-13). That final push was only 144.6 points beyond the 4100.0 low, after an 817.7-point bounce. This is weak for a third/fifth sequence. The weekly evidence therefore favors the A leg (5586.2\u21923955.4) being a three: a=4100.0, b=4917.7, c=3955.4, with c=0.648a. That weakens the single 5-3-5 zigzag reading and strengthens the double-zigzag interpretation.\n\nB leg: A six-bar base (3955.4\u20134215.5, 2026-06-22 to 2026-07-27) launched a rally on 2026-08-03 (+292.6 points, 782,281 volume) and 2026-08-17 (884,725 volume). It peaked at 4755.0 (2026-08-24) with a bearish outside close at 4529.9 on 949,950 volume. That bar was the distribution bar and the B/X terminal, a 0.49 retrace of A.\n\nC/Y leg from 4755.0: wave (i) fell to 4329.2 (2026-08-31, 937,167 volume) and wave (ii) bounced to 4488.8 (2026-09-07). Wave (iii) then unfolded as a stair-step of lower highs and lower lows: 4143.1 (2026-09-28), 4091.2/4095.0 equal lows, the 4242.3 lower high (2026-10-12), 3879.3 (2026-10-26), and a failed rally to 4155.8/4157.7 (equal highs, 2026-11-02 and 2026-11-09). The capitulation week of 2026-11-16 broke from 3904.3 to 3502.9 and closed at 3515.4 on 1,108,843 volume, the highest of the C leg. That is a third-wave volume signature. The week of 2026-11-23 swept to 3425.2 and then closed at 3639.6, a hammer with a 214-point lower wick on 858,576 volume. The partial current bar (3672.6\u20133731.3, 40,203 volume so far) is probing the bearish FVG at 3691.0\u20133856.7.\n\nC so far measures 4755.0\u21923425.2 = 1329.8 points = 0.815\u00d7A. Wave (iii) = 4488.8\u21923425.2 = 1063.6 = 2.50\u00d7(i) (425.8). That is a textbook extended third, which implies the current bounce is wave (iv), with room up to the 3879.3 breakdown pivot. The 4329.2 overlap limit is far above. A final (v) toward 3305.5 (v=i from 3731.3) would then follow.\n\nMarket structure: weekly BOS is bearish at every lower low. A CHoCH requires a weekly close above 4155.8/4157.7. Above 3879.3 would be the first warning.\n\nMacro backdrop: the 10Y is at 4.94% and rising, breakevens are falling, DXY is 104.19, and the G/S ratio expanded from 78.3 to 82.8. This is consistent with liquidation. COT data is zeroed and unusable.\n\nData-integrity notes: the HTF '4259.0' internal high does not appear on weekly bars; the nearest Q4 high is 4242.3 (2026-10-12). The HTF key levels are carried as given but should be reconciled downstream.",
+    "1D": "The 1D window covers 60 bars from 2026-09-04 to the partial 2026-11-30 bar. The whole window is the C/Y leg off the 4755.0 high (2026-08-24), and the daily chart subdivides it cleanly. The (ii) high prints on the daily at 4488.8 (2026-09-08, 217,162 volume). Price then ran a first decline to 4273.3 (2026-09-16), which carried the highest volume of that phase at 249,081. A corrective bounce reached 4439.8 (2026-09-18) on the lightest volume of the swing (142,919), which is classic wave-2 personality. The acceleration came on 2026-09-28: a 4315.6 to 4143.1 range bar on 229,031 volume, a break of structure below the 4278.3 low of 2026-09-24. After that, price spent 18 sessions (2026-09-28 to 2026-10-21) inside a 4091.2 to 4259.0 box. That box holds equal lows at 4091.2 (2026-10-07) and 4095.0 (2026-10-14), and its volume decayed to 102,772 on 2026-10-12. This is a sideways continuation range, not a base. The box broke on 2026-10-22 (4164.3 to 4036.8, 214,607 volume) and extended to 3879.3 on 2026-10-30 (237,470 volume). Price then made the only meaningful counter-rally of the leg: 3889.0 to 4155.8 (2026-11-05) on 232,561 volume on 2026-11-04. It failed at 4157.7 (2026-11-09), forming 4155.8/4157.7 equal highs. Those equal highs are the daily CHoCH trigger. Volume on the failure rally faded from 232,561 to 190,642, so the rally was corrective. The final thrust began 2026-11-10. Price fell 4156.2 to 4020.8, then 3856.7 (2026-11-12, 229,442), 3721.8 (2026-11-18, 244,253) and 3620.6 (2026-11-19), and climaxed on 2026-11-20 at 3638.1 to 3502.9. That bar carried 336,479 volume, the largest of the entire 60-bar window, which makes it the selling climax. On 2026-11-23 price reversed sharply (3552.3 to 3691.0, close 3651.4, 263,138 volume). It then slipped back to a marginal new low at 3425.2 on 2026-11-25 on only 124,601 volume. That bar closed at 3535.8, 110 points off its low. The new low came on 37% of the climax-bar volume, a textbook bullish volume divergence of the kind that marks a fifth wave or a terminal sub-wave. One data caveat applies: 2026-11-25 and 2026-11-27 report identical volume (124,601), which suggests a holiday-session data artifact. The divergence should therefore be weighted with some caution. Since the low, 2026-11-27 rallied to 3683.5. Today, 2026-11-30, opened with a gap above the 3588.9 high of 11-25, leaving a bullish FVG from 3588.9 to 3672.6. Price took out the 3691.0 swing high of 11-23 and reached 3731.3, a minor bullish BOS. Today's volume is only 40,203 because the bar is partial. Price is now pressing the 0.382 retrace of the final leg (4157.7 to 3425.2) at 3705.0 and has filled the 3638.1 to 3721.8 bearish FVG. Overhead, the 3759.5 to 3839.2 bearish FVG (formed 2026-11-18) and the 3831.5 to 3877.9 cluster are next. That cluster combines the 0.382 retrace of 4488.8 to 3425.2 with the 0.618 retrace of the final leg, and sits beside the 3879.3 pivot. Daily structure is still bearish: lower highs at 4439.8, 4259.0, 4233.7 and 4157.7. Only a daily close above 4157.7 would be a true CHoCH. The daily evidence is that a five-wave sequence from 4157.7 completed at 3425.2 with divergence. Whether that five ends C/Y (scenario D) or only (iii) of C (scenarios A and C) is the central question. The answer lies in the character of the bounce: a three into 3831.5 to 3877.9 favours A/C, while an impulsive five through 3879.3 favours D. Macro is unchanged and bearish for gold: the 10Y is at 4.94% and rising, breakevens are falling, and the G/S ratio has expanded to 82.8.",
+    "4H": "The 4H window covers 40 bars from 2026-11-18 11:00 to the live 2026-11-29 23:00 bar. It confirms the late-November liquidation-and-rebound sequence seen on the daily chart, but it corrects one key fact and adds a meaningful volume nuance.\n\nDATA CONFLICT: the lowest 4H print in this feed is 3453.8, on the 2026-11-25 07:00 bar (O 3518.7 / H 3558.8 / L 3453.8 / C 3472.6). That is not the 3425.2 carried by the 1W and 1D steps. The 28.6-point difference looks like a feed or contract mismatch. It does not rescue Scenario B, because 3453.8 is still 31.8 points below the 3485.6 Cycle I high. Below, I anchor 4H pivots to 3453.8 and treat 3425.2 as the HTF extreme.\n\nThe decline into that low starts at the 3759.5 high (2026-11-18 19:00). The leg broke down through 3672.6 on 2026-11-19 07:00 (55,574 volume). It then extended on the 2026-11-19 19:00 bar, a 109.5-point range down to 3518.5 on 73,072 volume. The 2026-11-20 07:00 bar (81,956) and 11:00 bar (62,104) printed the 3502.9 low, which ties with the 3503.8 low at 15:00 as equal lows.\n\nThe rebound to 3691.0 came on the 2026-11-23 07:00 bar, on 88,590 volume. That was wave iv on the daily count. It failed through the 3651.4\u21923564.5 bar on 2026-11-24 07:00 (83,870). Price then built a tight 3511.3\u20133574.6 shelf before the flush to 3453.8.\n\nCritically, the 3453.8 bar carried 96,900 volume, the highest in the window. The daily step described the final low as a low-volume divergence. On 4H it is the opposite: a high-volume selling climax. The next bar (2026-11-25 11:00, 3472.4\u21923573.9, 76,164) is a full bullish engulfing that reclaimed the whole shelf. That pairing (SC followed by an automatic rally) is the strongest 4H evidence for Scenario D.\n\nThe rally since then has a corrective personality:\n- Volume is thin. The 2026-11-25 15:00 bar printed 14,999, the 23:00 bar 4,449, and the 2026-11-29 15:00 bar 7,546.\n- It travels by gaps, not displacement. Price gapped from 3620.4 (2026-11-25 23:00) to 3671.2 (2026-11-27 07:00), leaving a 3626.7\u20133645.2 bullish FVG. A second gap opened on 2026-11-29 15:00 at 3692.8.\n- The leg topped at 3731.3 (2026-11-29 19:00, 17,987 volume). That bar rejected 69 points into the close, making 3729.4/3731.3 equal highs just under the 3720.9\u20133759.5 supply that originated the 2026-11-18 sell-off.\n- The current bar has pulled back to 3672.6 and is closing at 3683.9 on 9,101 volume. It has filled the 3675.9\u20133691.6 gap and is sitting on the top of the 2026-11-27 consolidation.\n\nThe advance 3453.8\u21923731.3 measures 277.5 points. It retraced 0.909 of the 3759.5\u21923453.8 leg (305.7 points). Internally it can be read two ways:\n- Five waves: 1 = 3585.2, 2 = 3571.6, 3 = 3731.3, 4 = 3672.6 now. This bullish reading is not yet complete and needs one more high. Wave 3 (159.7 points) is longer than wave 1 (131.4).\n- A completed wave a of a larger three, with wave b now starting.\n\nStructurally, the 3691.0 swing high (2026-11-23 07:00) is broken, a minor 4H BOS. No CHoCH of the higher downtrend exists until the 3759.5 origin is cleared.\n\nThe decisive 4H levels are:\n- 3585.2\u20133571.6 below. Losing this overlaps the would-be wave 1 and kills the five-wave bullish reading.\n- The 0.382\u20130.618 retrace band of the rally at 3625.3\u20133559.8, where a wave b would normally finish.\n- 3759.5 above, the 1.0 retrace of the last down-leg and the gateway to the daily 3831.5\u20133877.9 (iv) cluster.\n\nMacro remains a headwind: 10Y at 4.94% and rising, falling breakevens, and the G/S ratio expanding from 78.3 to 82.8. That backdrop sits better with a corrective bounce than with the start of a multi-quarter Cycle B.",
+    "30m": "The 30m window runs from 2026-11-25 07:30 to the live 2026-11-30 01:30 bar, 50 bars across holiday-thinned sessions with gaps at 11-25 23:30 to 11-27 09:30 and 11-27 12:30 to 11-29 18:00. It covers the capitulation low, the rebound and the first pullback. It also pins three pivots more precisely than the 4H step did.\n\nCAPITULATION LOW. Selling accelerated from the 2026-11-25 07:30 open (3550.0). The 08:30 bar fell to 3493.8 on 16,733 volume, and the 09:30 bar probed 3481.1 on 16,359. The low printed on the 10:00 bar: O 3499.3 / H 3500.8 / L 3453.8 / C 3463.0. Its 18,492 volume is the heaviest of the entire window, which marks a classic selling climax. This 30m feed confirms 3453.8, not the 3425.2 carried by 1W/1D, so the feed discrepancy persists.\n\nTHE REBOUND. The 10:30 bar (3482.9 high, 10,916 volume) began an automatic rally. The thrust came at 12:00, a 3494.7\u21923527.6 bar to a 3546.1 high on 15,718 volume, which left an unfilled bullish FVG at 3496.8\u20133523.4. The 13:00 bar (3568.8 high, 15,205) extended it, and 14:00 topped at 3585.2 on only 5,430. The 14:30 bar dipped to 3562.9, which is lower than the 3571.6 the 4H step used for its wave 2 (3571.6 is the 15:00 bar's low). The 15:00 bar then broke out to 3615.2 on 6,227.\n\nThe rest of 11-25 was a 16-bar consolidation, 15:00\u201323:30, between 3578.8 and 3634.7:\n- An initial high at 3619.8 (18:00).\n- A shakeout to 3578.8 on the 20:00 bar (5,638 volume, a long lower wick).\n- A spike to 3634.7 at 21:30.\n- Volume shrinking to 1,400\u20133,000 throughout.\n\nThe 11-27 session gapped up to 3664.0, leaving a 3626.7\u20133651.9 gap that is still unfilled. It dipped to 3642.7 (10:30) and closed at 3674.6 under a 3675.9 high, all on 3.5\u20138.6k volume. The 11-29 session gapped again to 3692.8 and ran to 3729.4 on the 18:00 bar (5,085). It made the final high at 3731.3 on the 20:00 bar, which shows a 32-point upper wick and 6,389 volume, the session's heaviest bar. That is a rejection at the 4H 3720.9\u20133759.5 supply.\n\nTHE PULLBACK. Price fell from 3731.3 to equal lows at 3686.1/3685.7/3686.5 (21:00, 21:30, 00:00), bounced to equal highs near 3700.2\u20133703.5, then broke the equal lows. The 00:30 bar hit 3672.6 on 4,208 volume, filling the 3675.9\u20133691.6 weekend gap. A 01:00 retest stalled at 3701.3, and price now sits at 3683.9.\n\nThe pullback is so far a three: 3731.3\u21923685.7, then 3703.5, then 3672.6, with the last leg at 0.68\u00d7 the first. Its depth is 58.7 points, 0.35 of 3562.9\u21923731.3 and 0.21 of the whole 277.5-point rebound.\n\nWAVE STRUCTURE OF THE REBOUND. The rebound 3453.8\u21923731.3 subdivides most naturally as a three, with the second leg at 0.92\u00d7 the first:\n- (a) = 3453.8\u21923619.8, 166.0 points.\n- (b) = 3578.8, a 0.25 retrace.\n- (c) = 3731.3, 152.5 points.\n\nIt also carries corrective personality. The two thrust bars (15.2k and 15.7k) came in the first two hours, and every later advance progressed by gaps on 2\u20136k volume. This favours a corrective (iv) for A/C. A three-wave first leg specifically suggests that (iv) is unfolding as a flat (3-3-5) rather than a zigzag, which allows a deeper b.\n\nA valid impulse count also exists, and it keeps D alive:\n- Wave 1 = 3585.2.\n- Wave 2 = 3562.9.\n- Wave 3 = 3731.3, which is 168.4 points or 1.28\u00d7 wave 1, and subdivides with sub-(i) 3619.8 and sub-(ii) 3578.8.\n- Wave 4 is testing at 3672.6, roughly the 0.382 retrace at 3667.0.\n\nKEY TRIGGERS.\n- For D, the 3642.7\u20133654.3 demand block and the 3626.7\u20133651.9 gap must hold. A break of 3585.2 voids D's impulse.\n- For A/C, a 30m close back above 3703.5 with expanding volume would argue the pullback is finished early. A loss of 3642.7 opens the b target band at 3625.3\u20133559.8."
+  },
+  "scenarios": [
+    {
+      "scenario_id": "A",
+      "label": "Supercycle (II) Zigzag \u2014 30m Shows (iv) Wave a as a Three to 3731.3, Flat b Toward 3625\u20133560, c to 3832\u20133878",
+      "probability_pct": 45,
+      "direction_bias": "BEARISH",
+      "supporting_timeframes": [
+        "3M",
+        "1M",
+        "1W",
+        "1D",
+        "4H",
+        "30m"
+      ],
+      "frameworks_used": [
+        "Elliott Wave",
+        "Fibonacci Retracement",
+        "Fibonacci Extension",
+        "Volume Analysis",
+        "Fair Value Gaps"
+      ],
+      "key_levels": {
+        "invalidation": 4157.7,
+        "confirmation": 3425.2
+      },
+      "wave_count": {
+        "wave_position_detail": "The higher-degree structure is unchanged. Supercycle (II) is a zigzag: A = 3955.4 (2026-06-29), B = 4755.0 (2026-08-24), and within C, (i) = 4329.2 and (ii) = 4488.8. (iii) ends at 3453.8 on the 2026-11-25 10:00 30m bar, which carried 18,492 volume, the window's maximum (3425.2 per 1W/1D).\n\nPrimary (iv) wave a (3453.8\u21923731.3) is subdivided here at Minute degree:\n- (a) = 3453.8\u21923619.8 (2026-11-25 18:00), 166.0 points.\n- (b) = 3578.8 (2026-11-25 20:00), a 0.25 retrace.\n- (c) = 3731.3 (2026-11-29 20:00), 152.5 points = 0.92\u00d7(a).\n\nWave a is therefore a three, which makes (iv) a probable flat (3-3-5). Minor b began at 3731.3. It is a three so far (3685.7, then 3703.5, then 3672.6 on 2026-11-30 00:30) and is expected to deepen to 3625.3\u20133559.8. A flat b could even approach 0.786\u20130.9 of a (3513\u20133482). After b, a five-wave c toward 3832\u20133878 is due, and then (v) takes out the low.",
+        "pattern_type": "Flat (3-3-5) as Primary (iv) inside a Zigzag (5-3-5) C",
+        "degree": "Minute",
+        "wave_completion_pct": 45,
+        "fibonacci_targets": [
+          "(c)=0.92\u00d7(a): 3578.8+152.5=3731.3 vs (a) 166.0",
+          "b at 0.382 of a: 3731.3\u22120.382\u00d7277.5=3625.3 (at the 3626.7\u20133651.9 gap base); at 0.5: 3592.6; at 0.618: 3559.8",
+          "Flat b at 0.786: 3513.2 (near the 3496.8\u20133523.4 FVG)",
+          "c=a from a 3592.6 b: 3592.6+277.5=3870.1 (daily 3831.5\u20133877.9 cluster)",
+          "(v)=(i) 425.8 from a 3870 top: 3444.2; C=A: 3124.2"
+        ],
+        "ew_rule_violations": "none. Wave b must hold the a origin at 3453.8; in an expanded flat b could exceed 3731.3, which would not invalidate. (iv) must stay below the (i) low at 4329.2. The 3453.8 vs 3425.2 feed discrepancy persists.",
+        "wave_pivots": [
+          {
+            "label": "0",
+            "price": 5586.2,
+            "date": "2026-03-31"
+          },
+          {
+            "label": "A",
+            "price": 3955.4,
+            "date": "2026-06-29"
+          },
+          {
+            "label": "B",
+            "price": 4755.0,
+            "date": "2026-08-24"
+          },
+          {
+            "label": "(i)",
+            "price": 4329.2,
+            "date": "2026-08-31"
+          },
+          {
+            "label": "(ii)",
+            "price": 4488.8,
+            "date": "2026-09-08"
+          },
+          {
+            "label": "(iii)",
+            "price": 3453.8,
+            "date": "2026-11-25 10:00"
+          },
+          {
+            "label": "(a)",
+            "price": 3619.8,
+            "date": "2026-11-25 18:00"
+          },
+          {
+            "label": "(b)",
+            "price": 3578.8,
+            "date": "2026-11-25 20:00"
+          },
+          {
+            "label": "a",
+            "price": 3731.3,
+            "date": "2026-11-29 20:00"
+          },
+          {
+            "label": "b",
+            "price": 3672.6,
+            "date": "2026-11-30 00:30"
+          }
+        ],
+        "wave_continuation": {
+          "basis_wave_start_price": 3731.3,
+          "basis_wave_end_price": 3453.8,
+          "projection_origin_price": 3731.3,
+          "extending_probability_pct": 70,
+          "targets": [
+            {
+              "price": 3625.3,
+              "ext_ratio": "0.382",
+              "stated_price": null
+            },
+            {
+              "price": 3592.55,
+              "ext_ratio": "0.5",
+              "stated_price": 3592.6
+            },
+            {
+              "price": 3559.81,
+              "ext_ratio": "0.618",
+              "stated_price": 3559.8
+            }
+          ],
+          "invalidation_price": 3703.5
+        }
+      },
+      "reasoning": "The 30m tape sharpens A's corrective read. The 277.5-point rebound divides into a clear three with legs of 166.0 and 152.5 points (c=0.92a), separated by a 3578.8 shakeout.\n\nVolume tells the same story. Real participation appeared only in the first two rally hours (15,718 and 15,205), right after the 18,492-volume climax. Everything later progressed through two session gaps on 1.4\u20136.4k bars. That is countertrend personality, not a W3 launch.\n\nThe 3731.3 top printed on the heaviest bar of its session (6,389), with a 32-point rejection wick inside the 4H 3720.9\u20133759.5 supply. The decline since has broken the 3686 equal lows and filled the weekend gap.\n\nBecause wave a is a three, the zigzag-(iv) label is refined to a flat. That implies a deeper b, likely into the unfilled 3626.7\u20133651.9 gap and the 3625.3 0.382 level, with 3592.6\u20133559.8 possible.\n\nThe macro backdrop is unchanged and supportive: rising 10Y yields (4.94%), falling breakevens and an expanding G/S ratio (78.3\u219282.8).\n\nA is nudged from 44% to 45%.\n\nRejected alternative: (iv) already ended at 3731.3. That would be too brief (0.26 of (iii)) and would leave the daily 0.382 level untouched. Tactically, a 30m close above 3703.5 on expanding volume without first losing 3642.7 would weaken the flat-b idea and favour D.\n\nOperative invalidation stays at 4157.7.",
+      "wave_count_history": [
+        {
+          "timeframe": "3M",
+          "wave_position_detail": "Supercycle (I) ran 1615.1 (2022-12-31) \u2192 5586.2 (2026-03-31). Supercycle (II) is unfolding as a 5-3-5 zigzag. A = 5586.2\u21923955.4 (2026-06-30), 1630.8 points. B = 3955.4\u21924755.0 (2026-09-30), a 0.49 retrace. C has run from 4755.0 to 3683.9 so far (1071.1 points, 0.657\u00d7A), with the 4259.0 Q4 internal lower high marking its wave 2. C is roughly 75\u201380% complete toward the 3600\u20133473 cluster.",
+          "pattern_type": "Zigzag (5-3-5)",
+          "degree": "Supercycle",
+          "wave_completion_pct": 78,
+          "fibonacci_targets": [
+            "C=0.618A: 4755.0\u22120.618\u00d71630.8 = 3747.2 (exceeded)",
+            "0.5 retrace of (I): 5586.2\u22120.5\u00d73971.1 = 3600.6",
+            "C=0.786A: 4755.0\u22121281.8 = 3473.2 (confluent with the 3485.6 pivot)",
+            "C=A: 4755.0\u22121630.8 = 3124.2 (extension risk)"
+          ],
+          "ew_rule_violations": "none",
+          "wave_pivots": [
+            {
+              "label": "0",
+              "price": 5586.2,
+              "date": "2026-03-31"
+            },
+            {
+              "label": "A",
+              "price": 3955.4,
+              "date": "2026-06-30"
+            },
+            {
+              "label": "B",
+              "price": 4755.0,
+              "date": "2026-09-30"
+            },
+            {
+              "label": "C",
+              "price": 3683.9,
+              "date": "2026-12-31"
+            }
+          ],
+          "wave_continuation": {
+            "basis_wave_start_price": 5586.2,
+            "basis_wave_end_price": 3955.4,
+            "projection_origin_price": 4755.0,
+            "extending_probability_pct": 75,
+            "targets": [
+              {
+                "price": 3747.17,
+                "ext_ratio": "0.618",
+                "stated_price": 3747.2
+              },
+              {
+                "price": 3473.19,
+                "ext_ratio": "0.786",
+                "stated_price": 3473.2
+              },
+              {
+                "price": 3124.2,
+                "ext_ratio": "1.0",
+                "stated_price": null
+              }
+            ],
+            "invalidation_price": 4259.0
+          }
+        },
+        {
+          "timeframe": "1M",
+          "wave_position_detail": "Supercycle (I) ran from 1615.1 (2022-12) to 5586.2 (the 2026-01 blow-off month, a 6.08M-volume shooting star). Supercycle (II) is a 5-3-5 zigzag. A runs 5586.2\u21923955.4 (Q2 2026), 1630.8 points. B runs 3955.4\u21924755.0 (Q3 2026), a 0.49 retrace. C runs from 4755.0 through the 4259.0 internal lower high to 3683.9 now: 1071.1 points so far, or 0.657\u00d7A. The monthly view adds no new subdivision; C is in its third-wave thrust and about 78% complete.",
+          "pattern_type": "Zigzag (5-3-5)",
+          "degree": "Supercycle",
+          "wave_completion_pct": 78,
+          "fibonacci_targets": [
+            "C=0.618A: 4755.0\u22121007.8=3747.2 (exceeded)",
+            "0.5 of (I): 5586.2\u22121985.6=3600.6",
+            "C=0.786A: 4755.0\u22121281.8=3473.2",
+            "C=A: 4755.0\u22121630.8=3124.2 (extension risk)"
+          ],
+          "ew_rule_violations": "none",
+          "wave_pivots": [
+            {
+              "label": "0",
+              "price": 5586.2,
+              "date": "2026-03-31"
+            },
+            {
+              "label": "A",
+              "price": 3955.4,
+              "date": "2026-06-30"
+            },
+            {
+              "label": "B",
+              "price": 4755.0,
+              "date": "2026-09-30"
+            },
+            {
+              "label": "C",
+              "price": 3683.9,
+              "date": "2026-12-31"
+            }
+          ],
+          "wave_continuation": {
+            "basis_wave_start_price": 5586.2,
+            "basis_wave_end_price": 3955.4,
+            "projection_origin_price": 4755.0,
+            "extending_probability_pct": 75,
+            "targets": [
+              {
+                "price": 3473.19,
+                "ext_ratio": "0.786",
+                "stated_price": 3473.2
+              },
+              {
+                "price": 3124.2,
+                "ext_ratio": "1.0",
+                "stated_price": null
+              }
+            ],
+            "invalidation_price": 4259.0
+          }
+        },
+        {
+          "timeframe": "1W",
+          "wave_position_detail": "Supercycle (II) zigzag. A = 5586.2\u21923955.4 (2026-06-29), B = 4755.0 (2026-08-24). The weekly chart subdivides C (4755.0\u2192now) at Primary degree. (i) = 4329.2 (2026-08-31), 425.8 points. (ii) = 4488.8 (2026-09-07), a 0.37 retrace. (iii) = 4488.8\u21923425.2 (2026-11-23), 1063.6 points = 2.50\u00d7(i), with peak volume of 1,108,843 on 2026-11-16. (iv) is in progress from 3425.2, at 3731.3 high so far, with a ceiling at the 3879.3 pivot / 0.382 retrace of (iii) at 3831.5. (v) remains. C currently = 1329.8 = 0.815\u00d7A. The 3473.2 (0.786A) and 3600.6 targets were already exceeded intraweek.",
+          "pattern_type": "Zigzag (5-3-5)",
+          "degree": "Primary",
+          "wave_completion_pct": 82,
+          "fibonacci_targets": [
+            "(iii) = 2.50\u00d7(i): 4488.8\u22121063.6 = 3425.2 (actual low)",
+            "(iv) at 0.382 of (iii): 3425.2+406.3 = 3831.5; at 0.236: 3676.2 (already reached)",
+            "(v) = (i) from (iv) high 3731.3: 3731.3\u2212425.8 = 3305.5",
+            "C = A: 4755.0\u22121630.8 = 3124.2",
+            "(v) = 1.618\u00d7(i) from 3731.3: 3731.3\u2212688.9 = 3042.4 (outer limit)"
+          ],
+          "ew_rule_violations": "none. (iii) at 1063.6 is the longest wave. (iv) must not exceed the (i) low at 4329.2.",
+          "wave_pivots": [
+            {
+              "label": "0",
+              "price": 5586.2,
+              "date": "2026-03-31"
+            },
+            {
+              "label": "A",
+              "price": 3955.4,
+              "date": "2026-06-29"
+            },
+            {
+              "label": "B",
+              "price": 4755.0,
+              "date": "2026-08-24"
+            },
+            {
+              "label": "i",
+              "price": 4329.2,
+              "date": "2026-08-31"
+            },
+            {
+              "label": "ii",
+              "price": 4488.8,
+              "date": "2026-09-07"
+            },
+            {
+              "label": "iii",
+              "price": 3425.2,
+              "date": "2026-11-23"
+            },
+            {
+              "label": "iv",
+              "price": 3731.3,
+              "date": "2026-11-30"
+            }
+          ],
+          "wave_continuation": {
+            "basis_wave_start_price": 4755.0,
+            "basis_wave_end_price": 4329.2,
+            "projection_origin_price": 3731.3,
+            "extending_probability_pct": 60,
+            "targets": [
+              {
+                "price": 3305.5,
+                "ext_ratio": "1.0",
+                "stated_price": null
+              },
+              {
+                "price": 3042.36,
+                "ext_ratio": "1.618",
+                "stated_price": 3042.4
+              }
+            ],
+            "invalidation_price": 3879.3
+          }
+        },
+        {
+          "timeframe": "1D",
+          "wave_position_detail": "Supercycle (II) zigzag: A = 3955.4 (2026-06-29), B = 4755.0 (2026-08-24). The daily chart subdivides Primary (iii) of C (4488.8 on 2026-09-08 down to 3425.2 on 2026-11-25) at Intermediate degree. Wave i = 4273.3 (2026-09-16), 215.5 pts. Wave ii = 4439.8 (2026-09-18), a 0.77 retrace on the lightest volume of the swing. Wave iii = 3502.9 (2026-11-20), 936.9 pts (4.35\u00d7i), ending on the window's climax volume of 336,479. Wave iv = 3691.0 (2026-11-23), well clear of the i low at 4273.3. Wave v = 3425.2 (2026-11-25), 265.8 pts (1.23\u00d7i), on only 124,601 volume. That divergence completes (iii). Primary (iv) is now underway from 3425.2 and has reached 3731.3 (2026-11-30), with targets at the 0.382 retrace of (iii) at 3831.5 and the 0.618 retrace of the final leg at 3877.9. (iv) should form a three (zigzag or flat), followed by (v).",
+          "pattern_type": "Zigzag (5-3-5)",
+          "degree": "Intermediate",
+          "wave_completion_pct": 83,
+          "fibonacci_targets": [
+            "iii = 4.35\u00d7i: 4439.8\u2212936.9 = 3502.9",
+            "(iv) at 0.382 of (iii): 3425.2+0.382\u00d71063.6 = 3831.5; at 0.5: 3957.0",
+            "(iv) cluster: 3831.5\u20133877.9, plus the 3879.3 pivot",
+            "(v) = (i) 425.8 from a 3850 (iv) top: about 3424 (truncation risk); from 3731.3: 3305.5",
+            "C = A: 4755.0\u22121630.8 = 3124.2"
+          ],
+          "ew_rule_violations": "none. Within (iii), wave iii (936.9) is the longest, and iv (3691.0) does not overlap i (4273.3). Primary (iv) must stay below the (i) low at 4329.2, and a daily close above 4157.7 would make (iv) implausibly large.",
+          "wave_pivots": [
+            {
+              "label": "0",
+              "price": 5586.2,
+              "date": "2026-03-31"
+            },
+            {
+              "label": "A",
+              "price": 3955.4,
+              "date": "2026-06-29"
+            },
+            {
+              "label": "B",
+              "price": 4755.0,
+              "date": "2026-08-24"
+            },
+            {
+              "label": "(i)",
+              "price": 4329.2,
+              "date": "2026-08-31"
+            },
+            {
+              "label": "(ii)",
+              "price": 4488.8,
+              "date": "2026-09-08"
+            },
+            {
+              "label": "i",
+              "price": 4273.3,
+              "date": "2026-09-16"
+            },
+            {
+              "label": "ii",
+              "price": 4439.8,
+              "date": "2026-09-18"
+            },
+            {
+              "label": "iii",
+              "price": 3502.9,
+              "date": "2026-11-20"
+            },
+            {
+              "label": "iv",
+              "price": 3691.0,
+              "date": "2026-11-23"
+            },
+            {
+              "label": "v",
+              "price": 3425.2,
+              "date": "2026-11-25"
+            },
+            {
+              "label": "(iv)",
+              "price": 3731.3,
+              "date": "2026-11-30"
+            }
+          ],
+          "wave_continuation": {
+            "basis_wave_start_price": 3425.2,
+            "basis_wave_end_price": 4488.8,
+            "projection_origin_price": 3425.2,
+            "extending_probability_pct": 70,
+            "targets": [
+              {
+                "price": 3831.5,
+                "ext_ratio": "0.382",
+                "stated_price": null
+              },
+              {
+                "price": 3957.0,
+                "ext_ratio": "0.5",
+                "stated_price": null
+              }
+            ],
+            "invalidation_price": 4157.7
+          }
+        },
+        {
+          "timeframe": "4H",
+          "wave_position_detail": "The higher-degree structure is unchanged. Supercycle (II) is a zigzag: A = 3955.4 (2026-06-29) and B = 4755.0 (2026-08-24). In C, (i) = 4329.2 and (ii) = 4488.8. (iii) ends at the late-November low: 3453.8 in this 4H feed (2026-11-25 07:00), or 3425.2 per the 1W/1D steps.\n\nThe 4H chart subdivides Primary (iv) from that low. Wave a ran 3453.8\u21923731.3 (2026-11-29 19:00), 277.5 points, in a gappy, overlapping, low-volume advance. Wave b began with the 2026-11-29 19:00 rejection and has reached 3672.6 (2026-11-29 23:00).\n\nA normal b retraces 0.382\u20130.618 of a, giving 3625.3\u20133559.8. That band holds the 3626.7\u20133645.2 FVG and the 3571.6\u20133585.2 block. Wave c should then equal a, projecting to about 3870, which coincides with the daily 3831.5\u20133877.9 (iv) ceiling. After that, (v) should take out the low.",
+          "pattern_type": "Zigzag (5-3-5)",
+          "degree": "Minor",
+          "wave_completion_pct": 40,
+          "fibonacci_targets": [
+            "b at 0.382 of a: 3731.3\u22120.382\u00d7277.5 = 3625.3; at 0.5: 3592.6; at 0.618: 3559.8",
+            "c = a from a 3592.6 b: 3592.6+277.5 = 3870.1 (inside the daily 3831.5\u20133877.9 cluster)",
+            "c = 0.618a from 3625.3: 3625.3+171.5 = 3796.8 (minimum, below the 3759.5 supply top)",
+            "(v) = (i) 425.8 from a 3870 (iv) top: 3444.2; C = A: 3124.2"
+          ],
+          "ew_rule_violations": "none. Wave b must hold above the a origin at 3453.8, and (iv) must stay below the (i) low at 4329.2. Concern: the 3453.8 vs 3425.2 low discrepancy between feeds.",
+          "wave_pivots": [
+            {
+              "label": "0",
+              "price": 5586.2,
+              "date": "2026-03-31"
+            },
+            {
+              "label": "A",
+              "price": 3955.4,
+              "date": "2026-06-29"
+            },
+            {
+              "label": "B",
+              "price": 4755.0,
+              "date": "2026-08-24"
+            },
+            {
+              "label": "(i)",
+              "price": 4329.2,
+              "date": "2026-08-31"
+            },
+            {
+              "label": "(ii)",
+              "price": 4488.8,
+              "date": "2026-09-08"
+            },
+            {
+              "label": "(iii)",
+              "price": 3453.8,
+              "date": "2026-11-25 07:00"
+            },
+            {
+              "label": "a",
+              "price": 3731.3,
+              "date": "2026-11-29 19:00"
+            },
+            {
+              "label": "b",
+              "price": 3672.6,
+              "date": "2026-11-29 23:00"
+            }
+          ]
+        },
+        {
+          "timeframe": "30m",
+          "wave_position_detail": "The higher-degree structure is unchanged. Supercycle (II) is a zigzag: A = 3955.4 (2026-06-29), B = 4755.0 (2026-08-24), and within C, (i) = 4329.2 and (ii) = 4488.8. (iii) ends at 3453.8 on the 2026-11-25 10:00 30m bar, which carried 18,492 volume, the window's maximum (3425.2 per 1W/1D).\n\nPrimary (iv) wave a (3453.8\u21923731.3) is subdivided here at Minute degree:\n- (a) = 3453.8\u21923619.8 (2026-11-25 18:00), 166.0 points.\n- (b) = 3578.8 (2026-11-25 20:00), a 0.25 retrace.\n- (c) = 3731.3 (2026-11-29 20:00), 152.5 points = 0.92\u00d7(a).\n\nWave a is therefore a three, which makes (iv) a probable flat (3-3-5). Minor b began at 3731.3. It is a three so far (3685.7, then 3703.5, then 3672.6 on 2026-11-30 00:30) and is expected to deepen to 3625.3\u20133559.8. A flat b could even approach 0.786\u20130.9 of a (3513\u20133482). After b, a five-wave c toward 3832\u20133878 is due, and then (v) takes out the low.",
+          "pattern_type": "Flat (3-3-5) as Primary (iv) inside a Zigzag (5-3-5) C",
+          "degree": "Minute",
+          "wave_completion_pct": 45,
+          "fibonacci_targets": [
+            "(c)=0.92\u00d7(a): 3578.8+152.5=3731.3 vs (a) 166.0",
+            "b at 0.382 of a: 3731.3\u22120.382\u00d7277.5=3625.3 (at the 3626.7\u20133651.9 gap base); at 0.5: 3592.6; at 0.618: 3559.8",
+            "Flat b at 0.786: 3513.2 (near the 3496.8\u20133523.4 FVG)",
+            "c=a from a 3592.6 b: 3592.6+277.5=3870.1 (daily 3831.5\u20133877.9 cluster)",
+            "(v)=(i) 425.8 from a 3870 top: 3444.2; C=A: 3124.2"
+          ],
+          "ew_rule_violations": "none. Wave b must hold the a origin at 3453.8; in an expanded flat b could exceed 3731.3, which would not invalidate. (iv) must stay below the (i) low at 4329.2. The 3453.8 vs 3425.2 feed discrepancy persists.",
+          "wave_pivots": [
+            {
+              "label": "0",
+              "price": 5586.2,
+              "date": "2026-03-31"
+            },
+            {
+              "label": "A",
+              "price": 3955.4,
+              "date": "2026-06-29"
+            },
+            {
+              "label": "B",
+              "price": 4755.0,
+              "date": "2026-08-24"
+            },
+            {
+              "label": "(i)",
+              "price": 4329.2,
+              "date": "2026-08-31"
+            },
+            {
+              "label": "(ii)",
+              "price": 4488.8,
+              "date": "2026-09-08"
+            },
+            {
+              "label": "(iii)",
+              "price": 3453.8,
+              "date": "2026-11-25 10:00"
+            },
+            {
+              "label": "(a)",
+              "price": 3619.8,
+              "date": "2026-11-25 18:00"
+            },
+            {
+              "label": "(b)",
+              "price": 3578.8,
+              "date": "2026-11-25 20:00"
+            },
+            {
+              "label": "a",
+              "price": 3731.3,
+              "date": "2026-11-29 20:00"
+            },
+            {
+              "label": "b",
+              "price": 3672.6,
+              "date": "2026-11-30 00:30"
+            }
+          ],
+          "wave_continuation": {
+            "basis_wave_start_price": 3731.3,
+            "basis_wave_end_price": 3453.8,
+            "projection_origin_price": 3731.3,
+            "extending_probability_pct": 70,
+            "targets": [
+              {
+                "price": 3625.3,
+                "ext_ratio": "0.382",
+                "stated_price": null
+              },
+              {
+                "price": 3592.55,
+                "ext_ratio": "0.5",
+                "stated_price": 3592.6
+              },
+              {
+                "price": 3559.81,
+                "ext_ratio": "0.618",
+                "stated_price": 3559.8
+              }
+            ],
+            "invalidation_price": 3703.5
+          }
+        }
+      ],
+      "status_note": "FULL update \u2014 4H subdivides Primary (iv) into Minor a-b",
+      "last_refined_timeframe": "30m",
+      "timeframes_since_refined": 0
+    },
+    {
+      "scenario_id": "B",
+      "label": "Degree Challenge: Cycle IV Inside Supercycle (I) \u2014 INVALIDATED by 3425.2 Print Below 3485.6",
+      "probability_pct": 0,
+      "direction_bias": "BULLISH",
+      "supporting_timeframes": [
+        "3M",
+        "1M",
+        "1W",
+        "1D",
+        "4H",
+        "30m"
+      ],
+      "frameworks_used": [
+        "Elliott Wave",
+        "Fibonacci Retracement"
+      ],
+      "key_levels": {
+        "invalidation": 3485.6,
+        "confirmation": 4259.0
+      },
+      "wave_count": {
+        "wave_position_detail": "Cycle I = 1615.1\u21923485.6 (2025-06-30). Cycle II = 3263.9 (2025-09-30). Cycle III = 5586.2 (2026-03-31). The proposed Cycle IV traded to 3425.2 in the week of 2026-11-23. That is 60.4 points into Cycle I territory, which violates the overlap rule for a non-diagonal impulse.",
+        "pattern_type": "Zigzag (5-3-5)",
+        "degree": "Cycle",
+        "wave_completion_pct": 0,
+        "fibonacci_targets": [
+          "Moot \u2014 rule violated",
+          "IV depth reached 3425.2 = 0.93 of III (2161.0 / 2322.3)"
+        ],
+        "ew_rule_violations": "Wave IV overlaps wave I. The 3425.2 low (2026-11-23) is below the 3485.6 Cycle I high. The count is impossible unless Cycle I-III is relabeled as a leading diagonal, and a 3-year advance with a 1.24\u00d7 extended third does not support a diagonal.",
+        "wave_pivots": [
+          {
+            "label": "0",
+            "price": 1615.1,
+            "date": "2022-12-31"
+          },
+          {
+            "label": "I",
+            "price": 3485.6,
+            "date": "2025-06-30"
+          },
+          {
+            "label": "II",
+            "price": 3263.9,
+            "date": "2025-09-30"
+          },
+          {
+            "label": "III",
+            "price": 5586.2,
+            "date": "2026-03-31"
+          },
+          {
+            "label": "IV",
+            "price": 3425.2,
+            "date": "2026-11-23"
+          }
+        ]
+      },
+      "reasoning": "Prior thesis B (25%) had a hard invalidation: any print below 3485.6. The HTF steps did not see the intraweek extreme, but the weekly data shows a low of 3425.2 on the 2026-11-23 bar. The I/IV overlap rule is therefore broken, and B goes to 0% per the core-rule policy rather than being silently dropped.\n\nA leading-diagonal relabel of Cycle I-III was considered and rejected. Cycle III (2322.3) is longer than I (1870.5), and the advance was not wedge-shaped on the quarterly chart.\n\nThe bullish degree-challenge role passes to new scenario D. D treats 5586.2\u21923425.2 as only Cycle A of a larger Supercycle (II). Its bullish implication is a multi-quarter B rally, not a new high.\n\nAll prior B levels (the 3600.6\u20133534.1 terminal and the 6054.7 Cycle V target) are retired. Downstream timeframes should not resurrect this count unless the weekly low data is shown to be erroneous. [1D] Still invalidated. The daily chart puts the overlap print precisely at 3425.2 on 2026-11-25, 60.4 points below the 3485.6 Cycle I high. There is no daily evidence for a diagonal relabel, so the scenario stays at 0%. [4H] Still invalidated. The 4H feed's low is 3453.8 (2026-11-25 07:00) rather than 3425.2, but it is still 31.8 points below the 3485.6 Cycle I high. The I/IV overlap stands, and there is no diagonal relabel evidence. [30m] Still invalidated. The 30m low is 3453.8 (2026-11-25 10:00), still 31.8 points below the 3485.6 Cycle I high, so the I/IV overlap stands. The 30m data offers no evidence for a diagonal relabel.",
+      "wave_count_history": [
+        {
+          "timeframe": "3M",
+          "wave_position_detail": "Cycle I = 1615.1 (2022-12-31) \u2192 3485.6 (2025-06-30), 1870.5 points. Cycle II = 3263.9 (2025-09-30), a shallow 0.12 retrace. Cycle III = 3263.9\u21925586.2 (2026-03-31), 2322.3 points (1.24\u00d7I). Cycle IV is the 5586.2\u21923955.4\u21924755.0\u2192C-in-progress zigzag, at 3683.9 now. It is 0.82 of the way to its 3485.6 overlap floor.",
+          "pattern_type": "Zigzag (5-3-5)",
+          "degree": "Cycle",
+          "wave_completion_pct": 85,
+          "fibonacci_targets": [
+            "IV at 0.382 of III: 5586.2\u22120.382\u00d72322.3 = 4699.1 (exceeded \u2014 deep IV)",
+            "IV at 0.618 of III: 5586.2\u22121435.2 = 4151.0 (exceeded)",
+            "IV terminal cluster: 3600.6 (0.5 of 1615\u21925586) to 3534.1, with a hard floor at 3485.6",
+            "Cycle V = 0.618\u00d7(1615.1\u21925586.2) from IV: e.g. 3600.6+2454.1 = 6054.7"
+          ],
+          "ew_rule_violations": "none so far. Cycle IV is now unusually deep (0.85 of III) and would break the rule if it trades below 3485.6 (Cycle I top). That is the hard invalidation.",
+          "wave_pivots": [
+            {
+              "label": "0",
+              "price": 1615.1,
+              "date": "2022-12-31"
+            },
+            {
+              "label": "I",
+              "price": 3485.6,
+              "date": "2025-06-30"
+            },
+            {
+              "label": "II",
+              "price": 3263.9,
+              "date": "2025-09-30"
+            },
+            {
+              "label": "III",
+              "price": 5586.2,
+              "date": "2026-03-31"
+            },
+            {
+              "label": "IV",
+              "price": 3683.9,
+              "date": "2026-12-31"
+            }
+          ]
+        },
+        {
+          "timeframe": "1W",
+          "wave_position_detail": "Cycle I = 1615.1\u21923485.6 (2025-06-30). Cycle II = 3263.9 (2025-09-30). Cycle III = 5586.2 (2026-03-31). The proposed Cycle IV traded to 3425.2 in the week of 2026-11-23. That is 60.4 points into Cycle I territory, which violates the overlap rule for a non-diagonal impulse.",
+          "pattern_type": "Zigzag (5-3-5)",
+          "degree": "Cycle",
+          "wave_completion_pct": 0,
+          "fibonacci_targets": [
+            "Moot \u2014 rule violated",
+            "IV depth reached 3425.2 = 0.93 of III (2161.0 / 2322.3)"
+          ],
+          "ew_rule_violations": "Wave IV overlaps wave I. The 3425.2 low (2026-11-23) is below the 3485.6 Cycle I high. The count is impossible unless Cycle I-III is relabeled as a leading diagonal, and a 3-year advance with a 1.24\u00d7 extended third does not support a diagonal.",
+          "wave_pivots": [
+            {
+              "label": "0",
+              "price": 1615.1,
+              "date": "2022-12-31"
+            },
+            {
+              "label": "I",
+              "price": 3485.6,
+              "date": "2025-06-30"
+            },
+            {
+              "label": "II",
+              "price": 3263.9,
+              "date": "2025-09-30"
+            },
+            {
+              "label": "III",
+              "price": 5586.2,
+              "date": "2026-03-31"
+            },
+            {
+              "label": "IV",
+              "price": 3425.2,
+              "date": "2026-11-23"
+            }
+          ]
+        }
+      ],
+      "last_refined_timeframe": "1W",
+      "timeframes_since_refined": 3
+    },
+    {
+      "scenario_id": "C",
+      "label": "Supercycle (II) Double Zigzag W-X-Y \u2014 30m (iv)-Type Bounce Is a Three to 3731.3, b Then c Before Y Toward 3132.1\u20133124.2",
+      "probability_pct": 30,
+      "direction_bias": "BEARISH",
+      "supporting_timeframes": [
+        "3M",
+        "1M",
+        "1W",
+        "1D",
+        "4H",
+        "30m"
+      ],
+      "frameworks_used": [
+        "Elliott Wave",
+        "Fibonacci Extension",
+        "Fibonacci Retracement",
+        "Volume Analysis"
+      ],
+      "key_levels": {
+        "invalidation": 4155.8,
+        "confirmation": 3425.2
+      },
+      "wave_count": {
+        "wave_position_detail": "The higher-degree structure is unchanged. W = 3955.4 (2026-06-29) is a zigzag, and X = 4755.0 (2026-08-24). The Y leg's (iii) of c ends at 3453.8 on the 2026-11-25 10:00 30m bar (3425.2 per HTF).\n\nThe interim (iv) bounce is subdivided here at Minute degree, with the same sub-count as A:\n- (a) = 3619.8 (2026-11-25 18:00).\n- (b) = 3578.8 (2026-11-25 20:00).\n- (c) = 3731.3 (2026-11-29 20:00), completing Minor a.\n- Minor b is in progress, at 3672.6 so far (2026-11-30 00:30).\n\nAfter b (3625\u20133560) and c (about 3830\u20133878), (v) of Y resumes toward Y=W at 3124.2 and the 0.618 Supercycle retrace at 3132.1.",
+        "pattern_type": "WXY (Double Zigzag); current (iv) a Flat (3-3-5)",
+        "degree": "Minute",
+        "wave_completion_pct": 80,
+        "fibonacci_targets": [
+          "(c)=0.92\u00d7(a) within wave a: 3731.3",
+          "b at 0.382\u20130.618 of 277.5: 3625.3\u20133559.8",
+          "Y=W: 4755.0\u22121630.8=3124.2; 0.618 of (I): 3132.1",
+          "Y=1.272W: 2680.6 (extreme)"
+        ],
+        "ew_rule_violations": "none. (iv) of Y must stay below the (i) low at 4329.2. Feed discrepancy 3453.8 vs 3425.2.",
+        "wave_pivots": [
+          {
+            "label": "0",
+            "price": 5586.2,
+            "date": "2026-03-31"
+          },
+          {
+            "label": "W",
+            "price": 3955.4,
+            "date": "2026-06-29"
+          },
+          {
+            "label": "X",
+            "price": 4755.0,
+            "date": "2026-08-24"
+          },
+          {
+            "label": "(iii)",
+            "price": 3453.8,
+            "date": "2026-11-25 10:00"
+          },
+          {
+            "label": "(a)",
+            "price": 3619.8,
+            "date": "2026-11-25 18:00"
+          },
+          {
+            "label": "(b)",
+            "price": 3578.8,
+            "date": "2026-11-25 20:00"
+          },
+          {
+            "label": "a",
+            "price": 3731.3,
+            "date": "2026-11-29 20:00"
+          },
+          {
+            "label": "b",
+            "price": 3672.6,
+            "date": "2026-11-30 00:30"
+          }
+        ],
+        "wave_continuation": {
+          "basis_wave_start_price": 5586.2,
+          "basis_wave_end_price": 3955.4,
+          "projection_origin_price": 4755.0,
+          "extending_probability_pct": 65,
+          "targets": [
+            {
+              "price": 3124.2,
+              "ext_ratio": "1.0",
+              "stated_price": null
+            },
+            {
+              "price": 2680.62,
+              "ext_ratio": "1.272",
+              "stated_price": 2680.6
+            }
+          ],
+          "invalidation_price": 3879.3
+        }
+      },
+      "reasoning": "Like the 4H step, the 30m step cannot separate a W-X-Y from a single zigzag. That distinction rests entirely on the weekly evidence that W is a three: 5586.2\u21924100.0\u21924917.7\u21923955.4, with c=0.648a.\n\nThe 30m chart does add finer sub-structure, which applies to C exactly as it does to A:\n- The rebound from the 3453.8 climax (18,492 volume, the window maximum) is a three: 166.0 points, then 152.5 points (c=0.92a), separated by a 3578.8 shakeout.\n- Its later advance ran on thin, gap-driven volume of 1.4\u20136.4k per bar.\n- It topped with a rejection wick at 3731.3 on 6,389 volume.\n\nThat corrective personality fits an interim (iv) inside Y's c-leg before the equality target. A three-wave first leg implies a flat, which allows a deeper b into the 3626.7\u20133651.9 gap or the 3592.6\u20133559.8 band.\n\nThe macro backdrop supports a full Y=W leg toward the 3124.2/3132.1 confluence: real-yield headwind, falling breakevens and an expanding G/S ratio.\n\nWeight stays at 30% and the 4155.8 invalidation is retained.\n\nRejected alternative: an impulsive start to a B rally, which is D's domain. The overlapping, low-volume character of the 30m rally argues against it, but it is not excluded.\n\nLocally, a 30m close above 3703.5, followed by a break of 3731.3 on expanding volume before any b low, would shift weight toward D.",
+      "wave_count_history": [
+        {
+          "timeframe": "3M",
+          "wave_position_detail": "W = 5586.2\u21923955.4 (2026-06-30), a three-wave zigzag on the lower timeframes. X = 3955.4\u21924755.0 (2026-09-30). Y is in progress from 4755.0 and is now at 3683.9, 66% of W's length. Y=W projects to 3124.2, giving about 65% completion.",
+          "pattern_type": "WXY (Double Zigzag)",
+          "degree": "Supercycle",
+          "wave_completion_pct": 65,
+          "fibonacci_targets": [
+            "Y=0.786W: 4755.0\u22121281.8 = 3473.2",
+            "Y=W: 4755.0\u22121630.8 = 3124.2",
+            "0.618 retrace of (I): 3132.1 \u2014 confluent",
+            "Y=1.272W (extreme): 4755.0\u22122074.4 = 2680.6"
+          ],
+          "ew_rule_violations": "none",
+          "wave_pivots": [
+            {
+              "label": "0",
+              "price": 5586.2,
+              "date": "2026-03-31"
+            },
+            {
+              "label": "W",
+              "price": 3955.4,
+              "date": "2026-06-30"
+            },
+            {
+              "label": "X",
+              "price": 4755.0,
+              "date": "2026-09-30"
+            },
+            {
+              "label": "Y",
+              "price": 3683.9,
+              "date": "2026-12-31"
+            }
+          ]
+        },
+        {
+          "timeframe": "1W",
+          "wave_position_detail": "The weekly chart subdivides W at Cycle degree: a = 5586.2\u21924100.0 (2026-03-23, 1,175,377 vol), 1486.2 points. b = 4917.7 (2026-04-13), a 0.55 retrace. c = 3955.4 (2026-06-29), 962.3 points = 0.648a. W is a zigzag. X = 4755.0 (2026-08-24), a 0.49 retrace of W. Y from 4755.0: a five-wave a-leg is developing, with (iii) at 3425.2 and a bounce in progress. Y = 1329.8 so far = 0.815W. Y = W equality is 3124.2.",
+          "pattern_type": "WXY (Double Zigzag)",
+          "degree": "Cycle",
+          "wave_completion_pct": 80,
+          "fibonacci_targets": [
+            "Y=0.786W: 4755.0\u22121281.8 = 3473.2 (exceeded)",
+            "Y=W: 4755.0\u22121630.8 = 3124.2",
+            "0.618 retrace of (I) 1615.1\u21925586.2: 3132.1 (8-pt confluence)",
+            "Y=1.272W: 4755.0\u22122074.4 = 2680.6 (extreme)"
+          ],
+          "ew_rule_violations": "none",
+          "wave_pivots": [
+            {
+              "label": "0",
+              "price": 5586.2,
+              "date": "2026-03-31"
+            },
+            {
+              "label": "a",
+              "price": 4100.0,
+              "date": "2026-03-23"
+            },
+            {
+              "label": "b",
+              "price": 4917.7,
+              "date": "2026-04-13"
+            },
+            {
+              "label": "W",
+              "price": 3955.4,
+              "date": "2026-06-29"
+            },
+            {
+              "label": "X",
+              "price": 4755.0,
+              "date": "2026-08-24"
+            },
+            {
+              "label": "Y",
+              "price": 3425.2,
+              "date": "2026-11-23"
+            }
+          ],
+          "wave_continuation": {
+            "basis_wave_start_price": 5586.2,
+            "basis_wave_end_price": 3955.4,
+            "projection_origin_price": 4755.0,
+            "extending_probability_pct": 65,
+            "targets": [
+              {
+                "price": 3124.2,
+                "ext_ratio": "1.0",
+                "stated_price": null
+              },
+              {
+                "price": 2680.62,
+                "ext_ratio": "1.272",
+                "stated_price": 2680.6
+              }
+            ],
+            "invalidation_price": 3879.3
+          }
+        },
+        {
+          "timeframe": "30m",
+          "wave_position_detail": "The higher-degree structure is unchanged. W = 3955.4 (2026-06-29) is a zigzag, and X = 4755.0 (2026-08-24). The Y leg's (iii) of c ends at 3453.8 on the 2026-11-25 10:00 30m bar (3425.2 per HTF).\n\nThe interim (iv) bounce is subdivided here at Minute degree, with the same sub-count as A:\n- (a) = 3619.8 (2026-11-25 18:00).\n- (b) = 3578.8 (2026-11-25 20:00).\n- (c) = 3731.3 (2026-11-29 20:00), completing Minor a.\n- Minor b is in progress, at 3672.6 so far (2026-11-30 00:30).\n\nAfter b (3625\u20133560) and c (about 3830\u20133878), (v) of Y resumes toward Y=W at 3124.2 and the 0.618 Supercycle retrace at 3132.1.",
+          "pattern_type": "WXY (Double Zigzag); current (iv) a Flat (3-3-5)",
+          "degree": "Minute",
+          "wave_completion_pct": 80,
+          "fibonacci_targets": [
+            "(c)=0.92\u00d7(a) within wave a: 3731.3",
+            "b at 0.382\u20130.618 of 277.5: 3625.3\u20133559.8",
+            "Y=W: 4755.0\u22121630.8=3124.2; 0.618 of (I): 3132.1",
+            "Y=1.272W: 2680.6 (extreme)"
+          ],
+          "ew_rule_violations": "none. (iv) of Y must stay below the (i) low at 4329.2. Feed discrepancy 3453.8 vs 3425.2.",
+          "wave_pivots": [
+            {
+              "label": "0",
+              "price": 5586.2,
+              "date": "2026-03-31"
+            },
+            {
+              "label": "W",
+              "price": 3955.4,
+              "date": "2026-06-29"
+            },
+            {
+              "label": "X",
+              "price": 4755.0,
+              "date": "2026-08-24"
+            },
+            {
+              "label": "(iii)",
+              "price": 3453.8,
+              "date": "2026-11-25 10:00"
+            },
+            {
+              "label": "(a)",
+              "price": 3619.8,
+              "date": "2026-11-25 18:00"
+            },
+            {
+              "label": "(b)",
+              "price": 3578.8,
+              "date": "2026-11-25 20:00"
+            },
+            {
+              "label": "a",
+              "price": 3731.3,
+              "date": "2026-11-29 20:00"
+            },
+            {
+              "label": "b",
+              "price": 3672.6,
+              "date": "2026-11-30 00:30"
+            }
+          ],
+          "wave_continuation": {
+            "basis_wave_start_price": 5586.2,
+            "basis_wave_end_price": 3955.4,
+            "projection_origin_price": 4755.0,
+            "extending_probability_pct": 65,
+            "targets": [
+              {
+                "price": 3124.2,
+                "ext_ratio": "1.0",
+                "stated_price": null
+              },
+              {
+                "price": 2680.62,
+                "ext_ratio": "1.272",
+                "stated_price": 2680.6
+              }
+            ],
+            "invalidation_price": 3879.3
+          }
+        }
+      ],
+      "last_refined_timeframe": "30m",
+      "timeframes_since_refined": 0
+    },
+    {
+      "scenario_id": "D",
+      "label": "Degree Challenge: Cycle A Done at 3453.8 Climax \u2014 30m Wave 3 Subdivides, Wave 4 Testing 3667\u20133642, Wave 5 to 3804\u20133885",
+      "probability_pct": 25,
+      "direction_bias": "BULLISH",
+      "supporting_timeframes": [
+        "1W",
+        "1D",
+        "4H",
+        "30m"
+      ],
+      "frameworks_used": [
+        "Elliott Wave",
+        "Fibonacci Extension",
+        "Fibonacci Retracement",
+        "Volume Analysis",
+        "Wyckoff",
+        "Market Structure (BOS/CHoCH)"
+      ],
+      "key_levels": {
+        "invalidation": 3585.2,
+        "confirmation": 4157.7
+      },
+      "wave_count": {
+        "wave_position_detail": "Cycle A of Supercycle (II) ended at the 3453.8 selling climax (2026-11-25 10:00 30m bar, 18,492 volume; 3425.2 per HTF). The first leg of Cycle B is a Minor impulse.\n\nThe 30m chart corrects wave 2 to 3562.9 (2026-11-25 14:30), not 3571.6. It also subdivides wave 3 at Minute degree:\n- Wave 1 = 3453.8\u21923585.2 (2026-11-25 14:00), 131.4 points.\n- Wave 2 = 3562.9, a 0.17 retrace.\n- Within wave 3: sub-(i) = 3619.8 (2026-11-25 18:00), sub-(ii) = 3578.8 (2026-11-25 20:00), and wave 3 ends at 3731.3 (2026-11-29 20:00).\n- Wave 3 = 168.4 points = 1.28\u00d7 wave 1.\n- Wave 4 is in progress, at 3672.6 (2026-11-30 00:30), testing the 0.382 retrace of wave 3 at 3667.0.\n\nWave 5 is still due toward 3804\u20133885.",
+        "pattern_type": "Impulse (first leg of Cycle B, within a Flat/Triangle Supercycle (II))",
+        "degree": "Minute",
+        "wave_completion_pct": 80,
+        "fibonacci_targets": [
+          "Wave 3=1.28\u00d71: 3562.9+168.4=3731.3",
+          "Wave 4 at 0.382 of 3: 3667.0; at 0.5: 3647.1 (inside the 3642.7\u20133654.3 demand and the 3626.7\u20133651.9 gap)",
+          "5=1 from 3672.6: 3672.6+131.4=3804.0",
+          "5=1.618\u00d71: 3672.6+212.6=3885.2 (daily 3877.9/3879.3)",
+          "Cycle B at 0.382 of A: 4250.7; at 0.618: 4760.7"
+        ],
+        "ew_rule_violations": "none so far. Wave 3 (168.4) is longer than wave 1 (131.4), and the wave-4 low at 3672.6 is above the wave-1 high at 3585.2. Concern: sub-(ii) at 3578.8 dipped below the wave-1 high, so wave 3's internal overlap and its thin holiday volume (2\u20136k per bar after the first hours) make for weak third-wave personality.",
+        "wave_pivots": [
+          {
+            "label": "0",
+            "price": 5586.2,
+            "date": "2026-03-31"
+          },
+          {
+            "label": "W",
+            "price": 3955.4,
+            "date": "2026-06-29"
+          },
+          {
+            "label": "X",
+            "price": 4755.0,
+            "date": "2026-08-24"
+          },
+          {
+            "label": "A",
+            "price": 3453.8,
+            "date": "2026-11-25 10:00"
+          },
+          {
+            "label": "1",
+            "price": 3585.2,
+            "date": "2026-11-25 14:00"
+          },
+          {
+            "label": "2",
+            "price": 3562.9,
+            "date": "2026-11-25 14:30"
+          },
+          {
+            "label": "(i)",
+            "price": 3619.8,
+            "date": "2026-11-25 18:00"
+          },
+          {
+            "label": "(ii)",
+            "price": 3578.8,
+            "date": "2026-11-25 20:00"
+          },
+          {
+            "label": "3",
+            "price": 3731.3,
+            "date": "2026-11-29 20:00"
+          },
+          {
+            "label": "4",
+            "price": 3672.6,
+            "date": "2026-11-30 00:30"
+          }
+        ],
+        "wave_continuation": {
+          "basis_wave_start_price": 3453.8,
+          "basis_wave_end_price": 3585.2,
+          "projection_origin_price": 3672.6,
+          "extending_probability_pct": 55,
+          "targets": [
+            {
+              "price": 3804.0,
+              "ext_ratio": "1.0",
+              "stated_price": null
+            },
+            {
+              "price": 3885.21,
+              "ext_ratio": "1.618",
+              "stated_price": 3885.2
+            }
+          ],
+          "invalidation_price": 3585.2
+        }
+      },
+      "reasoning": "The 30m chart gives D its strongest single piece of evidence: the 3453.8 low printed on the heaviest bar of the window (18,492). It was followed by a 3500.8\u21923546.1 automatic rally on 10.9\u201315.7k volume, a textbook Wyckoff SC\u2192AR. The subsequent higher low at 3562.9 and break of 3619.8/3634.7 form a valid bullish structure. A five-wave count therefore fits without rule breaks, and wave 4's current test of 3667.0, backed by the 3642.7\u20133654.3 demand and the unfilled 3626.7\u20133651.9 gap, offers a defined pivot.\n\nThe 30m chart also exposes D's weaknesses:\n- Wave 3's internal sub-(ii) at 3578.8 dips below the wave-1 high, which is legal but untidy.\n- The rally is better proportioned as a three (c=0.92a) than as a five.\n- Volume decayed from 15k to 2\u20136k as price rose.\n- The 3731.3 top printed as a rejection on 6,389 volume.\n\nD is trimmed from 26% to 25%.\n\nThe degree challenge stands: 5586.2\u21923453.8 may be only Cycle A, with a B rally toward 4250.7.\n\nNear-term confirmation would be a hold above 3642.7, a 30m close above the 3700.2\u20133703.5 equal highs on expanding volume, then a break of 3731.3. A break below 3585.2 overlaps wave 1 and voids this count, deferring to A/C's flat b. Any trade below 3425.2 kills D outright (3453.8 on this feed).\n\nRejected alternative: wave 3 still extending above 3731.3. The broken 3686 equal lows argue that wave 4 has begun.",
+      "wave_count_history": [
+        {
+          "timeframe": "1W",
+          "wave_position_detail": "Supercycle (II) is a larger flat or triangle, of which only Cycle A is complete. Cycle A = 5586.2\u21923425.2 (2026-11-23), 2161.0 points, built as a double zigzag: W = 3955.4 (2026-06-29), X = 4755.0 (2026-08-24), Y = 3425.2. Y's c-leg completed five waves: (i) 4329.2, (ii) 4488.8, (iii) 3879.3, (iv) 4155.8, (v) 3425.2. Cycle B is beginning from 3425.2 and is now at 3731.3.",
+          "pattern_type": "WXY (Double Zigzag) as Cycle A of a Flat/Triangle",
+          "degree": "Cycle",
+          "wave_completion_pct": 5,
+          "fibonacci_targets": [
+            "Cycle A ends at 0.544 retrace of (I) 1615.1\u21925586.2 (2161.0/3971.1)",
+            "B at 0.382 of A: 3425.2+825.5 = 4250.7 (confluent with the 4233.7\u20134278.3 FVG / 4259.0)",
+            "B at 0.5 of A: 3425.2+1080.5 = 4505.7",
+            "B at 0.618 of A: 3425.2+1335.5 = 4760.7 (confluent with the 4755.0 X high)"
+          ],
+          "ew_rule_violations": "none. (iii) = 609.5 is not the shortest ((i) 425.8, (v) 730.6). (iv) at 4155.8 stays below the (i) low at 4329.2.",
+          "wave_pivots": [
+            {
+              "label": "0",
+              "price": 5586.2,
+              "date": "2026-03-31"
+            },
+            {
+              "label": "W",
+              "price": 3955.4,
+              "date": "2026-06-29"
+            },
+            {
+              "label": "X",
+              "price": 4755.0,
+              "date": "2026-08-24"
+            },
+            {
+              "label": "Y",
+              "price": 3425.2,
+              "date": "2026-11-23"
+            },
+            {
+              "label": "B",
+              "price": 3731.3,
+              "date": "2026-11-30"
+            }
+          ]
+        },
+        {
+          "timeframe": "1D",
+          "wave_position_detail": "Cycle A of Supercycle (II) is a double zigzag ending in a c-leg of five Primary waves: (i) 4329.2 (2026-08-31), (ii) 4488.8 (2026-09-08), (iii) 3879.3 (2026-10-30), (iv) 4157.7 (2026-11-09) and (v) 3425.2 (2026-11-25). The daily chart subdivides (v) (4157.7 to 3425.2, 732.5 pts) at Intermediate degree. Wave i = 3856.7 (2026-11-12), 301.0 pts. Wave ii = 3904.3 (2026-11-16). Wave iii = 3502.9 (2026-11-20), 401.4 pts, ending on the climax volume of 336,479. Wave iv = 3691.0 (2026-11-23). Wave v = 3425.2 (2026-11-25), a 265.8-pt new low on 124,601 volume, a Wyckoff selling climax followed by a spring. Cycle B began at 3425.2. Its first daily leg has reached 3731.3 (2026-11-30), breaking the 3691.0 swing high and leaving the 3588.9\u20133672.6 bullish FVG behind.",
+          "pattern_type": "WXY (Double Zigzag) as Cycle A of a Flat/Triangle",
+          "degree": "Intermediate",
+          "wave_completion_pct": 100,
+          "fibonacci_targets": [
+            "(v) = 1.2\u00d7(iii): 4157.7\u2212732.5 = 3425.2 vs (iii) 609.5",
+            "Within (v): iii = 1.33\u00d7i (401.4/301.0); v = 0.88\u00d7i",
+            "Cycle B at 0.382 of A (5586.2\u21923425.2): 4250.7, at the 4218.1\u20134289.2 FVG",
+            "Cycle B at 0.5: 4505.7; at 0.618: 4760.7",
+            "First B-leg check: 0.618 of (v) at 3877.9, then the 4157.7 CHoCH"
+          ],
+          "ew_rule_violations": "none. Within (v), wave iii (401.4) is not the shortest (i 301.0, v 265.8), and iv (3691.0) stays below the i low at 3856.7. At Primary degree, (iii) 609.5 is not the shortest of (i) 425.8 and (v) 732.5.",
+          "wave_pivots": [
+            {
+              "label": "0",
+              "price": 5586.2,
+              "date": "2026-03-31"
+            },
+            {
+              "label": "W",
+              "price": 3955.4,
+              "date": "2026-06-29"
+            },
+            {
+              "label": "X",
+              "price": 4755.0,
+              "date": "2026-08-24"
+            },
+            {
+              "label": "(i)",
+              "price": 4329.2,
+              "date": "2026-08-31"
+            },
+            {
+              "label": "(ii)",
+              "price": 4488.8,
+              "date": "2026-09-08"
+            },
+            {
+              "label": "(iii)",
+              "price": 3879.3,
+              "date": "2026-10-30"
+            },
+            {
+              "label": "(iv)",
+              "price": 4157.7,
+              "date": "2026-11-09"
+            },
+            {
+              "label": "i",
+              "price": 3856.7,
+              "date": "2026-11-12"
+            },
+            {
+              "label": "ii",
+              "price": 3904.3,
+              "date": "2026-11-16"
+            },
+            {
+              "label": "iii",
+              "price": 3502.9,
+              "date": "2026-11-20"
+            },
+            {
+              "label": "iv",
+              "price": 3691.0,
+              "date": "2026-11-23"
+            },
+            {
+              "label": "v",
+              "price": 3425.2,
+              "date": "2026-11-25"
+            },
+            {
+              "label": "B",
+              "price": 3731.3,
+              "date": "2026-11-30"
+            }
+          ]
+        },
+        {
+          "timeframe": "4H",
+          "wave_position_detail": "Cycle A of Supercycle (II) is a double zigzag: W = 3955.4 (2026-06-29), X = 4755.0 (2026-08-24), and Y/(v) ending at the late-November low. That low is 3453.8 in this 4H feed (2026-11-25 07:00, 96,900 volume, a selling climax) and 3425.2 per HTF.\n\nCycle B's first leg is subdivided on 4H at Minor degree:\n- 1 = 3585.2 (2026-11-25 11:00 engulfing bar, 76,164 volume), 131.4 points.\n- 2 = 3571.6 (2026-11-25 15:00), a shallow 0.10 retrace.\n- 3 = 3731.3 (2026-11-29 19:00), 159.7 points = 1.22\u00d7wave 1, breaking the 3691.0 swing high (minor BOS).\n- 4 = 3672.6 so far (2026-11-29 23:00), testing the 3672.6\u20133691.6 demand.\n\nWave 5 is still due. It would complete the first impulsive leg of B, likely toward the 3759.5 supply and the daily 3831.5\u20133877.9 zone, with 4157.7 as the B-confirming CHoCH.",
+          "pattern_type": "Impulse (first leg of Cycle B, within a Flat/Triangle Supercycle (II))",
+          "degree": "Minor",
+          "wave_completion_pct": 80,
+          "fibonacci_targets": [
+            "5 = 1 from 3672.6: 3672.6+131.4 = 3804.0",
+            "5 = 1.618\u00d71: 3672.6+212.6 = 3885.2 (at the daily 3877.9/3879.3 cluster)",
+            "Wave 4 support at 0.382 of wave 3: 3731.3\u221261.0 = 3670.3 (nearly tagged at 3672.6)",
+            "Cycle B at 0.382 of A (5586.2\u21923425.2): 4250.7; at 0.618: 4760.7"
+          ],
+          "ew_rule_violations": "none so far. Wave 3 (159.7) is longer than wave 1 (131.4), and wave 4 (3672.6) is well above the wave-1 high at 3585.2. Concern: wave 3 is only modestly extended and ran on thin holiday volume, which is atypical third-wave personality.",
+          "wave_pivots": [
+            {
+              "label": "0",
+              "price": 5586.2,
+              "date": "2026-03-31"
+            },
+            {
+              "label": "W",
+              "price": 3955.4,
+              "date": "2026-06-29"
+            },
+            {
+              "label": "X",
+              "price": 4755.0,
+              "date": "2026-08-24"
+            },
+            {
+              "label": "A",
+              "price": 3453.8,
+              "date": "2026-11-25 07:00"
+            },
+            {
+              "label": "1",
+              "price": 3585.2,
+              "date": "2026-11-25 11:00"
+            },
+            {
+              "label": "2",
+              "price": 3571.6,
+              "date": "2026-11-25 15:00"
+            },
+            {
+              "label": "3",
+              "price": 3731.3,
+              "date": "2026-11-29 19:00"
+            },
+            {
+              "label": "4",
+              "price": 3672.6,
+              "date": "2026-11-29 23:00"
+            }
+          ],
+          "wave_continuation": {
+            "basis_wave_start_price": 3453.8,
+            "basis_wave_end_price": 3585.2,
+            "projection_origin_price": 3672.6,
+            "extending_probability_pct": 60,
+            "targets": [
+              {
+                "price": 3804.0,
+                "ext_ratio": "1.0",
+                "stated_price": null
+              },
+              {
+                "price": 3885.21,
+                "ext_ratio": "1.618",
+                "stated_price": 3885.2
+              }
+            ],
+            "invalidation_price": 3585.2
+          }
+        },
+        {
+          "timeframe": "30m",
+          "wave_position_detail": "Cycle A of Supercycle (II) ended at the 3453.8 selling climax (2026-11-25 10:00 30m bar, 18,492 volume; 3425.2 per HTF). The first leg of Cycle B is a Minor impulse.\n\nThe 30m chart corrects wave 2 to 3562.9 (2026-11-25 14:30), not 3571.6. It also subdivides wave 3 at Minute degree:\n- Wave 1 = 3453.8\u21923585.2 (2026-11-25 14:00), 131.4 points.\n- Wave 2 = 3562.9, a 0.17 retrace.\n- Within wave 3: sub-(i) = 3619.8 (2026-11-25 18:00), sub-(ii) = 3578.8 (2026-11-25 20:00), and wave 3 ends at 3731.3 (2026-11-29 20:00).\n- Wave 3 = 168.4 points = 1.28\u00d7 wave 1.\n- Wave 4 is in progress, at 3672.6 (2026-11-30 00:30), testing the 0.382 retrace of wave 3 at 3667.0.\n\nWave 5 is still due toward 3804\u20133885.",
+          "pattern_type": "Impulse (first leg of Cycle B, within a Flat/Triangle Supercycle (II))",
+          "degree": "Minute",
+          "wave_completion_pct": 80,
+          "fibonacci_targets": [
+            "Wave 3=1.28\u00d71: 3562.9+168.4=3731.3",
+            "Wave 4 at 0.382 of 3: 3667.0; at 0.5: 3647.1 (inside the 3642.7\u20133654.3 demand and the 3626.7\u20133651.9 gap)",
+            "5=1 from 3672.6: 3672.6+131.4=3804.0",
+            "5=1.618\u00d71: 3672.6+212.6=3885.2 (daily 3877.9/3879.3)",
+            "Cycle B at 0.382 of A: 4250.7; at 0.618: 4760.7"
+          ],
+          "ew_rule_violations": "none so far. Wave 3 (168.4) is longer than wave 1 (131.4), and the wave-4 low at 3672.6 is above the wave-1 high at 3585.2. Concern: sub-(ii) at 3578.8 dipped below the wave-1 high, so wave 3's internal overlap and its thin holiday volume (2\u20136k per bar after the first hours) make for weak third-wave personality.",
+          "wave_pivots": [
+            {
+              "label": "0",
+              "price": 5586.2,
+              "date": "2026-03-31"
+            },
+            {
+              "label": "W",
+              "price": 3955.4,
+              "date": "2026-06-29"
+            },
+            {
+              "label": "X",
+              "price": 4755.0,
+              "date": "2026-08-24"
+            },
+            {
+              "label": "A",
+              "price": 3453.8,
+              "date": "2026-11-25 10:00"
+            },
+            {
+              "label": "1",
+              "price": 3585.2,
+              "date": "2026-11-25 14:00"
+            },
+            {
+              "label": "2",
+              "price": 3562.9,
+              "date": "2026-11-25 14:30"
+            },
+            {
+              "label": "(i)",
+              "price": 3619.8,
+              "date": "2026-11-25 18:00"
+            },
+            {
+              "label": "(ii)",
+              "price": 3578.8,
+              "date": "2026-11-25 20:00"
+            },
+            {
+              "label": "3",
+              "price": 3731.3,
+              "date": "2026-11-29 20:00"
+            },
+            {
+              "label": "4",
+              "price": 3672.6,
+              "date": "2026-11-30 00:30"
+            }
+          ],
+          "wave_continuation": {
+            "basis_wave_start_price": 3453.8,
+            "basis_wave_end_price": 3585.2,
+            "projection_origin_price": 3672.6,
+            "extending_probability_pct": 55,
+            "targets": [
+              {
+                "price": 3804.0,
+                "ext_ratio": "1.0",
+                "stated_price": null
+              },
+              {
+                "price": 3885.21,
+                "ext_ratio": "1.618",
+                "stated_price": 3885.2
+              }
+            ],
+            "invalidation_price": 3585.2
+          }
+        }
+      ],
+      "last_refined_timeframe": "30m",
+      "timeframes_since_refined": 0
+    }
+  ],
+  "signals": [
+    {
+      "signal_id": "XAUUSD_swing_LONG_20261130_A",
+      "signal_type": "NEW",
+      "trade_horizon": "swing",
+      "trade_context": "counter_trend",
+      "direction": "LONG",
+      "scenario_ref": "A",
+      "wave_label": "Buy the deep end of Minor b inside the Primary (iv) flat (3-3-5) of Supercycle (II) C. Minor a ran 3453.8\u21923731.3 as a three ((a) 3619.8, (b) 3578.8, (c) 3731.3), so b can retrace to 0.618\u20130.786 of a before a five-wave c rallies to the daily (iv) ceiling at 3831.5\u20133877.9. After that, (v) resumes lower.",
+      "entry_zone": [
+        3513.19,
+        3559.81
+      ],
+      "stop_loss": 3448.6,
+      "targets": [
+        3731.3,
+        3831.5,
+        3870.1
+      ],
+      "risk_reward": 5.52,
+      "confidence": 30,
+      "entry_trigger": {
+        "type": "ew_count",
+        "description": "Scenario A (45%) and Scenario C (30%) both read the 3453.8\u21923731.3 rebound as wave a of a flat (iv). That makes Minor b, now at 3672.6, likely to deepen. Limit buys sit at the 0.618 retrace (3559.8), on the 3558.8\u20133571.6 4H bullish FVG and the 3562.9\u20133571.6 30m order block. More limit buys sit at the 0.786 retrace (3513.2), inside the 3496.8\u20133523.4 30m FVG and on the 3511.3/3511.8 equal-low shelf. Those are the flat-b depths flagged in the 30m analysis. The shallower 0.382 (3625.3) and 0.5 (3592.6) levels are skipped: against the 3453.8 origin they cannot reach 3:1 to the c=a target. This is a NEW signal on a new thesis. Every prior active swing short (2026-08-27 through 2026-11-16) belongs to sub-waves that are complete or were superseded by the (iii) low and should be closed out or retired. The 2026-11-16 Minor-2 short at 3996\u20134034 was never filled.",
+        "entry_model": "ew_count_fib_retrace",
+        "confirmation_timeframe": "4H",
+        "entry_zone_reference": "0.618 retrace 3559.8 = 4H bullish FVG 3558.8\u20133571.6 / 30m OB 3562.9\u20133571.6; 0.786 retrace 3513.2 = 30m bullish FVG 3496.8\u20133523.4 / 4H selling-climax base 3453.8\u20133511.8",
+        "confirmation_levels": {
+          "wave_invalidation_price": 3453.8,
+          "wave_invalidation_rule": "wave_ii_cannot_retrace_beyond_wave_i_origin",
+          "active_wave_start_price": 3453.8,
+          "active_wave_end_price": 3731.3,
+          "active_wave_label": "Minor a of Primary (iv)",
+          "wave_degree": "Minor",
+          "entry_levels": [
+            {
+              "price": 3559.81,
+              "fib_ratio": "0.618",
+              "size_pct": 0.5,
+              "stated_price": 3559.8
+            },
+            {
+              "price": 3513.19,
+              "fib_ratio": "0.786",
+              "size_pct": 0.5,
+              "stated_price": 3513.2
+            }
+          ],
+          "alternate_count_caution_price": 3482.0,
+          "alternate_count_description": "Alternate count: (iv) already ended at 3731.3 and (v) is underway toward 3305.5. A 4H close below 3482 (0.9 of a), on expanding volume, favours that count. On the 1W/1D feed, any trade below 3425.2 confirms (v)."
+        },
+        "invalidation_before_entry": {
+          "price": 3453.8,
+          "condition": "close_below",
+          "description": "Wave b cannot exceed the origin of wave a at 3453.8. Separately, if a 30m close above 3731.3 comes first (Scenario D wave 5, or an expanded-flat b), cancel the unfilled limits and do not chase."
+        }
+      },
+      "validity": "14d",
+      "trade_management": "(1) After T1 at 3731.3 (the a high), move the stop to 3536.5, the average entry, which is break-even. After T2 at 3831.5, trail the stop to 3731.3. (2) Alternate caution at 3482: on a 4H close below it, exit the 0.618 tranche and cancel the 0.786 limit if it is still unfilled. (3) Exits: 30% at T1 3731.3, 40% at T2 3831.5 (0.382 of (iii)), and the 30% runner at T3 3870.1 (c=a). Close everything into 3877.9\u20133904.3 supply, where the bearish (v) thesis takes over.",
+      "contradicts_lead_scenario": true,
+      "lead_scenario_bias": "BEARISH",
+      "risk_reward_blended": 3.12,
+      "rr_corrected": true,
+      "stop_warning": "Stop 3448.60 is 0.68% from swing_low at 3425.2 (>0.5%)",
+      "rr_validation": {
+        "valid": true,
+        "stated_rr": 3.8,
+        "blended_rr": 3.12,
+        "best_rr": 5.52,
+        "first_target_rr": 2.22,
+        "risk_points": 87.9,
+        "mid_entry": 3536.5,
+        "rr_mismatch": true,
+        "meets_minimum": true,
+        "hard_reject": false,
+        "warn": false
+      },
+      "entry_validation": {
+        "valid": true,
+        "flag": "OK",
+        "reason": "Entry 4.0% below price, aligned with demand_zone",
+        "distance_from_price_pct": 4.0,
+        "is_at_current_price": false,
+        "matched_level": {
+          "price_low": 3425.2,
+          "price_high": 3535.8,
+          "type": "demand_zone",
+          "source": "accumulation",
+          "timeframe": "1D",
+          "formed_date": "2026-11-25",
+          "description": "Low-volume marginal new low (124,601) under the 3502.9 climax low; long lower wick closed at 3535.8",
+          "tested_count": 0
+        },
+        "has_structural_ref": true,
+        "entry_ref": "0.618 retrace 3559.8 = 4H bullish FVG 3558.8\u20133571.6 / 30m OB 3562.9\u20133571.6; 0.786 retrace 3513.2 = 30m bullish FVG 3496.8\u20133523.4 / 4H selling-climax base 3453.8\u20133511.8"
+      },
+      "stop_validation": {
+        "valid": false,
+        "nearest_level": {
+          "price_low": 3425.2,
+          "price_high": 3425.2,
+          "type": "swing_low",
+          "timeframe": "1W",
+          "significance": "major",
+          "distance": 23.4,
+          "distance_pct": 0.679
+        },
+        "distance_pct": 0.679,
+        "reason": "Stop 3448.60 is 0.68% from swing_low at 3425.2 (>0.5%)"
+      },
+      "target_validation": {
+        "valid": true,
+        "any_target_matched": true,
+        "target_results": [
+          {
+            "index": 0,
+            "price": 3731.3,
+            "matched": true,
+            "level_type": "demand_zone",
+            "reason": "Target $3731 matches demand_zone"
+          },
+          {
+            "index": 1,
+            "price": 3831.5,
+            "matched": true,
+            "level_type": "supply_zone",
+            "reason": "Target $3832 matches supply_zone"
+          },
+          {
+            "index": 2,
+            "price": 3870.1,
+            "matched": true,
+            "level_type": "supply_zone",
+            "reason": "Target $3870 matches supply_zone"
+          }
+        ],
+        "reason": "At least 1 target matches structure"
+      },
+      "confirm_validation": {
+        "valid": true,
+        "checked": 0,
+        "matched": 0,
+        "issues": [],
+        "reason": "0/0 confirmation levels match structure"
+      },
+      "ew_warnings": []
+    },
+    {
+      "signal_id": "XAUUSD_intraday_SHORT_20261130_A",
+      "signal_type": "NEW",
+      "trade_horizon": "intraday",
+      "trade_context": "counter_trend",
+      "direction": "SHORT",
+      "scenario_ref": "A",
+      "wave_label": "Sell the internal Minute (b) bounce of Minor b (flat (iv)). Minute (a) of b ran 3731.3\u21923672.6. A (b) retrace into the 3700\u20133709 equal-high supply should be followed by Minute (c) of b down to 3625.3 / 3592.6.",
+      "entry_zone": [
+        3701.95,
+        3708.88
+      ],
+      "stop_loss": 3736.9,
+      "targets": [
+        3642.7,
+        3625.3,
+        3592.6
+      ],
+      "risk_reward": 4.15,
+      "confidence": 32,
+      "entry_trigger": {
+        "type": "ew_count",
+        "description": "Minor b began with a 3731.3 rejection wick on 6,389 volume inside the 4H 3720.9\u20133759.5 supply. Its first leg broke the 3686 equal lows down to 3672.6. Limit sells sit at the 0.5 retrace (3701.95), at the 3700.2/3703.5/3701.3 triple equal highs, and at the 0.618 retrace (3708.9), inside the 3706.4\u20133731.3 distribution zone. The target is the b terminal at the 0.382\u20130.5 retrace of Minor a. This trade is the opposite side to, and a lower degree than, the swing long, which buys the end of this same b wave. It is not a duplicate.",
+        "entry_model": "ew_count_fib_retrace",
+        "confirmation_timeframe": "30m",
+        "entry_zone_reference": "30m supply 3700.2\u20133703.5 (triple equal highs) and 30m distribution 3706.4\u20133731.3",
+        "confirmation_levels": {
+          "wave_invalidation_price": 3731.3,
+          "wave_invalidation_rule": "count_invalidation_new_high",
+          "active_wave_start_price": 3731.3,
+          "active_wave_end_price": 3672.6,
+          "active_wave_label": "Minute (a) of Minor b",
+          "wave_degree": "Minute",
+          "entry_levels": [
+            {
+              "price": 3701.95,
+              "fib_ratio": "0.5",
+              "size_pct": 0.5,
+              "stated_price": null
+            },
+            {
+              "price": 3708.88,
+              "fib_ratio": "0.618",
+              "size_pct": 0.5,
+              "stated_price": 3708.9
+            }
+          ],
+          "alternate_count_caution_price": 3718.7,
+          "alternate_count_description": "Scenario D (25%): wave 4 completed at 3672.6 and wave 5 is heading to 3804\u20133885. A 30m close above 3718.7 (the 0.786 retrace) on expanding volume raises that probability. A break of 3731.3 confirms wave 5 or an expanded flat."
+        },
+        "invalidation_before_entry": {
+          "price": 3731.3,
+          "condition": "close_above",
+          "description": "A new high above the 3731.3 Minor a terminal kills the b-in-progress read. Also cancel the limits if price breaks 3642.7 before fill."
+        }
+      },
+      "validity": "36h",
+      "trade_management": "(1) After T1 at 3642.7, move the stop to 3705.4, the average entry, which is break-even. After T2 at 3625.3, trail the stop to 3672.6. (2) Alternate caution at 3718.7: on a 30m close above it, cut the position by 50%. (3) Exits: 30% at T1 3642.7, 40% at T2 3625.3 (the 0.382 of a, at the gap base), and the 30% runner at T3 3592.6. Flatten before the swing-long limit zone at 3559.8.",
+      "contradicts_lead_scenario": false,
+      "lead_scenario_bias": "BEARISH",
+      "risk_reward_blended": 2.71,
+      "rr_corrected": true,
+      "rr_validation": {
+        "valid": true,
+        "stated_rr": 3.58,
+        "blended_rr": 2.71,
+        "best_rr": 4.15,
+        "first_target_rr": 1.99,
+        "risk_points": 31.47,
+        "mid_entry": 3705.43,
+        "rr_mismatch": true,
+        "meets_minimum": true,
+        "hard_reject": false,
+        "warn": false
+      },
+      "entry_validation": {
+        "valid": true,
+        "flag": "OK",
+        "reason": "Entry 0.6% above price, aligned with demand_zone",
+        "distance_from_price_pct": 0.58,
+        "is_at_current_price": false,
+        "matched_level": {
+          "price_low": 3600.6,
+          "price_high": 3747.2,
+          "type": "demand_zone",
+          "source": "fvg_retest",
+          "timeframe": "3M",
+          "formed_date": "2025-12-31",
+          "description": "C=0.618A 3747.2 down to the 0.5 Supercycle retrace at 3600.6; currently being penetrated by the Q4 C-leg (price 3683.9)",
+          "tested_count": 1
+        },
+        "has_structural_ref": true,
+        "entry_ref": "30m supply 3700.2\u20133703.5 (triple equal highs) and 30m distribution 3706.4\u20133731.3"
+      },
+      "stop_validation": {
+        "valid": true,
+        "nearest_level": {
+          "price_low": 3720.9,
+          "price_high": 3759.5,
+          "type": "supply_zone",
+          "timeframe": "4H",
+          "source": "distribution",
+          "distance": 3.3,
+          "distance_pct": 0.088
+        },
+        "distance_pct": 0.088,
+        "reason": "Stop 3736.90 is 0.09% from supply_zone at 3720.9 (OK)"
+      },
+      "target_validation": {
+        "valid": true,
+        "any_target_matched": true,
+        "target_results": [
+          {
+            "index": 0,
+            "price": 3642.7,
+            "matched": true,
+            "level_type": "demand_zone",
+            "reason": "Target $3643 matches demand_zone"
+          },
+          {
+            "index": 1,
+            "price": 3625.3,
+            "matched": true,
+            "level_type": "demand_zone",
+            "reason": "Target $3625 matches demand_zone"
+          },
+          {
+            "index": 2,
+            "price": 3592.6,
+            "matched": true,
+            "level_type": "demand_zone",
+            "reason": "Target $3593 matches demand_zone"
+          }
+        ],
+        "reason": "At least 1 target matches structure"
+      },
+      "confirm_validation": {
+        "valid": true,
+        "checked": 0,
+        "matched": 0,
+        "issues": [],
+        "reason": "0/0 confirmation levels match structure"
+      },
+      "ew_warnings": [
+        "active_wave_end_price (3672.6) is within 0.5% of current price (3683.9) \u2014 verify this is the wave BEING RETRACED, not the wave currently forming."
+      ]
+    }
+  ],
+  "run_id": "XAUUSD-20261130T0655",
+  "run_mode": "full",
+  "current_price": 3683.9,
+  "_validations": [
+    {
+      "signal_id": "XAUUSD_s",
+      "direction": "LONG",
+      "rr": {
+        "valid": true,
+        "stated_rr": 3.8,
+        "blended_rr": 3.12,
+        "best_rr": 5.52,
+        "first_target_rr": 2.22,
+        "risk_points": 87.9,
+        "mid_entry": 3536.5,
+        "rr_mismatch": true,
+        "meets_minimum": true,
+        "hard_reject": false,
+        "warn": false
+      },
+      "entry": {
+        "valid": true,
+        "flag": "OK",
+        "reason": "Entry 4.0% below price, aligned with demand_zone",
+        "distance_from_price_pct": 4.0,
+        "is_at_current_price": false,
+        "matched_level": {
+          "price_low": 3425.2,
+          "price_high": 3535.8,
+          "type": "demand_zone",
+          "source": "accumulation",
+          "timeframe": "1D",
+          "formed_date": "2026-11-25",
+          "description": "Low-volume marginal new low (124,601) under the 3502.9 climax low; long lower wick closed at 3535.8",
+          "tested_count": 0
+        },
+        "has_structural_ref": true,
+        "entry_ref": "0.618 retrace 3559.8 = 4H bullish FVG 3558.8\u20133571.6 / 30m OB 3562.9\u20133571.6; 0.786 retrace 3513.2 = 30m bullish FVG 3496.8\u20133523.4 / 4H selling-climax base 3453.8\u20133511.8"
+      },
+      "stop": {
+        "valid": false,
+        "nearest_level": {
+          "price_low": 3425.2,
+          "price_high": 3425.2,
+          "type": "swing_low",
+          "timeframe": "1W",
+          "significance": "major",
+          "distance": 23.4,
+          "distance_pct": 0.679
+        },
+        "distance_pct": 0.679,
+        "reason": "Stop 3448.60 is 0.68% from swing_low at 3425.2 (>0.5%)"
+      },
+      "targets": {
+        "valid": true,
+        "any_target_matched": true,
+        "target_results": [
+          {
+            "index": 0,
+            "price": 3731.3,
+            "matched": true,
+            "level_type": "demand_zone",
+            "reason": "Target $3731 matches demand_zone"
+          },
+          {
+            "index": 1,
+            "price": 3831.5,
+            "matched": true,
+            "level_type": "supply_zone",
+            "reason": "Target $3832 matches supply_zone"
+          },
+          {
+            "index": 2,
+            "price": 3870.1,
+            "matched": true,
+            "level_type": "supply_zone",
+            "reason": "Target $3870 matches supply_zone"
+          }
+        ],
+        "reason": "At least 1 target matches structure"
+      },
+      "confirm": {
+        "valid": true,
+        "checked": 0,
+        "matched": 0,
+        "issues": [],
+        "reason": "0/0 confirmation levels match structure"
+      }
+    },
+    {
+      "signal_id": "XAUUSD_i",
+      "direction": "SHORT",
+      "rr": {
+        "valid": true,
+        "stated_rr": 3.58,
+        "blended_rr": 2.71,
+        "best_rr": 4.15,
+        "first_target_rr": 1.99,
+        "risk_points": 31.47,
+        "mid_entry": 3705.43,
+        "rr_mismatch": true,
+        "meets_minimum": true,
+        "hard_reject": false,
+        "warn": false
+      },
+      "entry": {
+        "valid": true,
+        "flag": "OK",
+        "reason": "Entry 0.6% above price, aligned with demand_zone",
+        "distance_from_price_pct": 0.58,
+        "is_at_current_price": false,
+        "matched_level": {
+          "price_low": 3600.6,
+          "price_high": 3747.2,
+          "type": "demand_zone",
+          "source": "fvg_retest",
+          "timeframe": "3M",
+          "formed_date": "2025-12-31",
+          "description": "C=0.618A 3747.2 down to the 0.5 Supercycle retrace at 3600.6; currently being penetrated by the Q4 C-leg (price 3683.9)",
+          "tested_count": 1
+        },
+        "has_structural_ref": true,
+        "entry_ref": "30m supply 3700.2\u20133703.5 (triple equal highs) and 30m distribution 3706.4\u20133731.3"
+      },
+      "stop": {
+        "valid": true,
+        "nearest_level": {
+          "price_low": 3720.9,
+          "price_high": 3759.5,
+          "type": "supply_zone",
+          "timeframe": "4H",
+          "source": "distribution",
+          "distance": 3.3,
+          "distance_pct": 0.088
+        },
+        "distance_pct": 0.088,
+        "reason": "Stop 3736.90 is 0.09% from supply_zone at 3720.9 (OK)"
+      },
+      "targets": {
+        "valid": true,
+        "any_target_matched": true,
+        "target_results": [
+          {
+            "index": 0,
+            "price": 3642.7,
+            "matched": true,
+            "level_type": "demand_zone",
+            "reason": "Target $3643 matches demand_zone"
+          },
+          {
+            "index": 1,
+            "price": 3625.3,
+            "matched": true,
+            "level_type": "demand_zone",
+            "reason": "Target $3625 matches demand_zone"
+          },
+          {
+            "index": 2,
+            "price": 3592.6,
+            "matched": true,
+            "level_type": "demand_zone",
+            "reason": "Target $3593 matches demand_zone"
+          }
+        ],
+        "reason": "At least 1 target matches structure"
+      },
+      "confirm": {
+        "valid": true,
+        "checked": 0,
+        "matched": 0,
+        "issues": [],
+        "reason": "0/0 confirmation levels match structure"
+      }
+    }
+  ],
+  "analyzed_at": "2026-11-30T07:08:00.734312+00:00",
+  "asset": "XAUUSD",
+  "chart_style_used": "text",
+  "telegram_message": {
+    "send": true,
+    "text": "\ud83d\udcca *XAUUSD* | $3,684\n\ud83d\udd34 [A] Supercycle (II) Zigzag \u2014 30m Shows (iv) Wave a as  \u2014 45%\n\ud83d\udfe2 [B] Degree Challenge: Cycle IV Inside Supercycle (I) \u2014 \u2014 0%\n\ud83d\udd34 [C] Supercycle (II) Double Zigzag W-X-Y \u2014 30m (iv)-Typ \u2014 30%\n\n*\u2014 INTRADAY \u2014*\n\ud83d\udd3b *SHORT* (Sell the internal Minute (b) bounce of Minor b (flat (iv)). Minute (a) of b ran 3731.3\u21923672.6. A (b) retrace into the 3700\u20133709 equal-high supply should be followed by Minute (c) of b down to 3625.3 / 3592.6.) [counter_trend]\n  Entry $3,702\u2013$3,709 | Stop $3,737\n  Targets: $3,643 / $3,625 / $3,593\n  RR 4.15:1 \u26a0\ufe0f | Conf 32%\n  \ud83d\udcd0 `ew_count_fib_retrace`\n  \ud83d\udccc Zone: demand_zone (3M)\n  \u26a0\ufe0f _Minor b began with a 3731.3 rejection wick on 6,389 volume inside the 4H 3720.9\u20133759.5 supply. Its first leg broke the 3686 equal lows down to 3672.6. Limit sells sit at the 0.5 retrace (3701.95), at the 3700.2/3703.5/3701.3 triple equal highs, and at the 0.618 retrace (3708.9), inside the 3706.4\u20133731.3 distribution zone. The target is the b terminal at the 0.382\u20130.5 retrace of Minor a. This trade is the opposite side to, and a lower degree than, the swing long, which buys the end of this same b wave. It is not a duplicate._",
+    "parse_mode": "Markdown",
+    "disable_notification": false
+  },
+  "_meta": {
+    "cost_usd": 2.407873,
+    "run_mode": "full",
+    "saved_at": "2026-11-30T07:08:00.743153+00:00"
+  }
+}

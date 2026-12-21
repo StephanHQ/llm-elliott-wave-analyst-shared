@@ -1,0 +1,57 @@
+Traceback (most recent call last):
+  File "/Volumes/ATM_project/claude-scratch/elliott-public-repo/tools/proof/gate_old/test_live_schedule.py", line 47, in wrap
+    raise RuntimeError("deploy/live_schedule.py does not exist")
+RuntimeError: deploy/live_schedule.py does not exist
+Traceback (most recent call last):
+  File "/Volumes/ATM_project/claude-scratch/elliott-public-repo/tools/proof/gate_old/test_live_schedule.py", line 47, in wrap
+    raise RuntimeError("deploy/live_schedule.py does not exist")
+RuntimeError: deploy/live_schedule.py does not exist
+Traceback (most recent call last):
+  File "/Volumes/ATM_project/claude-scratch/elliott-public-repo/tools/proof/gate_old/test_live_schedule.py", line 47, in wrap
+    raise RuntimeError("deploy/live_schedule.py does not exist")
+RuntimeError: deploy/live_schedule.py does not exist
+Traceback (most recent call last):
+  File "/Volumes/ATM_project/claude-scratch/elliott-public-repo/tools/proof/gate_old/test_live_schedule.py", line 47, in wrap
+    raise RuntimeError("deploy/live_schedule.py does not exist")
+RuntimeError: deploy/live_schedule.py does not exist
+Traceback (most recent call last):
+  File "/Volumes/ATM_project/claude-scratch/elliott-public-repo/tools/proof/gate_old/test_live_schedule.py", line 47, in wrap
+    raise RuntimeError("deploy/live_schedule.py does not exist")
+RuntimeError: deploy/live_schedule.py does not exist
+Traceback (most recent call last):
+  File "/Volumes/ATM_project/claude-scratch/elliott-public-repo/tools/proof/gate_old/test_live_schedule.py", line 47, in wrap
+    raise RuntimeError("deploy/live_schedule.py does not exist")
+RuntimeError: deploy/live_schedule.py does not exist
+
+1. Monday on time: each market once, then the import
+  ✗ section raised RuntimeError: deploy/live_schedule.py does not exist
+
+2. Asleep or off at 07:30: the run catches up
+  ✗ section raised RuntimeError: deploy/live_schedule.py does not exist
+
+3. A failed market is retried after an hour, at most 6 times
+  ✗ section raised RuntimeError: deploy/live_schedule.py does not exist
+
+4. No network: wait, and use no try
+  ✗ section raised RuntimeError: deploy/live_schedule.py does not exist
+
+5. Runs saved outside the gate
+  ✗ section raised RuntimeError: deploy/live_schedule.py does not exist
+
+6. Interrupted runs, failed imports, the lock, the cutoff, --now
+  ✗ section raised RuntimeError: deploy/live_schedule.py does not exist
+
+7. The launchd template starts the gate often, not once
+  ✗ it starts at login (RunAtLoad)  None
+  ✗ ...and every 15 minutes (StartInterval 900)  None
+  ✓ ...and still at Monday 07:30
+  ✗ live_runs.sh hands over to the gate   the runs just produced into the scored sample straight away, so a
+    # missed weekly job never silently loses them.
+    "$PY" import_live_runs.py >>"$LOG" 2>&1 || log "  ⚠ live-run import failed"
+fi
+
+[ "$failed" -gt 0 ] && { log "═══ done with $failed failure(s) ═══"; exit 1; }
+log "═══ done ═══"
+
+
+❌ 9 check(s) failed: ['1. Monday on time: each market once, then the import: RuntimeError', '2. Asleep or off at 07:30: the run catches up: RuntimeError', '3. A failed market is retried after an hour, at most 6 times: RuntimeError', '4. No network: wait, and use no try: RuntimeError', '5. Runs saved outside the gate: RuntimeError', '6. Interrupted runs, failed imports, the lock, the cutoff, --now: RuntimeError', 'it starts at login (RunAtLoad)', '...and every 15 minutes (StartInterval 900)', 'live_runs.sh hands over to the gate']

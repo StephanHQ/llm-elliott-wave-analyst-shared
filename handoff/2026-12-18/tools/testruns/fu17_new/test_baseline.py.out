@@ -1,0 +1,86 @@
+
+1. A twin is the same trade in the other direction, mirrored around the price at signal
+  ✓ the direction flips: LONG becomes SHORT
+  ✓ the entry zone 99-100 becomes 105-104
+  ✓ the stop 95 becomes 109
+  ✓ targets, also a target given as a dict, become 99 / 94 / 89
+  ✓ the wave invalidation 96 becomes 108 (above a SHORT's entries)
+  ✓ the active wave 96 -> 104 becomes 108 -> 100
+  ✓ the break level 101 becomes 103, and 'above' becomes 'below'
+  ✓ the entry levels move to 104 and 105 with their sizes and ratios kept
+  ✓ words stay words: the rule and the wave degree are unchanged
+  ✓ the price at signal, time, validity, horizon, entry model and run are kept
+  ✓ the twin is marked: signal_id ends in ~mirror, mirrored_around 102.0
+  ✓ the input row is not changed
+  ✓ mirroring the twin gives the original trade back
+  ✓ a run's signal: the levels inside entry_trigger are mirrored too (114 -> 102)
+
+2. A pullback stays a pullback, a breakout a breakout, a market order at market
+  ✓ control: the LONG is a pullback with limits at its entry levels 100 (40%) and 99 (60%)
+  ✓ its twin is a SHORT pullback: limits above the price at 104 (40%) and 105 (60%)
+  ✓ control: a LONG breakout above the price has a stop order at its break level 103.5
+  ✓ its twin is a SHORT breakout below the price, stop order at 100.5
+  ✓ an at-market signal's twin enters at market too
+
+3. The twin passes or fails the same checks as its signal
+  ✓ under 3:1 (2.33): signal and twin both reward_to_risk
+  ✓ under 3:1 (2.33): the same reward to risk 2.33
+  ✓ passing (3.44): signal and twin both pass
+  ✓ passing (3.44): the same reward to risk 3.44
+  ✓ stop inside the zone: signal and twin both trade_geometry
+  ✓ entry beyond the wave invalidation: signal and twin both wave_invalidation
+  ✓ entry beyond the wave invalidation: the same reward to risk 3.44
+
+4. A winner's twin loses on the same prices, and wins the same R on the mirrored prices
+  ✓ control: the LONG fills at 99.5 and exits at all targets, +2.17R
+  ✓ its twin fills at 104.5 in the 06:00 run and is stopped at 109 in that bar: -1.00R
+  ✓ on the mirrored prices the twin fills at 104.5 and exits at 89, +2.17R
+  ✓ and the LONG loses there what its twin lost: -1.00R
+
+5. A repeat's twin repeats the first signal's twin
+  ✓ control: the second row repeats the first
+  ✓ the repeat is mirrored around the FIRST row's price (102.0, not its own 103.0)
+  ✓ so its twin repeats the first twin
+  ✓ and the scorer counts it once: the second twin's status is repeat
+  ✓ control: mirrored around its own price it would be a new signal (zone 107-106)
+  ✓ a row without a price at signal gets a twin without an entry zone (unusable)
+
+6. The coin flip: exact numbers by hand, draws that agree, a fixed seed
+  ✓ 2 coins matter, 4 combinations
+  ✓ real total +1.00R, all twins 0.00R
+  ✓ exact mean (1 + 3 - 2 + 0) / 4 = 0.50R
+  ✓ exact sd sqrt(1.5^2 + 1^2) = 1.8028R
+  ✓ exact 5th / 50th / 95th percentiles -2 / 0 / 3
+  ✓ exact share at or above the real total: 1 and 3 of 4 = 0.5
+  ✓ 100,000 draws: mean within 0.03R of 0.50 (5 standard errors)
+  ✓ draws: share within 0.01 of 0.5
+  ✓ draws: 5th and 95th percentiles -2 and 3
+  ✓ the same seed gives the same draws
+  ✓ another seed: other draws, the same exact numbers
+  ✓ brute force over 1024 combinations: the same share at or above the real total
+  ✓ brute force: the same mean and percentiles
+
+7. The report: groups, per signal and per market-day, without the largest trade
+  ✓ all issued: 4 signals on 3 market-days, real +6.00R, all twins +3.50R
+  ✓ all issued: 3 real trades closed, 3 twins closed
+  ✓ per signal: 4 coins, mean +4.75R, share 7/16 = 0.4375
+  ✓ per market-day: 3 coins, mean +4.75R, share 3/8 = 0.375
+  ✓ without the largest trade: a (+5.00R) left out, real +1.00R
+  ✓ passing the checks: a, c, d: real +7.00R, twins +2.00R
+  ✓ per market (issued only): M1 +4.00R, M2 +2.00R
+  ✓ the twins' statuses are counted
+  ✓ every row is listed with its twin
+  ✓ a pair without a usable twin is left out of every group
+
+8. coin_flip_baseline mirrors, scores and reports in one call
+  ✓ real +2.17R, twin -1.00R, mean +0.585R, share 0.5
+  ✓ the pair is listed: LONG filled, its SHORT twin filled
+
+9. backtest_signals.py --baseline prints the test and writes it to --out
+  ✓ it runs
+  ✓ it prints the coin-flip test
+  ✓ the --out file holds it, with the draws and seed asked for
+  ✓ its numbers are coin_flip_baseline's on the same rows and prices
+  ✓ without --baseline it is not run
+
+✓ All checks passed

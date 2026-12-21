@@ -1,0 +1,2646 @@
+[2026-11-01T04:10:00] ═══ accumulate.sh  2026-11-01  (cache_only=false dry_run=false) ═══
+[2026-11-01T04:10:00] → refreshing sentiment cache
+
+⏳ Building 180-day sentiment history (from 2026-05-05)
+
+  macro / breadth (yfinance)
+    ✓ dxy                 131 bars  (2026-04-27 → 2026-10-30)
+    ✓ vix                 133 bars  (2026-04-27 → 2026-10-30)
+    ✓ nominal_10y_yield   131 bars  (2026-04-27 → 2026-10-30)
+    ✓ tip_etf_price       131 bars  (2026-04-27 → 2026-10-30)
+    ✓ rsp                 131 bars  (2026-04-27 → 2026-10-30)
+    ✓ spy                 131 bars  (2026-04-27 → 2026-10-30)
+    ✓ iwm                 131 bars  (2026-04-27 → 2026-10-30)
+    ✓ xlu                 131 bars  (2026-04-27 → 2026-10-30)
+    ✓ xlk                 131 bars  (2026-04-27 → 2026-10-30)
+    ✓ hyg                 131 bars  (2026-04-27 → 2026-10-30)
+    ✓ gold                131 bars  (2026-04-27 → 2026-10-30)
+    ✓ silver              131 bars  (2026-04-27 → 2026-10-30)
+
+  crypto
+    ✓ fear_greed        3192 days (full archive)
+    ✓ funding_rate       540 prints → daily means
+    ✓ open_interest       180 days (bybit)
+    ✓ long_short_ratio    180 days (bybit)
+    ✓ taker_buy_sell_ratio   72 days (okx)
+    ✓ okx_ls_ratio        180 days (okx)
+    ✓ okx_open_interest   180 days (okx)
+
+  index
+    ⚠ put_call failed: Error tokenizing data. C error: Expected 1 fields in line 14
+
+  commodity
+    ✓ cot 2026            91 weekly reports
+    ✓ cot 2025           103 weekly reports
+    ⚠ ls_ratio: fetched 180 days in-window, cache holds 181 — kept the stored readings (fetch failure?)
+    ⚠ open_interest: fetched 180 days in-window, cache holds 181 — kept the stored readings (fetch failure?)
+    ⚠ taker_buy_sell_ratio: fetched 72 days in-window, cache holds 180 — kept the stored readings (fetch failure?)
+    ✓ merged with existing cache: 252 stored dates, 71 of them now outside the 180-day window and preserved
+
+  📁 /Users/alisa/dev/LLM_Stock_Analyst/_cache/sentiment_history/daily.json  —  252 dates
+
+  field                     days covered
+  fear_greed_index                   247
+  fear_greed_label                   247
+  funding_rate                       247
+  taker_buy_sell_ratio               246
+  okx_ls_ratio                       246
+  okx_open_interest                  246
+  open_interest                      246
+  ls_ratio                           246
+  vix                                177
+  nominal_10y_yield                  175
+  tip_etf_price                      175
+  rsp                                175
+  spy                                175
+  iwm                                175
+  xlu                                175
+  xlk                                175
+  hyg                                175
+  gold                               175
+  silver                             175
+  dxy                                170
+  cot_managed_money_net               35
+[2026-11-01T04:10:10]   ✓ cache refreshed
+[2026-11-01T04:10:10] → BTCUSD  (as-of 2026-11-01, profile=swing, sentiment=as_of)
+
+════════════════════════════════════════════════════════════
+  HISTORICAL ANALYSIS — BTCUSD
+  As-of date: 2026-11-01
+  Profile: swing  |  TFs: 30m → 4H → 1D → 1W → 1M → 3M
+════════════════════════════════════════════════════════════
+
+⏳ Fetching & truncating OHLCV to 2026-11-01...
+  ✓ 30m: 1393 bars  (2026-10-03 → 2026-11-01)
+  ✓ 4H: 355 bars  (2026-09-03 → 2026-11-01)
+  ✓ 1D: 365 bars  (2025-11-01 → 2026-11-01)
+  ✓ 1W: 105 bars  (2024-10-28 → 2026-10-26)
+  ✓ 1M: 61 bars  (2021-11-01 → 2026-11-01)
+  ✓ 3M: 41 bars  (2016-12-31 → 2026-12-31)
+  📊 Price at 2026-11-01: $77,660.56
+
+🕰  Reconstructing sentiment as of 2026-11-01...
+  ✓ 13 field(s) reconstructed
+
+📡 Calling Claude (historical cascade, 2026-11-01)...
+
+📡 Step 1/7 — 3M (highest tier)...
+  ✓ 3M step tokens: 2 in / 9,278 out / 11,955 cache-write / 0 cache-read  |  Cost: $0.1840
+
+📡 Step 2/7 — 1M (highest tier)...
+  ✓ 1M step tokens: 2 in / 11,773 out / 16,448 cache-write / 3,200 cache-read  |  Cost: $0.2392
+
+📡 Step 3/7 — 1W (mid tier)...
+  ✓ 1W step tokens: 2 in / 11,206 out / 21,944 cache-write / 3,200 cache-read  |  Cost: $0.2513
+
+📡 Step 4/7 — 1D (mid tier)...
+  ✓ 1D step tokens: 2 in / 10,604 out / 26,296 cache-write / 3,200 cache-read  |  Cost: $0.2586
+
+📡 Step 5/7 — 4H (mid tier)...
+  ✓ 4H step tokens: 2 in / 10,107 out / 29,932 cache-write / 3,200 cache-read  |  Cost: $0.2648
+
+📡 Step 6/7 — 30m (lowest tier)  [lowest]...
+  ✓ 30m step tokens: 2 in / 10,509 out / 34,834 cache-write / 3,200 cache-read  |  Cost: $0.2892
+
+📡 Step 7/7 — signals  [FINAL]...
+  ⚠ Validation failed (4 issue(s)):
+     - signals/0/risk_reward: {'entry_mid': 78063.68, 'risk': 670.59, 'reward_t1': 1916.24, 'rr_t1': 2.86, 'reward_t2': 3472.88, 'rr_t2': 5.18, 'reward_t3': 5453.02, 'rr_t3': 8.13, 'blended_rr': 5.0} is not of type 'number', 'string'
+     - signals/1/entry_zone: None is not of type 'array'
+     - signals/1/risk_reward: None is not of type 'number', 'string'
+     - signals/1/stop_loss: None is not of type 'number'
+  ✓ Schema valid after 1 correction round(s)
+  ✓ Tokens: 6 in / 5,979 out / 60,722 cache-write / 63,157 cache-read  |  Cost: $0.3364  |  Mode: full
+
+🔍 Validating signals...
+  ✓ BTCUSD_S SHORT: Entry 0.4% above price, aligned with supply_zone
+  ✓ BTCUSD_S SHORT: stop aligned with fvg_bullish
+  ✓ BTCUSD_S SHORT: 3 target(s) match [demand_zone, demand_zone, consolidation_range]
+  ✓ BTCUSD_S SHORT: 0/0 confirm levels match structure
+  📐 EW math validation: 1 signal(s) checked
+
+════════════════════════════════════════════════════════════
+  ?  |  77660.56  |  2026-11-01T16:00:00+00:00
+  Run: BTCUSD-BT-2026-11-01  |  Trigger: historical_backtest
+════════════════════════════════════════════════════════════
+
+🏗  STRUCTURAL LEVELS
+────────────────────────────────────────────────────────────
+
+  🟩 DEMAND ZONES (20)
+    $57,747.77–$60,074.20  [3M]  accumulation  2026-09-30  (3× tested)
+    $74,436.68–$76,624.25  [3M]  order_block  2025-06-30  (2× tested)
+    $49,121.24–$56,555.29  [3M]  accumulation  2024-09-30  (1× tested)
+    $74,944.59–$76,189.88  [1M]  order_block  2026-09-01  (2× tested)
+    $57,747.77–$60,074.20  [1M]  accumulation  2026-07-01  (3× tested)
+    $64,971.71–$66,910.06  [1M]  order_block  2026-03-01  (1× tested)
+    $74,436.68–$76,624.25  [1M]  accumulation  2025-04-01  (2× tested)
+    $74,944.59–$76,189.88  [1W]  order_block  2026-09-14  (2× tested)
+    $62,226.58–$63,686.04  [1W]  accumulation  2026-07-27  (3× tested)
+    $57,747.77–$59,108.92  [1W]  accumulation  2026-06-29  (3× tested)
+    $60,074.20–$62,553.19  [1W]  order_block  2026-02-02  (2× tested)
+    $74,944.59–$76,150.32  [1D]  order_block  2026-09-15
+    $76,162.91–$76,498.38  [1D]  accumulation  2026-09-11  (1× tested)
+    $76,248.30–$76,940.88  [1D]  accumulation  2026-09-02  (2× tested)
+    $76,147.44–$76,440.57  [4H]  accumulation  2026-10-30  (2× tested)
+    $76,324.92–$77,097.23  [4H]  order_block  2026-10-30  (2× tested)
+    $76,967.76–$77,118.48  [4H]  accumulation  2026-10-31  (3× tested)
+    $76,967.76–$77,041.85  [30m]  accumulation  2026-10-31  (2× tested)
+    $77,227.63–$77,303.61  [30m]  order_block  2026-10-31  (1× tested)
+    $77,287.50–$77,380.81  [30m]  order_block  2026-10-31  (1× tested)
+
+  🟥 SUPPLY ZONES (21)
+    $87,146.35–$87,363.76  [3M]  distribution  2026-09-30  (2× tested)
+    $97,860.60–$105,157.40  [3M]  fvg_retest  2025-12-31  (1× tested)
+    $124,457.12–$126,198.07  [3M]  distribution  2025-12-31  (2× tested)
+    $87,146.35–$87,363.76  [1M]  distribution  2026-10-01  (2× tested)
+    $94,601.57–$97,860.60  [1M]  order_block  2026-01-01  (1× tested)
+    $103,598.43–$111,167.31  [1M]  distribution  2025-11-01
+    $123,091.61–$126,198.07  [1M]  distribution  2025-10-01  (3× tested)
+    $86,971.78–$87,363.76  [1W]  distribution  2026-09-21  (3× tested)
+    $81,889.95–$84,840.05  [1W]  order_block  2026-10-19  (2× tested)
+    $82,262.21–$82,792.21  [1W]  order_block  2026-05-04  (3× tested)
+    $86,566.52–$90,439.29  [1W]  distribution  2026-01-26
+    $86,971.78–$87,363.76  [1D]  distribution  2026-09-21  (2× tested)
+    $84,103.62–$84,840.05  [1D]  distribution  2026-10-11  (3× tested)
+    $81,557.70–$81,956.34  [1D]  order_block  2026-10-23  (1× tested)
+    $80,300.30–$80,928.27  [1D]  fvg_retest  2026-10-28
+    $78,069.01–$78,616.35  [4H]  fvg_retest  2026-10-30  (1× tested)
+    $80,492.77–$80,750.30  [4H]  order_block  2026-10-29
+    $81,694.39–$81,870.38  [4H]  distribution  2026-10-29  (4× tested)
+    $77,485.78–$77,638.12  [30m]  distribution  2026-10-31  (3× tested)
+    $77,405.42–$77,613.00  [30m]  distribution  2026-10-31  (1× tested)
+    $77,245.14–$77,485.78  [30m]  order_block  2026-10-31  (2× tested)
+
+  🔵 BULLISH FVG (12)
+    $44,705.52–$56,555.29  [3M]  2024-03-31 (unfilled)
+    $69,987.54–$76,624.25  [3M]  2024-12-31 (filled)
+    $66,910.06–$74,944.59  [1M]  2026-08-01 (unfilled)
+    $95,768.39–$98,286.20  [1M]  2025-05-01 (filled)
+    $65,321.84–$76,688.83  [1W]  2026-08-17 (unfilled)
+    $81,911.14–$82,570.72  [1W]  2026-09-21 (filled)
+    $81,455.20–$85,098.01  [1D]  2026-09-21 (filled)
+    $77,079.16–$80,814.94  [1D]  2026-09-18 (filled)
+    $80,007.06–$80,324.97  [4H]  2026-10-27 (filled)
+    $80,272.19–$80,492.77  [4H]  2026-10-29 (filled)
+    $77,349.06–$77,415.10  [30m]  2026-10-31 (filled)
+    $77,240.74–$77,265.22  [30m]  2026-10-31 (filled)
+
+  🔴 BEARISH FVG (11)
+    $97,860.60–$105,157.40  [3M]  2025-12-31 (unfilled)
+    $94,601.57–$103,598.43  [1M]  2025-11-01 (unfilled)
+    $79,322.61–$83,862.25  [1M]  2026-01-01 (filled)
+    $66,910.06–$72,435.62  [1M]  2026-06-01 (filled)
+    $65,749.78–$72,435.62  [1W]  2026-06-01 (filled)
+    $71,369.97–$75,698.90  [1W]  2026-02-02 (filled)
+    $78,647.39–$80,300.30  [1D]  2026-10-29 (unfilled)
+    $81,956.34–$82,543.45  [1D]  2026-10-22 (unfilled)
+    $83,474.96–$85,119.55  [1D]  2026-10-07 (unfilled)
+    $78,069.01–$80,492.77  [4H]  2026-10-29 (unfilled)
+    $77,460.22–$77,469.67  [30m]  2026-10-31 (filled)
+
+  📍 SWING HIGHS (40)
+    $126,198.07  [3M]  2025-12-31  major
+    $109,114.88  [3M]  2025-03-31  intermediate
+    $73,750.07  [3M]  2024-03-31  major
+    $31,814.52  [3M]  2023-09-30  intermediate
+    $97,860.60  [3M]  2026-03-31  intermediate
+    $87,363.76  [3M]  2026-09-30  major
+    $126,198.07  [1M]  2025-10-01  major
+    $124,457.12  [1M]  2025-08-01  intermediate
+    $97,860.60  [1M]  2026-01-01  major
+    $87,363.76  [1M]  2026-09-01  major
+    $87,146.35  [1M]  2026-10-01  intermediate
+    $82,792.21  [1M]  2026-05-01  intermediate
+    $81,346.95  [1M]  2026-08-01  minor
+    $109,114.88  [1M]  2025-01-01  intermediate
+    $90,439.29  [1W]  2026-01-26  major
+    $87,363.76  [1W]  2026-09-21  major
+    $82,792.21  [1W]  2026-05-04  intermediate
+    $82,262.21  [1W]  2026-08-31  intermediate
+    $84,840.05  [1W]  2026-10-19  minor
+    $75,988.40  [1W]  2026-03-16  minor
+    $66,910.06  [1W]  2026-07-20  minor
+    $87,363.76  [1D]  2026-09-21  major
+    $87,146.35  [1D]  2026-10-02  intermediate
+    $86,971.78  [1D]  2026-10-05  intermediate
+    $84,840.05  [1D]  2026-10-21  intermediate
+    $84,249.22  [1D]  2026-10-12  minor
+    $81,889.95  [1D]  2026-10-29  minor
+    $82,262.21  [1D]  2026-09-03  intermediate
+    $81,870.38  [4H]  2026-10-29  major
+    $81,700.00  [4H]  2026-10-28  intermediate
+    $81,694.39  [4H]  2026-10-28  intermediate
+    $80,710.04  [4H]  2026-10-26  minor
+    $78,616.35  [4H]  2026-10-30  intermediate
+    $77,947.17  [4H]  2026-10-30  minor
+    $77,638.12  [4H]  2026-10-31  minor
+    $77,638.12  [30m]  2026-10-31  intermediate
+    $77,613.00  [30m]  2026-10-31  minor
+    $77,575.00  [30m]  2026-10-31  minor
+    $77,485.78  [30m]  2026-10-31  intermediate
+    $77,355.80  [30m]  2026-10-31  minor
+
+  📍 SWING LOWS (40)
+    $16,521.23  [3M]  2023-03-31  major
+    $24,930.30  [3M]  2023-09-30  intermediate
+    $49,121.24  [3M]  2024-09-30  major
+    $74,436.68  [3M]  2025-06-30  intermediate
+    $57,747.77  [3M]  2026-09-30  major
+    $76,189.88  [3M]  2026-12-31  minor
+    $57,747.77  [1M]  2026-07-01  major
+    $58,075.92  [1M]  2026-06-01  intermediate
+    $60,074.20  [1M]  2026-02-01  major
+    $74,944.59  [1M]  2026-09-01  intermediate
+    $76,189.88  [1M]  2026-10-01  minor
+    $80,659.81  [1M]  2025-11-01  intermediate
+    $74,436.68  [1M]  2025-04-01  major
+    $103,598.43  [1M]  2025-10-01  minor
+    $57,747.77  [1W]  2026-06-29  major
+    $60,074.20  [1W]  2026-02-02  major
+    $74,944.59  [1W]  2026-09-14  intermediate
+    $76,189.88  [1W]  2026-10-26  intermediate
+    $62,226.58  [1W]  2026-08-03  minor
+    $64,971.71  [1W]  2026-03-23  minor
+    $79,145.54  [1W]  2026-10-19  minor
+    $74,944.59  [1D]  2026-09-15  major
+    $76,189.88  [1D]  2026-10-30  intermediate
+    $79,145.54  [1D]  2026-10-24  minor
+    $79,735.86  [1D]  2026-10-15  intermediate
+    $80,336.91  [1D]  2026-10-08  minor
+    $82,570.72  [1D]  2026-09-28  minor
+    $76,162.91  [1D]  2026-09-11  minor
+    $76,147.44  [4H]  2026-10-30  major
+    $76,324.92  [4H]  2026-10-30  intermediate
+    $76,967.76  [4H]  2026-10-31  minor
+    $79,278.35  [4H]  2026-10-26  major
+    $79,369.70  [4H]  2026-10-27  minor
+    $79,586.18  [4H]  2026-10-29  intermediate
+    $80,277.20  [4H]  2026-10-28  minor
+    $76,967.76  [30m]  2026-10-31  intermediate
+    $76,973.60  [30m]  2026-10-31  minor
+    $77,227.63  [30m]  2026-10-31  minor
+    $77,287.50  [30m]  2026-10-31  minor
+    $77,118.48  [30m]  2026-10-31  minor
+
+  📐 FIB LEVELS (36)
+    0.382 (retrace) → $84,300.50  of 16521.23 to 126198.07
+    0.5 (retrace) → $71,359.65  of 16521.23 to 126198.07
+    0.618 (retrace) → $58,417.78  of 16521.23 to 126198.07
+    0.786 (retrace) → $39,992.07  of 16521.23 to 126198.07
+    0.382 (retrace) → $84,195.22  of 126198.07 to 57747.77 (B retrace)
+    0.5 (retrace) → $91,973.00  of 126198.07 to 57747.77 (B retrace)
+    0.618 (extension) → $45,061.47  of C=0.618A from 87363.76
+    1.0 (extension) → $18,913.46  of C=A from 87363.76
+    0.382 (retrace) → $83,895.78  of 126198.07 high to 57747.77 low (Wave A)
+    0.618 (retrace) → $100,050.06  of 126198.07 high to 57747.77 low (Wave A)
+    0.382 (retrace) → $76,050.45  of 57747.77 low to 87363.76 high (Wave B)
+    0.5 (retrace) → $72,555.76  of 57747.77 low to 87363.76 high (Wave B)
+    0.618 (retrace) → $69,061.08  of 57747.77 low to 87363.76 high (Wave B)
+    0.786 (retrace) → $64,085.59  of 57747.77 low to 87363.76 high (Wave B)
+    0.618 (retrace) → $77,951.13  of 90439.29 to 57747.77
+    0.5 (retrace) → $74,093.53  of 90439.29 to 57747.77
+    0.5 (retrace) → $81,154.18  of 74944.59 to 87363.76
+    0.618 (retrace) → $79,688.71  of 74944.59 to 87363.76
+    0.786 (retrace) → $77,602.29  of 74944.59 to 87363.76
+    1.618 (extension) → $72,498.11  of wave (i) 87363.76→79735.86 projected from 84840.05
+    0.5 (retrace) → $80,514.97  of 84840.05 to 76189.88
+    0.618 (retrace) → $81,535.69  of 84840.05 to 76189.88
+    0.382 (retrace) → $79,468.02  of 84840.05 to 76147.44
+    0.5 (retrace) → $80,493.75  of 84840.05 to 76147.44
+    0.618 (retrace) → $81,519.47  of 84840.05 to 76147.44
+    0.382 (retrace) → $78,333.60  of 81870.38 to 76147.44
+    0.5 (retrace) → $79,008.91  of 81870.38 to 76147.44
+    0.618 (retrace) → $79,684.22  of 81870.38 to 76147.44
+    0.786 (retrace) → $80,645.67  of 81870.38 to 76147.44
+    1.0 (extension) → $76,308.68  of a 84840.05→79278.35 projected from b 81870.38
+    1.618 (extension) → $72,871.55  of a 84840.05→79278.35 projected from b 81870.38
+    0.382 (retrace) → $77,382.04  of 76967.76 to 77638.12
+    0.5 (retrace) → $77,302.94  of 76967.76 to 77638.12
+    0.618 (retrace) → $77,223.83  of 76967.76 to 77638.12
+    0.236 (retrace) → $77,498.05  of 81870.38 to 76147.44 (4H c-leg)
+    1.618 (extension) → $76,552.84  of 76967.76 to 77638.12 projected down from 77638.12 (y-wave failure extension)
+
+  📦 CONSOLIDATION RANGES (13)
+    $57,747.77–$87,363.76  [3M]  
+    $49,121.24–$73,750.07  [3M]  
+    $74,944.59–$87,363.76  [1M]  
+    $57,747.77–$82,792.21  [1M]  
+    $61,275.83–$66,910.06  [1W]  
+    $62,553.19–$74,051.80  [1W]  
+    $76,189.88–$87,363.76  [1W]  
+    $82,570.72–$87,146.35  [1D]  
+    $79,735.86–$84,840.05  [1D]  
+    $79,278.35–$80,710.04  [4H]  
+    $76,967.76–$77,638.12  [4H]  
+    $76,967.76–$77,638.12  [30m]  
+    $77,287.50–$77,638.12  [30m]  
+
+  📦 EQUAL HIGHS (9)
+    $87,363.76  [3M]  Q3 2026 87363.76 and Q4 2026 87146.35; liquidity above
+    $126,198.07  [3M]  Q3 2025 124457.12 and Q4 2025 126198.07 cycle top
+    $87,363.76  [1M]  Sep 87363.76 / Oct 87146.35 double top; buy-side liquidity above
+    $87,363.76  [1W]  87363.76 / 87146.35 / 86971.78, the B-wave top rejection.
+    $82,792.21  [1W]  82792.21 / 82326.23 / 82262.21, the (iv) high and B-wave leg a high.
+    $87,146.35  [1D]  87363.76 / 87265.49 / 87146.35 B-top cluster, swept but held
+    $84,249.22  [1D]  84103.62 / 84249.22 / 84061.09 lower-high shelf 10-11 to 10-13
+    $81,700.00  [4H]  81694.39/81700.00/81800.00/81870.38 b-wave cluster; buy-stop liquidity above
+    $77,638.12  [30m]  77638.12 (17:30) and 77613.00 (22:00), 25 pts apart. Buy-side liquidity just above.
+
+  📦 EQUAL LOWS (9)
+    $57,747.77  [3M]  Q2 2026 58075.92 and Q3 2026 57747.77; sell-side liquidity below
+    $57,747.77  [1M]  Feb 60074.20 / Jun 58075.92 / Jul 57747.77 base; sell-side liquidity below
+    $57,747.77  [1W]  58075.92 / 57747.77, the wave A terminal liquidity pool.
+    $62,226.58  [1W]  62226.58 / 62233.01, the July–August base lows.
+    $76,189.88  [1D]  76162.91 (09-11) / 76189.88 (10-30) / 76248.30 (09-02) liquidity shelf
+    $74,944.59  [1D]  74944.59 (09-15) / 74995.52 (09-16) b-low pool below current price
+    $79,278.35  [4H]  79278.35/79338.36/79369.70 shelf, broken 10-29 20:00 on 12.66B; now resistance
+    $76,967.76  [30m]  76973.60 (03:30) and 76967.76 (04:30). Sell-side liquidity, the first target of a sub-wave 5.
+    $77,360.00  [30m]  77370.00 (23:00 and 11-01 00:00) and 77360.00 (23:30) form a micro shelf under the current price.
+
+📊 MARKET STRUCTURE
+────────────────────────────────────────────────────────────
+  Highest Tf Wave Read:
+    3M BTCUSD, 16 quarterly bars from Q1 2023 to Q4 2026 (partial)
+    Bar dates mark quarter-end, so intra-quarter pivot order is inferred.
+    Advance from the cycle low: the Q1 2023 bar (dated 2023-03-31) printed the visible origin at 16521.23
+    It closed at 28478.48 on 2.30T volume
+    Q2 2023 tagged 31389.54, and Q3 2023 pulled back to 24930.30 on contracting volume (1.16T)
+    Q4 2023 broke out (high 44705.52, volume 1.77T)
+    Q1 2024 drove to 73750.07 on 3.10T, a clear third-wave personality
+    The 2024 consolidation followed: Q2 low 56555.29 and Q3 low 49121.24, on 2.62T and 2.88T
+    That range held well above the 2023 highs, so there was no wave-1 overlap
+    Q4 2024 then exploded to 108268.45 on 5.11T
+    Q1 and Q2 2025 shook out to 76624.25 and 74436.68
+    Q3 2025 printed 124457.12 on 5.56T, and Q4 2025 printed the all-time high of 126198.07 on the record 5.83T
+    That Q4 2025 bar closed at 87508.83, a huge bearish reversal candle with a 38.7k-point upper body rejection
+    A volume-climax reversal at a marginal new high is classic terminal fifth-wave behaviour.
+    Decline: Q1 2026 fell to 60074.20, Q2 2026 to 58075.92 (close 58558.86), and Q3 2026 to 57747.77
+    Measured on the whole visible advance (16521.23→126198.07 = 109676.84), the 0.618 retracement is 58417.78
+    The 57747.77 low sits only 1.1% beyond it.
+    Rebound: Q3 2026 then rallied to 87363.76 and closed at 83553.85, on only 2.57T, the lowest full-quarter volume since Q4 2023
+    Q4 2026 to date: high 87146.35 (equal highs with 87363.76), low 76189.88, now 77660.56 on 0.83T
+    Volume has declined every quarter since the top (5.83T → 3.95T → 3.02T → 2.57T)
+    The rebound is therefore corrective in character, not impulsive.
+    Flows: funding has turned persistently positive (0.0001 latest)
+    L/S ratio is 2.26 and OI is up 12.1% over 7 days while price fades from the 87k equal highs
+    Longs are crowding into a falling market while Fear & Greed reads 34
+    That divergence favours a further long liquidation leg.
+    Structural map:
+    - Equal highs at 87146–87364 cap the rebound.
+    - The 2025 demand block at 74436–76624 is being tested now (Q4 low 76189.88).
+    - The 0.618 / 2026 lows at 57748–60074 are the key cycle support.
+    The 24 monthly bars, from 2024-12-01 to 2026-11-01 (partial), resolve the intra-quarter pivot order that the 3M step had to infer
+    Two corrections follow
+    First, the Cycle top was printed on the 2025-10-01 bar at 126198.07, not in December; the 3M bar was dated 2025-12-31
+    Second, wave A's low (57747.77, 2026-07-01) and the B-wave high (87363.76, 2026-09-01) are separate monthly bars.
+    Terminal advance
+    Price broke out of the 2025 Q1–Q2 base (lows 78248.91 on 2025-02-01, 76624.25 on 2025-03-01 and 74436.68 on 2025-04-01) through 108268.45/109114.88
+    It then printed three marginal highs: 123091.61 (2025-07-01, 2.061T), 124457.12 (2025-08-01, 2.048T) and 126198.07 (2025-10-01)
+    The 2025-10-01 bar carried the window-record 2.225T volume and closed weak at 109556.16, with a lower wick to 103598.43
+    That is a blow-off reversal bar with classic fifth-wave personality: rising price, flat-to-higher volume and a failed close.
+    Wave A, 126198.07 to 57747.77
+    On the monthly it subdivides into five overlapping legs:
+    - (i): down to 80659.81 (2025-11-01, 2.121T, the heaviest down-volume month).
+    - (ii): up to 97860.60 (2026-01-01)
+    That bar's close at 78621.12 is a bearish monthly reversal.
+    - (iii): down to 60074.20 (2026-02-01).
+    - (iv): up to 82792.21 (2026-05-01)
+    This overlaps the (i) low at 80659.81.
+    - (v): down to 58075.92 (2026-06-01) and a final marginal low of 57747.77 (2026-07-01) on 803.8B, the lowest full-month volume in the window.
+    The overlap and the shrinking legs (45538.26, 37786.40, 25044.44) fit a leading diagonal
+    A leading diagonal is a legal A-wave of a zigzag
+    Down-volume decayed from 2.12T to 0.80T, which signals selling exhaustion at A's end.
+    Wave B, from the 2026-07-01 low
+    The rally ran in three legs:
+    - a: up to 81346.95 (2026-08-01, +25% body, only 852.1B).
+    - b: back to 74944.59 (2026-09-01 low).
+    - c: up to 87363.76 (2026-09-01 high, 915.2B).
+    This three-wave, low-volume form is corrective, not impulsive
+    The rally retraced 43.3% of A, past 0.382 (83895.78) but short of 0.5 (91972.92)
+    It stalled beneath the bearish monthly FVG at 94601.57–103598.43.
+    Current position
+    October 2026 retested 87146.35, an equal high within 0.25% of 87363.76
+    It was rejected on 820.1B and closed at 77198.21, a bearish outside-down close that engulfs most of September's range
+    November opens at 77660.56, sitting on the 0.382 retrace of B (76050.45) and the October low (76189.88)
+    An unfilled bullish monthly FVG sits beneath at 66910.06–74944.59.
+    BREAK OF STRUCTURE (BOS):
+    - Bearish CHoCH: a monthly close below 74944.59 would confirm that B is complete.
+    - Bullish BOS: a monthly close above 87363.76, and more decisively above 97860.60.
+    Derivatives and sentiment
+    OI is up 12.1% to 68870.59, the long/short ratio is 2.26 and funding sits at 0.0001 while price fades
+    With Fear & Greed at 34, this is a crowded-long, fearful-tape combination that favors downside resolution.
+    Net read on the 1M: structure supports the 3M Scenario A zigzag
+    The A leg is a five-wave diagonal and the B leg a three-wave rally, so the pattern is 5-3 and the C-wave is pending.
+  Mid Tf Wave Read:
+    The 1W window holds 40 bars, from 2026-01-26 to 2026-10-26, and splits into three phases
+    It sits inside the Primary-degree correction from the 126198.07 top set on the higher timeframes.
+    Phase 1, the A-wave
+    The 2026-01-26 bar opened at 86566.52, briefly tagged 90439.29, then reversed to close at 76974.45 on 384.5B
+    The following 2026-02-02 bar was the capitulation leg of wave (iii)
+    It hit 60074.20 on 552.9B, the largest volume in the window, and closed at 70264.73
+    That long lower wick shows absorption at the lows
+    February ranged between 62553.19 (2026-02-23) and 74051.80 (2026-03-02) on fading volume, from 304B to 217B
+    The (iv) rally was overlapping and stair-stepped: it moved from the 64971.71 low (2026-03-23) to 82792.21 (2026-05-04), and every week from 2026-04-20 onward printed below 300B
+    Volume stayed corrective, not impulsive
+    Wave (v) began from the 82326.23 lower high (2026-05-11)
+    The 2026-06-01 bar was a 14.6K-wide range collapse to 59108.92 on 347.95B
+    It was followed by marginal new lows at 58075.92 (2026-06-22) and 57747.77 (2026-06-29) on 212B and 205B
+    That is a classic diagonal terminal, with the final undercut on lighter volume than the thrust.
+    Phase 2, the base
+    From 2026-07-06 to 2026-08-10, six weekly bars compressed inside 61275.83–66910.06
+    Volume contracted every week: 181.9B, 178.2B, 167.1B, 165.1B, 139.5B, and 124.4B on 2026-08-10, the lowest of the window
+    Equal lows formed at 62226.58 and 62233.01.
+    Phase 3, the B-wave
+    The 2026-08-17 bar was the decisive expansion
+    It ran from 62819.38 to 79463.71, closed at 77755.27 on 289.7B, and left a bullish weekly FVG of 65321.84–76688.83
+    That gap was only partially filled, by the 74944.59 low on 2026-09-14
+    Leg a peaked at 82262.21 (2026-08-31)
+    Leg b retraced to 74944.59 (2026-09-14)
+    Leg c printed 87363.76 (2026-09-21) on 250.3B
+    Leg c is only 0.507× leg a (12419.17 vs 24514.44), which is a short, weak c-leg typical of a corrective B.
+    The top then formed a triple equal high: 87363.76, 87146.35 on 2026-09-28, and 86971.78 on 2026-10-05
+    Since then the weekly chart has printed four consecutive lower highs (86971.78, 84249.22, 84840.05, 81889.95) and lower lows (80336.91, 79735.86, 79145.54, 76189.88)
+    The 2026-10-12 bar also filled the minor 81911.14–82570.72 FVG
+    Volume on the decline is muted at about 172B per week, and it is overlapping
+    That fits a leading-diagonal wave 1 of C, or a corrective (ii) for the bull count, rather than an impulsive break.
+    The current close of 77660.56 is the lowest weekly close since 2026-09-14
+    The 76189.88 low sits almost exactly on the 0.382 retrace of B (76050.45) and on the 0.618 retrace of the window's 90439.29→57747.77 decline (77951.13).
+    The bearish CHoCH is not yet confirmed
+    That needs a weekly close below the 74944.59 b-low
+    Until then, the bull Cycle-II/III count survives on structure
+    Derivatives lean bearish: L/S is 2.26, OI is up 12.1% in 7 days and funding is 0.0001 while price falls
+    These are trapped longs.
+    The 60 daily bars run from 2026-09-02 to the partial 2026-11-01 bar
+    They resolve the weekly Primary B top and the first leg lower at much finer resolution.
+    B-wave completion (2026-09-02 to 2026-09-21)
+    From the 2026-09-15 b-low at 74944.59 (39.7B), price launched on 2026-09-18 with a range from 76228.33 to 81331.77 on 40.4B
+    The leg ended with the 2026-09-21 thrust to 87363.76, the window's largest volume at 57.7B
+    That bar closed at 86602.91, near its high
+    It looks climactic: the next three sessions faded on falling volume (40.8B, 46.1B, 37.1B), with the 2026-09-23 bar wicking from 87265.49 down to 83519.73.
+    Distribution (2026-09-24 to 2026-10-06)
+    Price ranged from 82570.72 (2026-09-28) to 87146.35 (2026-10-02, 46.5B)
+    The 2026-10-02 bar is a long upper-wick rejection that closed at 84497.21
+    A final lower high came at 86971.78 on 2026-10-05, completing the triple top 87363.76 / 87146.35 / 86971.78.
+    First breakdown
+    The 2026-10-07 and 2026-10-08 bars (38.7B, 46.2B) broke the 82570.72 range floor and reached 80336.91
+    That was the first daily bearish break of structure
+    The rebound to 84249.22 (2026-10-12) failed, and 2026-10-15 printed 79735.86 on 42.0B
+    I read 87363.76→79735.86 as a three-segment leg, wave (i) of a diagonal: 80336.91 / 84249.22 / 79735.86.
+    Wave (ii)
+    The 2026-10-21 rally to 84840.05 came on only 30.5B and retraced 0.669 of that leg
+    The next day reversed hard to close at 81311.89 on 33.5B.
+    Wave (iii)
+    Lower lows followed:
+    - 79145.54 on 2026-10-24
+    - 81889.95 high on 2026-10-29, which failed inside the 81956.34–82543.45 bearish FVG
+    - the same 2026-10-29 bar then collapsed to close at 77775.11 on 40.9B
+    - 2026-10-30 extended to 76189.88 on 45.9B
+    That is the heaviest two-day volume since 2026-10-08, so the decline is finally showing impulsive personality rather than drift
+    The 2026-10-29 bar broke the 79145.54 swing low, a second bearish break of structure
+    It also left an unfilled bearish FVG at 78647.39–80300.30.
+    Where price sits now
+    The low tagged the 76162.91–76498.38 equal-low shelf from 2026-09-11 and 2026-09-13
+    It also tagged the 0.382 retrace of the whole B wave (76050.45) and sits near the 0.786 retrace of the b→B leg (77602.29)
+    The partial 2026-11-01 bar is an inside, low-volume pause at 77660.56 (11.2B).
+    Derivatives cut against a bounce
+    OI jumped from 61902 on 2026-10-29 to 68871, L/S rose to 2.26 and funding hit 0.0001, all into the lows
+    Longs are adding into a falling market, which leaves fuel for a breakdown through 74944.59.
+    What would change the read:
+    - A daily close above 81889.95 would void the extending-(iii) read.
+    - A close below 74944.59 confirms Primary C and kills the B count's 0.382-hold narrative.
+    The 4H window holds 40 bars, from 2026-10-25 12:00 to the partial 2026-11-01 00:00 bar
+    It covers the back half of the daily wave (iii) decline that began at the 84840.05 high of 2026-10-21
+    Note the exact 4H low is 76147.44 (2026-10-30 16:00), about 42 points below the 76189.88 the 1D step reported; all 4H pivots below use the exact 4H prices.
+    Phase 1, first leg down and base (10-25 to 10-27)
+    Price drifted from 80475.21 into a sequence of lows: 79278.35 (2026-10-26 00:00, 3.44B, the heaviest of the phase), 79338.36 (10-26 12:00, 6.59B on a wide 79338–80710 range) and 79369.70 (10-27 08:00)
+    This three-touch shelf ends the first segment of the decline from 84840.05, which is 5561.70 points.
+    Phase 2, corrective rally (10-27 12:00 to 10-29 16:00)
+    The rally was choppy and overlapping
+    It reached 81694.39 (10-28 08:00, 1.09B) and was rejected to 80294.76
+    It then printed 81700.00 (10-28 20:00) and dropped to 79586.18 (10-29 00:00)
+    The final push hit 81800.00 / 81870.38 (10-29 12:00–16:00, 3.24B then 1.52B), an equal-high cluster at about 81700–81870 with clear three-wave character
+    That is corrective, b-wave personality
+    It stopped below the 0.618 retrace of the first segment (81519.47 of 84840→76147 sits just under it), and the 10-29 16:00 bar closed weak at 80748.03.
+    Phase 3, impulsive breakdown (10-29 20:00 to 10-30 16:00)
+    The 10-29 20:00 bar collapsed from 80750.30 to 77700.00 and closed at 77792.43 on 12.66B, the largest volume in the window by roughly 2x
+    It broke structure through the 79278–79586 shelf and left a bearish FVG from 78069.01 to 80492.77
+    The 10-30 00:00 bar extended to 76324.92 on 11.32B, but its close at 78034.23 shows absorption
+    A 10-30 04:00 bounce to 78616.35 partially filled the FVG and failed, with lower highs at 78072.25, 77947.17 and 77554.75
+    The low was printed at 76147.44 (10-30 16:00, only 0.87B), a marginal new low on sharply lower volume
+    That is a momentum divergence typical of a wave-4/5 transition or a terminal c.
+    Phase 4, compression (10-30 20:00 to 11-01)
+    Ten bars sit in a tightening band of 76967.76–77638.12
+    Most report zero volume, which looks like a feed gap, so volume inferences here are unreliable
+    Price is at 77660.56, pressing the top of the band.
+    The 4H structure is clearly a 3-wave decline from 84840.05:
+    - a = 79278.35
+    - b = 81870.38
+    - c in progress, where c = a projects to 76308.68 and has been met (c = 1.03×a so far).
+    That fits both a diagonal (iii) leg (A/C) and the c of (ii) (B), so the 4H cannot separate the counts on shape
+    What it can do is define triggers:
+    - A 4H close above 78616.35 and then above the 79008–79468 retrace band would favour completion (the (iv) bounce in A/C, or (ii) done in B).
+    - Acceptance below 76147.44 opens c = 1.618×a at 72871.55, near the daily 72498–72556 confluence.
+    Derivatives are crowded long: L/S 2.26, OI +12.1% in 7 days to 68870.59, funding 0.0001, taker 0.9456
+    Any bounce stalling in 78616–80493 likely sets up that flush.
+  Lowest Tf Wave Read:
+    The 30m window holds 50 bars, from 2026-10-30 23:30 to the partial 2026-11-01 00:00 bar
+    It sits entirely inside the post-low compression that follows the 4H c-leg low at 76147.44 (2026-10-30 16:00), so it shows the internal form of the bounce rather than any new low
+    Total excursion is only 670.36 points (76967.76 to 77638.12, 0.87%)
+    That is about 12% of the 4H c-leg (81870.38 to 76147.44 = 5722.94), and price has never exceeded the 0.236 retrace of that leg (77498.05) on a closing basis for more than a few bars.
+    Phase 1, opening thrust and retest (10-30 23:30 to 10-31 05:30)
+    The window opens with a 1.28B bar (23:30) lifting 76985.08 to 77180.43
+    It extends through 77400.00 (00:30) to the session high of 77485.78 (10-31 01:00), where the bar closed on its low (77245.14) on 1.40B, the largest volume in the window
+    That is supply absorbing the bounce
+    Price then bled back through 76973.60 (03:30, 208.3M) to 76967.76 (04:30, 377.8M), a near-equal double bottom roughly 18 points apart
+    It retraced 0.966 of the 76985.08 to 77485.78 lift
+    The 05:30 bar (1.10B, closed 77119.43) is the third-heaviest bar, and its low at 77041.85 held above the double bottom
+    Read that as responsive demand, but not a reversal signature: the bar range was only 131 points.
+    Phase 2, overlapping grind up (05:30 to 17:30)
+    From 76967.76 price rose in overlapping steps
+    It printed 77383.70 (08:00), 77399.76 (10:00) and 77518.74 (11:30), then reached 77575.00 (12:30, 122.5M) after a 551.6M bar at 12:00
+    It pulled back to 77227.63 (15:00) on a cluster of zero-volume prints (14:00, 14:30, 15:00), then made the window high at 77638.12 (17:30, 107.9M)
+    Measured as a-b-c:
+    - a = 76967.76 to 77575.00 = 607.24.
+    - b = 77227.63, a 0.572 retrace.
+    - c = 77227.63 to 77638.12 = 410.49 = 0.676 × a.
+    A short c-leg and every leg overlapping the prior one make this a corrective three, not an impulse.
+    Phase 3, distribution-flavoured chop (18:00 to 11-01 00:00)
+    The heaviest sustained activity of the window arrived after the high, and on the down/sideways bars
+    Volumes ran 393.4M (19:30), 408.4M (20:00), 472.2M (20:30) and 343.5M (21:00, low 77287.50)
+    A 620.5M bar at 21:30 rebounded to 77530.37
+    The 22:00 bar reached a lower high at 77613.00 on only 68.8M
+    The 22:30 bar (555.3M) then rejected to 77405.42, and the 11-01 00:00 bar (652.0M) is holding 77470.52
+    The 77287.50 low sits at the 0.5 retrace of the window rally (77302.94), between its 0.382 and 0.618 levels (77382.04 and 77223.83)
+    Lower highs at 77638.12 and 77613.00, with the volume skewed to rejection bars, point to the bounce stalling beneath the 4H 0.236 (77498) and well below the 4H wave-iv / FVG resistance (78069.01–78616.35).
+    Structural verdict
+    The bounce from 76147.44 is a three-wave, overlapping, low-momentum correction
+    The higher-degree bearish counts (A and C) read it as sub-wave 4 of the c-leg of (iii), a w-x-y, ahead of a fifth below 76147.44
+    Scenario B needs this to be a leading-diagonal i-ii start of a new advance
+    Its weak 152-point extension beyond 77485.78 and declining-high momentum give it little support so far.
+    Levels that decide it:
+    - Bullish trigger: acceptance above 77638.12, then the 77485.78–77638.12 supply shelf turning to support, would open 78069–78616.
+    - Bearish trigger: loss of 77287.50 and then the 76967.76/76973.60 equal lows would confirm sub-wave 5 is underway toward the 76147.44 sweep and beyond.
+    Caveat: 9 of 50 bars report zero volume, so volume conclusions are indicative only.
+  Coherence: aligned
+  Frameworks: Elliott Wave, Fibonacci, Volume analysis, Market structure (BOS/CHoCH), Derivatives positioning/sentiment, Fibonacci Retracement/Extension, Fair Value Gaps, Derivatives positioning, Liquidity (equal highs/lows)
+
+🎯 SCENARIOS
+────────────────────────────────────────────────────────────
+
+  [A] Primary Zigzag — 30m Shows W-X-Y Sub-Wave 4 of c Stalling at 0.236 (77.5–77.6K); Sub-Wave 5 Below 76.1K Toward 74.1–72.9K
+      Probability: 55%  |  Bias: BEARISH  |  Invalidation: 78616.35  |  Confirmation: 76967.76
+      Timeframes: 3M, 1M, 1W, 1D, 4H, 30m
+      Frameworks: Elliott Wave, Fibonacci Retracement/Extension, Volume analysis, Liquidity (equal highs/lows), Derivatives positioning
+      🌊 EW: Higher frame unchanged: Cycle top 126198.07 (2025-10-01), Primary A 57747.77, Primary B 87363.76 (2026-09-21). Leading-diagonal wave 1 of C: (i) 79735.86, (ii) 84840.05. (iii) is a zigzag: a 79278.35 (10-26 00:00), b 81870.38 (10-29 16:00), c in progress.
+
+Inside c, the 30m refines the 4H's sub-wave 4 idea:
+- 1: 76324.92 (10-30 00:00) on the 12.66B/11.32B breakdown.
+- 2: 78616.35 (10-30 04:00).
+- 3: 76147.44 (10-30 16:00).
+- 4: a w-x-y, with w 77485.78 (10-31 01:00, 1.40B close-on-low), x 76967.76 (10-31 04:30, double bottom with 76973.60), and y 77638.12 (10-31 17:30), itself a-b-c 77575.00 / 77227.63 / 77638.12 with c = 0.676 × a.
+
+Sub-wave 4 retraced 0.255 of 3 (81870.38 to 76147.44); a lower high at 77613.00 followed. Sub-wave 5 should break 76967.76, then 76147.44.  |  Zigzag (5-3-5) wave (iii) of Leading Diagonal; 30m sub-wave 4 of c as WXY  |  Minuette degree  |  ~72% complete
+      Fib: Sub-wave 4 retrace: (77638.12 − 76147.44) / (81870.38 − 76147.44) = 1490.68 / 5722.94 = 0.260, a shallow 4, consistent with an extended 3
+      Fib: 5 = 0.382 × (0→3 of c, 81870.38→76147.44 = 5722.94) from 77638.12: 77638.12 − 2186.16 = 75451.96
+      Fib: 5 = 0.618 × 5722.94 from 77638.12: 77638.12 − 3536.78 = 74101.34, confluent with the 74944.59 equal lows sweep
+      Fib: c = 1.618 × a (4H): 81870.38 − 8998.83 = 72871.55
+      Fib: Primary C = 0.618 × A: 87363.76 − 42302.29 = 45061.47
+      ⚠ EW violations: none. Sub-wave 4 (high 77638.12) stays well below the sub-wave 1 low (76324.92)... note: 4 must not overlap wave 1's price territory, and 77638.12 is above 76324.92 by design; the overlap check is versus the wave 1 low (76324.92), which wave 4 must not exceed upward in a downtrend. 77638.12 > 76324.92 therefore technically violates the non-overlap rule for an impulsive c unless 76324.92 is relabeled as wave iii of 1 inside a larger wave 1 ending at 76147.44. With the relabel (1 = 76147.44 composite, 2 = current bounce), the count becomes 1-2 of c and the rule holds. Both labelings point to further downside; flagged honestly.
+            Nudged from 54% to 55%. What the 30m adds: - The bounce from 76147.44 is unambiguously corrective. It opens
+      with a 1.40B close-on-low rejection at 77485.78 (10-31 01:00), then gives a 0.966 retrace to the 76967.76 double
+      bottom. - The rally that follows overlaps in every leg. Its final c-leg is only 0.676 × a, and it stalls exactly
+      around the 0.236 retrace of the 4H c-leg (77498.05). - After the 77638.12 high, the heavy bars (393–652M) cluster
+      on rejection and sideways bars. The 77613.00 lower high came on only 68.8M, a demand-exhaustion signature. - The
+      derivatives backdrop strengthens the bearish read: L/S 2.26–2.33, OI +12.1% to 68870.59, funding at a 30-day high
+      of 0.0001, and taker ratio 0.9456. Longs are adding into a weak bounce, leaving the 76967.76 and 76147.44
+      sell-side pools as obvious liquidation targets. An honest labeling issue: if 76324.92 is a completed sub-wave 1,
+      the 77638 bounce overlaps it. The cleaner relabel is that 76147.44 completes a composite wave 1 of c and the 30m
+      w-x-y is wave 2. That lowers the probability that c is nearly done. It projects further downside (c = 1.618a at
+      72871.55), the same direction either way. Alternative rejected: an impulsive i-ii from 76147.44 (Scenario B). The
+      77485.78→77638.12 extension is too small and momentum is fading. Degree narrows to Minuette because the 30m
+      subdivides the leg after 76147.44 into w-x-y. - Confirmation: breaks of 77287.50, then 76967.76. - Near-term
+      invalidation: 78616.35. - Thesis invalidation: 84840.05 / 97860.60.
+
+  [B] Degree Challenge — Cycle W III; 30m Must Prove i-ii Leading Diagonal From 76.1K, Currently Weak Below 77.64K
+      Probability: 20%  |  Bias: BULLISH  |  Invalidation: 76147.44  |  Confirmation: 77638.12
+      Timeframes: 3M, 1M, 1W, 1D, 4H, 30m
+      Frameworks: Elliott Wave, Fibonacci Retracement/Extension, Volume analysis, Wyckoff
+      🌊 EW: Higher frame: Cycle I 126198.07, Cycle II 57747.77, (i) of III 87363.76. (ii) is a zigzag a 79735.86 / b 84840.05 / c 76147.44 (10-30 16:00), with c a five-wave leg ending on a 0.87B divergence.
+
+The 30m attempts to start (iii) as a leading diagonal at Minuette degree:
+- i: 76147.44 → 77485.78 (10-31 01:00) = 1338.34.
+- ii: 76967.76 (10-31 04:30) = 0.387 retrace, with a Wyckoff-style double-bottom test (76973.60 / 76967.76) and the 1.10B 05:30 bar absorbing.
+- iii: in progress, high 77638.12 (17:30), only 152.34 points beyond i.
+
+The pullback to 77287.50 must hold above 76967.76. Acceptance above 77638.12, and then the 78069–78616 FVG / wave-iv zone, is required to show a genuine third wave.  |  Zigzag (5-3-5) (ii) complete; 30m Leading Diagonal i-ii start of (iii) of III  |  Minuette degree  |  ~15% complete
+      Fib: iii = 1.618 × i from ii: 76967.76 + 2165.43 = 79133.19 (into 4H 0.382 of (iii) at 79468.02)
+      Fib: iii = 1.0 × i from ii: 76967.76 + 1338.34 = 78306.10 (near the 0.382 of c, 78333.60)
+      Fib: Deeper (ii) alternative if 76147.44 fails: 4H v = i at 73054.65, (ii) 0.5 at 72555.77
+      Fib: (iii) of III = 1.618 × (i) from 76147.44: 124066.11
+      ⚠ EW violations: none. Concern: wave iii so far (152 pts beyond i) is weak and overlapping. Without acceleration it fails the wave-iii personality test and becomes a three-wave correction, i.e. Scenario A.
+            Trimmed from 21% to 20%. The 30m offers a plausible bullish frame: a double-bottom test of the x/ii low
+      (76973.60 / 76967.76) held, with a 1.10B absorption bar at 05:30. Higher lows have followed (76967.76, 77227.63,
+      77287.50), a mild Wyckoff test-and-markup texture. The problem is momentum. A third wave should be the strongest
+      leg, yet the move beyond i is just 152 points. The 77638.12 high came on 107.9M, below the 1.40B rejection at
+      77485.78. The 77613.00 retest drew only 68.8M, while selling bars of 400–650M followed. The derivatives profile
+      also argues against it. Crowded longs (L/S 2.26), rising OI and peak funding usually precede a flush, not a W-III
+      launch. The count stays alive because it fits the higher-degree invalidation (57747.77) and the 4H five-wave c
+      with divergence. - To regain weight: a 30m close above 77638.12 with expanding volume, then a 4H close above
+      78616.35. - Loss of 76967.76 breaks the i-ii frame. - A break below 76147.44 voids the 30m sub-count, though a
+      deeper (ii) toward 72556–73055 would still be valid at Cycle level. The degree narrows to Minuette because the 30m
+      subdivides the new leg after c into i-ii.
+      ⧗ last refined on 1W — 3 finer timeframe(s) added nothing to this count
+
+  [C] Supercycle V Top — (b) Done at 87.4K Triple Top, (c) of (A) Below 49K Toward 40K
+      Probability: 25%  |  Bias: BEARISH  |  Invalidation: 97860.6  |  Confirmation: 49121.24
+      Timeframes: 3M, 1M, 1W, 1D, 4H, 30m
+      Frameworks: Elliott Wave, Fibonacci Retracement, Volume analysis
+      🌊 EW: Supercycle V: topped at 126198.07 (2025-10-01).
+
+Wave (a) of (A): a five-leg diagonal ending at 57747.77 (week 2026-06-29).
+
+Wave (b): a zigzag.
+- a: 82262.21 (2026-08-31)
+- b: 74944.59 (2026-09-14)
+- c: 87363.76 (2026-09-21)
+
+Wave (c) of (A): has begun with an overlapping decline to 76189.88 (2026-10-26). It should undercut 49121.24, and multi-year (B) and (C) waves follow.  |  Zigzag (5-3-5) as wave (A) of a larger Supercycle correction  |  Supercycle degree  |  ~32% complete
+      Fib: Prior W4 low: 49121.24
+      Fib: (c) = 0.618 × (a): 45061.47
+      Fib: 0.786 retrace of the full advance: 39992.07
+      Fib: (c) = 1.0 × (a): 18913.46 (low weight)
+            Held at 25%. Shared evidence with A: the weekly sub-structure is identical to Scenario A's. That includes
+      the triple top at 87363.76/87146.35/86971.78, the four lower highs and the weak 0.507× c-leg. The 1W cannot
+      separate the two counts, since they diverge only on depth and duration below 49121.24. What favours the deeper
+      reading: - Participation decay is persistent. No weekly bar since 2026-06-01 (347.95B) has approached the A-wave
+      thrust volume. - The B-wave volume peak of 289.7B was a single expansion bar that was never followed up. - The
+      weekly also leaves the large 2024 demand region untested below the 57747.77 equal lows. Those equal lows
+      (58075.92/57747.77) are a liquidity pool that a (c) leg would naturally sweep. What argues against it: - The first
+      leg stopped precisely at the Cycle 0.618. - Sentiment at Fear 34 is far from capitulation. - The current decline
+      is slow and overlapping, so there is no Supercycle-style acceleration yet. I added the B-leg pivots and the first
+      (c) pivot from the 1W, but this extends the existing legs rather than subdividing a prior labeled leg, so the
+      degree stays Supercycle. Invalidation is 97860.60. Confirmation is a weekly or monthly close below 49121.24. [1D]
+      The 1D sub-structure of the decline from 87363.76 (diagonal (i) 79735.86, (ii) 84840.05, extending (iii) at
+      76189.88 with daily BOS on 40.9B/45.9B) is identical to Scenario A's and cannot discriminate Primary vs Supercycle
+      degree. Those diverge only on depth below 49121.24. Held at 25%, invalidation 97860.60, confirmation below
+      49121.24. [4H] The 4H sub-structure (zigzag a 79278.35 / b 81870.38 / c 76147.44, inside daily (iii)) is identical
+      to Scenario A and cannot discriminate Primary from Supercycle degree; the two diverge only below 49121.24. The 4H
+      low is refined to 76147.44 (2026-10-30 16:00). Invalidation 97860.60, confirmation below 49121.24. [30m] The 30m
+      internal structure of the 76147.44 bounce (w-x-y up to 77638.12, lower high 77613.00) is identical to Scenario A's
+      and cannot separate Primary from Supercycle degree. The two diverge only below 49121.24. Invalidation 97860.60,
+      confirmation below 49121.24.
+
+📡 SIGNALS — SWING
+────────────────────────────────────────────────────────────
+
+  🆕 🔴 SHORT  |  NEW  |  SWING  |  TREND_FOLLOWING  |  Confidence: 45%
+    🌊 Wave context: Primary C of a Cycle zigzag, inside the leading-diagonal wave 1 of C. Minute (iii) zigzag: a 79278.35, b 81870.38. Its c-leg is impulsive: sub-wave 3 at 76147.44, sub-wave 4 as a w-x-y at 77638.12 (0.26 retrace). Sub-wave 5 is pending, heading below 76147.44 toward 74.6K–72.6K. Relabel alternative: 76147.44 is a composite wave 1 of c and the bounce is wave 2. Both labels give the same direction and the same 78616.35 cap.
+    Entry: 77660.56–78333.6
+    📌 Based on: supply_zone [4H] formed 2026-10-30
+    Stop: 78734.27  |  Targets: [$76,147, $74,591, $72,611]
+    R:R blended 4.81 / best 14.28  |  Risk: 737.19pts
+    📐 Entry model: ew_count_fib_retrace
+    🎯 Trigger (ew_count): Scale into the sub-wave 4 / wave 2 bounce. The first fill is at market inside the 30m distribution shelf (77485.78–77638.12, three rejections, plus a lower high at 77613 on 68.8M). The second fill is a limit at the 0.382 retrace of the c-leg, which sits inside the 4H bearish FVG (78069–78616). No candle confirmation is needed: the count is the trigger. Context supports the short: crowded longs (L/S 2.26), OI up 12.1% and funding at its 30-day high, with sell-side pools at 76967.76 and 76147.44.
+       Confirm TF: 4H
+       📏 wave_invalidation_price: $78,616.35
+       📏 wave_invalidation_rule: count_invalidation_new_high
+       📏 active_wave_start_price: $81,870.38
+       📏 active_wave_end_price: $76,147.44
+       📏 active_wave_label: Minuette sub-wave 3 of c (c-leg 0→3) of Minute (iii)
+       📏 wave_degree: Minuette
+       📏 entry_levels: [{'price': 77660.56, 'fib_ratio': 'at_market', 'size_pct': 0.4}, {'price': 78333.6, 'fib_ratio': '0.382', 'size_pct': 0.6, 'stated_price': None}]
+       📏 alternate_count_caution_price: $78,069.01
+       📏 alternate_count_description: Scenario B (20%): (ii) of Cycle W III ended at 76147.44 on a 0.87B divergence, and the 30m i-ii is launching iii toward 78306/79133. Acceptance above 78069 (FVG base), with expanding 30m volume, raises B's weight.
+       ✗ Setup dies if: close_above $78,616  — A move above the 4H sub-wave 2 / wave-iv high at 78616.35 breaks the c-leg impulse structure. The bearish sub-wave 5 count is then void, and (iii) likely ended at 76147.44, with a (iv) rally toward 79468–80494.
+    Valid: 10d
+    Management: (1) At T1 (76147.44), close 40% and move the stop to breakeven, around 78064. Below 76147.44, trail the stop above the most recent 4H lower high. (2) Caution level is 78069.01. If a 30m close above it comes on expanding volume before T1, cut size by half: Scenario B's iii is gaining weight. A close above 78616.35 is a full exit. (3) Partial exits: 40% at T1 (76147.44), 35% at T2 (74590.80, near the 74944.59 equal-low sweep), 25% at T3 (72610.66, confluent with the 72555.77 0.5-of-B level).
+
+📡 SIGNALS — INTRADAY
+────────────────────────────────────────────────────────────
+
+  ⏸  🟢 LONG  |  NO_TRADE  |  INTRADAY  |  COUNTER_TREND  |  Confidence: 20%
+    🌊 Wave context: Scenario B: the 30m i-ii leading diagonal from 76147.44 (i 77485.78, ii 76967.76), with iii in progress at 77638.12. It is unproven: only 152 points beyond i, on fading volume.
+    No actionable setup on this horizon
+
+💬 TELEGRAM
+────────────────────────────────────────────────────────────
+  📊 *?* | $77,661
+🔴 [A] Primary Zigzag — 30m Shows W-X-Y Sub-Wave 4 of c S — 55%
+🟢 [B] Degree Challenge — Cycle W III; 30m Must Prove i-i — 20%
+🔴 [C] Supercycle V Top — (b) Done at 87.4K Triple Top, ( — 25%
+
+*— SWING —*
+🔻 *SHORT* (Primary C of a Cycle zigzag, inside the leading-diagonal wave 1 of C. Minute (iii) zigzag: a 79278.35, b 81870.38. Its c-leg is impulsive: sub-wave 3 at 76147.44, sub-wave 4 as a w-x-y at 77638.12 (0.26 retrace). Sub-wave 5 is pending, heading below 76147.44 toward 74.6K–72.6K. Relabel alternative: 76147.44 is a composite wave 1 of c and the bounce is wave 2. Both labels give the same direction and the same 78616.35 cap.) [trend_following]
+  Entry $77,661–$78,334 | Stop $78,734
+  Targets: $76,147 / $74,591 / $72,611
+  RR 14.28:1 | Conf 45%
+  📐 `ew_count_fib_retrace`
+  📌 Zone: supply_zone (4H)
+  ⚠️ _Scale into the sub-wave 4 / wave 2 bounce. The first fill is at market inside the 30m distribution shelf (77485.78–77638.12, three rejections, plus a lower high at 77613 on 68.8M). The second fill is a limit at the 0.382 retrace of the c-leg, which sits inside the 4H bearish FVG (78069–78616). No candle confirmation is needed: the count is the trigger. Context supports the short: crowded longs (L/S 2.26), OI up 12.1% and funding at its 30-day high, with sell-side pools at 76967.76 and 76147.44._
+
+════════════════════════════════════════════════════════════
+
+  📁 Saved: 20261101.json (1 signals)
+[2026-11-01T04:20:36]   ✓ BTCUSD recorded
+[2026-11-01T04:20:36] → SPXUSD  (as-of 2026-11-01, profile=swing, sentiment=as_of)
+
+════════════════════════════════════════════════════════════
+  HISTORICAL ANALYSIS — SPXUSD
+  As-of date: 2026-11-01
+  Profile: swing  |  TFs: 30m → 4H → 1D → 1W → 1M → 3M
+════════════════════════════════════════════════════════════
+
+⏳ Fetching & truncating OHLCV to 2026-11-01...
+  ✓ 30m: 390 bars  (2026-09-21 → 2026-10-30)
+  ✓ 4H: 120 bars  (2026-08-07 → 2026-10-30)
+  ✓ 1D: 251 bars  (2025-10-31 → 2026-10-30)
+  ✓ 1W: 105 bars  (2024-10-28 → 2026-10-26)
+  ✓ 1M: 60 bars  (2021-11-01 → 2026-10-01)
+  ✓ 3M: 41 bars  (2016-12-31 → 2026-12-31)
+  📊 Price at 2026-11-01: $7,580.07
+
+🕰  Reconstructing sentiment as of 2026-11-01...
+    Fetching VIX...
+    Fetching CBOE Put/Call ratio...
+    Fetching 10Y yield...
+    Fetching market breadth (RSP, IWM, sectors, HYG)...
+      ✓ rsp_5d_return_pct: 0.47
+      ✓ spy_5d_return_pct: -1.26
+      ✓ breadth_5d_spread: 1.73
+      ✓ breadth_signal_5d: broad_selling_equal_weight_stronger
+      ✓ breadth_20d_spread: 5.87
+      ✓ iwm_5d_return_pct: 0.84
+      ✓ small_cap_signal: small_caps_leading_up_risk_on
+      ✓ xlu_5d_return_pct: 2.07
+      ✓ xlk_5d_return_pct: -3.66
+      ✓ sector_rotation_signal: defensive_rotation_utilities_outperforming
+      ✓ hyg_5d_return_pct: 0.3
+      ✓ credit_stress_signal: credit_calm_high_yield_stable
+  ✓ 23 field(s) reconstructed  |  ABSENT: put_call_ratio
+
+📡 Calling Claude (historical cascade, 2026-11-01)...
+
+📡 Step 1/7 — 3M (highest tier)...
+  ✓ 3M step tokens: 2 in / 9,142 out / 6,010 cache-write / 3,200 cache-read  |  Cost: $0.1606
+
+📡 Step 2/7 — 1M (highest tier)...
+  ✓ 1M step tokens: 2 in / 10,796 out / 14,916 cache-write / 3,200 cache-read  |  Cost: $0.2188
+
+📡 Step 3/7 — 1W (mid tier)...
+  ✓ 1W step tokens: 2 in / 15,007 out / 20,279 cache-write / 3,200 cache-read  |  Cost: $0.3021
+
+📡 Step 4/7 — 1D (mid tier)...
+  ✓ 1D step tokens: 2 in / 14,130 out / 27,342 cache-write / 3,200 cache-read  |  Cost: $0.3154
+
+📡 Step 5/7 — 4H (mid tier)...
+  ✓ 4H step tokens: 2 in / 13,804 out / 31,600 cache-write / 3,200 cache-read  |  Cost: $0.3265
+
+📡 Step 6/7 — 30m (lowest tier)  [lowest]...
+  ✓ 30m step tokens: 2 in / 17,281 out / 38,284 cache-write / 3,200 cache-read  |  Cost: $0.4037
+
+📡 Step 7/7 — signals  [FINAL]...
+  ⚠ Validation failed (2 issue(s)):
+     - signals/0/entry_zone: {'low': 7601.46, 'high': 7624.29} is not of type 'array'
+     - signals/1/entry_zone: {'low': 7540.66, 'high': 7550.94} is not of type 'array'
+  ✓ Schema valid after 1 correction round(s)
+  ✓ Tokens: 6 in / 6,234 out / 68,366 cache-write / 70,839 cache-read  |  Cost: $0.3712  |  Mode: full
+
+🔍 Validating signals...
+  ✓ SPXUSD_S SHORT: Entry 0.4% above price, aligned with demand_zone
+  ✓ SPXUSD_S SHORT: stop aligned with fvg_bearish
+  ✓ SPXUSD_S SHORT: 2 target(s) match [demand_zone, demand_zone]
+  ✓ SPXUSD_S SHORT: 0/0 confirm levels match structure
+  ✓ SPXUSD_I LONG: Entry 0.5% below price, aligned with demand_zone
+  ✓ SPXUSD_I LONG: stop aligned with swing_low
+  ✓ SPXUSD_I LONG: 2 target(s) match [demand_zone, demand_zone]
+  ✓ SPXUSD_I LONG: 0/0 confirm levels match structure
+  ⚠ EW validation: active_wave_end_price (7588.76) is within 0.5% of current price (7580.07) — verify this is the wave BEING RETRACED, not the wave currently forming.
+  📐 EW math validation: 2 signal(s) checked
+
+════════════════════════════════════════════════════════════
+  ?  |  7580.07  |  2026-11-01T16:00:00+00:00
+  Run: SPXUSD-BT-2026-11-01  |  Trigger: historical_backtest
+════════════════════════════════════════════════════════════
+
+🏗  STRUCTURAL LEVELS
+────────────────────────────────────────────────────────────
+
+  🟩 DEMAND ZONES (23)
+    $7,313.92–$7,527.56  [3M]  order_block  2026-09-30  (1× tested)
+    $6,316.91–$6,556.56  [3M]  order_block  2026-03-31  (1× tested)
+    $4,835.04–$5,488.73  [3M]  accumulation  2025-06-30
+    $7,313.92–$7,507.77  [1M]  order_block  2026-07-01  (2× tested)
+    $6,474.94–$6,556.56  [1M]  order_block  2026-04-01
+    $6,316.91–$6,528.52  [1M]  accumulation  2026-03-01
+    $4,835.04–$5,569.06  [1M]  accumulation  2025-04-01
+    $7,507.77–$7,580.06  [1W]  order_block  2026-09-14  (2× tested)
+    $7,237.85–$7,348.88  [1W]  accumulation  2026-06-08  (3× tested)
+    $7,046.55–$7,168.59  [1W]  order_block  2026-04-20
+    $6,316.91–$6,534.55  [1W]  order_block  2026-03-30  (1× tested)
+    $7,507.77–$7,551.81  [1D]  order_block  2026-09-16  (1× tested)
+    $7,580.06–$7,612.86  [1D]  order_block  2026-09-10  (2× tested)
+    $7,612.07–$7,660.15  [1D]  order_block  2026-10-23  (1× tested)
+    $7,638.17–$7,670.30  [1D]  accumulation  2026-08-24  (3× tested)
+    $7,527.56–$7,580.95  [4H]  accumulation  2026-10-30
+    $7,612.07–$7,641.62  [4H]  order_block  2026-10-23  (1× tested)
+    $7,631.77–$7,658.74  [4H]  order_block  2026-10-16  (2× tested)
+    $7,668.03–$7,717.84  [4H]  order_block  2026-10-20  (2× tested)
+    $7,527.56–$7,547.23  [30m]  accumulation  2026-10-30
+    $7,574.19–$7,583.83  [30m]  fvg_retest  2026-10-30  (1× tested)
+    $7,690.63–$7,703.42  [30m]  order_block  2026-10-27  (2× tested)
+    $7,715.22–$7,722.37  [30m]  accumulation  2026-10-27  (3× tested)
+
+  🟥 SUPPLY ZONES (22)
+    $7,816.70–$7,844.52  [3M]  distribution  2026-12-31  (2× tested)
+    $7,499.36–$7,620.90  [3M]  distribution  2026-06-30  (2× tested)
+    $6,945.77–$7,002.28  [3M]  distribution  2026-03-31  (1× tested)
+    $7,686.14–$7,844.52  [1M]  distribution  2026-10-01  (2× tested)
+    $7,580.07–$7,620.90  [1M]  order_block  2026-06-01  (3× tested)
+    $6,901.01–$7,002.28  [1M]  distribution  2026-01-01  (1× tested)
+    $7,816.70–$7,844.52  [1W]  distribution  2026-10-05  (2× tested)
+    $7,758.43–$7,782.19  [1W]  distribution  2026-10-19  (3× tested)
+    $7,579.93–$7,620.90  [1W]  distribution  2026-06-01  (3× tested)
+    $6,952.51–$7,002.28  [1W]  distribution  2026-01-26  (4× tested)
+    $7,816.70–$7,844.52  [1D]  distribution  2026-10-06  (2× tested)
+    $7,754.15–$7,786.11  [1D]  fvg_retest  2026-10-14  (2× tested)
+    $7,718.37–$7,758.43  [1D]  order_block  2026-10-28
+    $7,637.48–$7,718.37  [1D]  fvg_retest  2026-10-30
+    $7,805.96–$7,844.52  [4H]  distribution  2026-10-06  (2× tested)
+    $7,730.96–$7,770.40  [4H]  order_block  2026-10-21  (1× tested)
+    $7,722.37–$7,758.43  [4H]  distribution  2026-10-28
+    $7,590.19–$7,637.48  [4H]  order_block  2026-10-30
+    $7,583.83–$7,590.19  [30m]  fvg_retest  2026-10-30  (1× tested)
+    $7,596.62–$7,637.48  [30m]  distribution  2026-10-30  (1× tested)
+    $7,702.14–$7,721.02  [30m]  order_block  2026-10-29
+    $7,738.61–$7,758.43  [30m]  distribution  2026-10-28
+
+  🔵 BULLISH FVG (17)
+    $7,002.28–$7,313.92  [3M]  2026-06-30 (unfilled)
+    $6,215.08–$6,521.92  [3M]  2025-09-30 (unfilled)
+    $4,793.30–$4,953.56  [3M]  2024-03-31 (unfilled)
+    $6,901.01–$7,174.12  [1M]  2026-04-01 (unfilled)
+    $5,968.61–$6,177.97  [1M]  2025-06-01 (unfilled)
+    $5,695.31–$5,861.43  [1M]  2025-05-01 (unfilled)
+    $6,845.77–$7,046.55  [1W]  2026-04-13 (unfilled)
+    $7,168.59–$7,174.12  [1W]  2026-04-27 (unfilled)
+    $7,512.04–$7,717.25  [1W]  2026-08-03 (filled)
+    $7,272.52–$7,338.54  [1W]  2026-05-04 (filled)
+    $7,657.17–$7,756.26  [1D]  2026-09-21 (filled)
+    $7,754.67–$7,805.96  [1D]  2026-10-05 (filled)
+    $7,660.15–$7,677.16  [1D]  2026-10-26 (filled)
+    $7,794.35–$7,805.96  [4H]  2026-10-06 (filled)
+    $7,652.57–$7,666.74  [4H]  2026-10-26 (filled)
+    $7,702.13–$7,715.22  [4H]  2026-10-27 (filled)
+    $7,547.13–$7,547.23  [30m]  2026-10-30 (unfilled)
+
+  🔴 BEARISH FVG (13)
+    $7,483.15–$7,499.72  [1W]  2026-06-01 (filled)
+    $7,637.48–$7,718.37  [1D]  2026-10-30 (unfilled)
+    $7,754.15–$7,786.11  [1D]  2026-10-14 (unfilled)
+    $7,660.15–$7,709.34  [1D]  2026-10-22 (filled)
+    $7,603.61–$7,690.94  [4H]  2026-10-30 (unfilled)
+    $7,637.48–$7,695.75  [4H]  2026-10-29 (unfilled)
+    $7,731.53–$7,792.88  [4H]  2026-10-14 (unfilled)
+    $7,678.30–$7,730.96  [4H]  2026-10-22 (filled)
+    $7,637.48–$7,702.14  [30m]  2026-10-30 (unfilled)
+    $7,583.83–$7,590.19  [30m]  2026-10-30 (unfilled)
+    $7,563.36–$7,574.19  [30m]  2026-10-30 (filled)
+    $7,547.13–$7,560.76  [30m]  2026-10-30 (filled)
+    $7,718.67–$7,729.32  [30m]  2026-10-29 (filled)
+
+  📍 SWING HIGHS (42)
+    $7,844.52  [3M]  2026-12-31  major
+    $7,816.70  [3M]  2026-09-30  intermediate
+    $7,002.28  [3M]  2026-03-31  intermediate
+    $6,147.43  [3M]  2025-03-31  major
+    $4,607.07  [3M]  2023-09-30  major
+    $7,844.52  [1M]  2026-10-01  major
+    $7,816.70  [1M]  2026-08-01  intermediate
+    $7,620.90  [1M]  2026-06-01  intermediate
+    $7,002.28  [1M]  2026-01-01  major
+    $6,920.34  [1M]  2025-10-01  minor
+    $6,147.43  [1M]  2025-02-01  major
+    $7,844.52  [1W]  2026-10-05  major
+    $7,816.70  [1W]  2026-08-10  intermediate
+    $7,770.40  [1W]  2026-10-19  minor
+    $7,782.19  [1W]  2026-09-21  minor
+    $7,581.50  [1W]  2026-07-13  intermediate
+    $7,620.90  [1W]  2026-06-01  major
+    $7,002.28  [1W]  2026-01-26  major
+    $7,844.52  [1D]  2026-10-06  major
+    $7,816.70  [1D]  2026-08-13  major
+    $7,821.67  [1D]  2026-10-12  minor
+    $7,782.19  [1D]  2026-09-22  intermediate
+    $7,770.40  [1D]  2026-10-21  intermediate
+    $7,758.43  [1D]  2026-10-28  intermediate
+    $7,756.76  [1D]  2026-09-03  minor
+    $7,771.48  [1D]  2026-08-28  minor
+    $7,844.52  [4H]  2026-10-06  major
+    $7,821.67  [4H]  2026-10-12  intermediate
+    $7,820.57  [4H]  2026-10-09  minor
+    $7,807.02  [4H]  2026-10-07  minor
+    $7,770.40  [4H]  2026-10-21  intermediate
+    $7,758.43  [4H]  2026-10-28  intermediate
+    $7,754.15  [4H]  2026-10-15  minor
+    $7,721.02  [4H]  2026-10-29  minor
+    $7,758.43  [30m]  2026-10-28  major
+    $7,751.06  [30m]  2026-10-28  minor
+    $7,736.24  [30m]  2026-10-27  minor
+    $7,732.21  [30m]  2026-10-29  intermediate
+    $7,721.02  [30m]  2026-10-29  intermediate
+    $7,637.48  [30m]  2026-10-30  intermediate
+    $7,627.32  [30m]  2026-10-30  intermediate
+    $7,588.76  [30m]  2026-10-30  minor
+
+  📍 SWING LOWS (42)
+    $7,313.92  [3M]  2026-09-30  intermediate
+    $6,316.91  [3M]  2026-03-31  intermediate
+    $4,835.04  [3M]  2025-06-30  major
+    $4,103.78  [3M]  2023-12-31  major
+    $3,794.33  [3M]  2023-03-31  major
+    $7,507.77  [1M]  2026-09-01  minor
+    $7,313.92  [1M]  2026-07-01  intermediate
+    $6,316.91  [1M]  2026-03-01  major
+    $6,521.92  [1M]  2025-11-01  minor
+    $4,835.04  [1M]  2025-04-01  major
+    $5,773.31  [1M]  2025-01-01  minor
+    $7,527.56  [1W]  2026-10-26  minor
+    $7,507.77  [1W]  2026-09-14  intermediate
+    $7,313.92  [1W]  2026-07-27  intermediate
+    $7,294.18  [1W]  2026-06-22  minor
+    $7,237.85  [1W]  2026-06-08  major
+    $6,316.91  [1W]  2026-03-30  major
+    $6,775.50  [1W]  2026-02-16  minor
+    $7,507.77  [1D]  2026-09-16  major
+    $7,527.56  [1D]  2026-10-30  major
+    $7,580.06  [1D]  2026-09-10  intermediate
+    $7,631.77  [1D]  2026-10-16  intermediate
+    $7,612.07  [1D]  2026-10-23  minor
+    $7,616.78  [1D]  2026-10-01  minor
+    $7,611.20  [1D]  2026-09-01  minor
+    $7,638.17  [1D]  2026-08-24  minor
+    $7,527.56  [4H]  2026-10-30  major
+    $7,612.07  [4H]  2026-10-23  intermediate
+    $7,631.77  [4H]  2026-10-16  intermediate
+    $7,668.03  [4H]  2026-10-20  minor
+    $7,669.66  [4H]  2026-10-15  minor
+    $7,690.94  [4H]  2026-10-29  minor
+    $7,693.31  [4H]  2026-10-14  minor
+    $7,731.26  [4H]  2026-10-08  minor
+    $7,527.56  [30m]  2026-10-30  major
+    $7,536.14  [30m]  2026-10-30  minor
+    $7,590.19  [30m]  2026-10-30  minor
+    $7,596.62  [30m]  2026-10-30  intermediate
+    $7,690.94  [30m]  2026-10-29  intermediate
+    $7,695.75  [30m]  2026-10-29  intermediate
+    $7,718.37  [30m]  2026-10-28  minor
+    $7,690.63  [30m]  2026-10-27  intermediate
+
+  📐 FIB LEVELS (35)
+    0.382 (retrace) → $6,694.88  of 4835.04 to 7844.52
+    0.5 (retrace) → $6,339.78  of 4835.04 to 7844.52
+    0.618 (retrace) → $5,984.67  of 4835.04 to 7844.52
+    0.382 (retrace) → $6,252.49  of 3794.33 to 7844.52
+    1.272 (extension) → $7,828.18  of 3794.33 to 6147.43, projected from 4835.04
+    1.618 (extension) → $8,642.40  of 3794.33 to 6147.43, projected from 4835.04
+    0.236 (retrace) → $7,134.28  of 4835.04 to 7844.52
+    0.382 (retrace) → $7,260.97  of 6316.91 to 7844.52
+    0.5 (retrace) → $7,080.72  of 6316.91 to 7844.52
+    0.618 (retrace) → $6,900.43  of 6316.91 to 7844.52
+    0.618 (extension) → $8,119.80  of wave (3) 6316.91 to 7620.90 projected from 7313.92
+    1.0 (extension) → $8,617.91  of wave (3) 6316.91 to 7620.90 projected from 7313.92
+    0.236 (retrace) → $7,484.00  of 6316.91 to 7844.52
+    0.382 (retrace) → $7,641.83  of 7313.92 to 7844.52
+    0.5 (retrace) → $7,579.22  of 7313.92 to 7844.52
+    0.618 (retrace) → $7,516.61  of 7313.92 to 7844.52
+    0.786 (retrace) → $7,427.47  of 7313.92 to 7844.52
+    0.5 (retrace) → $7,676.15  of 7507.77 to 7844.52
+    0.618 (retrace) → $7,636.40  of 7507.77 to 7844.52
+    0.786 (retrace) → $7,579.84  of 7507.77 to 7844.52
+    1.618 (extension) → $7,426.17  of 7844.52 to 7631.77 projected from 7770.40
+    0.382 (retrace) → $7,648.64  of 7844.52 high to 7527.56 low
+    0.5 (retrace) → $7,686.04  of 7844.52 high to 7527.56 low
+    0.618 (retrace) → $7,723.44  of 7844.52 high to 7527.56 low
+    0.382 (retrace) → $7,615.75  of 7758.43 high to 7527.56 low
+    0.5 (retrace) → $7,642.99  of 7758.43 high to 7527.56 low
+    0.618 (retrace) → $7,670.24  of 7758.43 high to 7527.56 low
+    1.618 (extension) → $7,502.25  of 7770.40–7612.07 (158.33) projected from 7758.43
+    2.618 (extension) → $7,343.92  of 7770.40–7612.07 (158.33) projected from 7758.43
+    0.786 (retrace) → $7,709.02  of 7758.43 to 7527.56
+    0.382 (retrace) → $7,601.46  of 7721.02 (10-29 15:30) to 7527.56
+    0.5 (retrace) → $7,624.29  of 7721.02 to 7527.56
+    0.618 (retrace) → $7,647.12  of 7721.02 to 7527.56
+    0.618 (retrace) → $7,589.21  of wave v 7627.32 to 7527.56
+    1.0 (extension) → $7,464.89  of wave i 7758.43 to 7695.75 (62.68) projected from 7527.56
+
+  📦 CONSOLIDATION RANGES (12)
+    $7,313.92–$7,844.52  [3M]  
+    $7,504.78–$7,844.52  [1M]  
+    $6,720.43–$7,002.28  [1M]  
+    $7,507.77–$7,844.52  [1W]  
+    $7,237.85–$7,620.90  [1W]  
+    $6,775.50–$7,002.28  [1W]  
+    $7,507.77–$7,844.52  [1D]  
+    $7,611.20–$7,771.48  [1D]  
+    $7,731.26–$7,844.52  [4H]  
+    $7,612.07–$7,770.40  [4H]  
+    $7,715.22–$7,758.43  [30m]  
+    $7,690.94–$7,732.21  [30m]  
+
+  📦 EQUAL HIGHS (9)
+    $7,830.61  [3M]  7816.70 (Q3-26) and 7844.52 (Q4-26); 0.36% apart, buy-side liquidity
+    $7,844.52  [1M]  Aug-26 high of 7816.70 and Oct-26 high of 7844.52; buy-side liquidity swept and rejected.
+    $7,002.28  [1M]  Jan-26 high of 7002.28 and Feb-26 high of 6993.48; double top before the Mar-26 drop.
+    $7,844.52  [1W]  7816.70 (Aug-10) and 7844.52 (Oct-05). Buy-side swept, then rejected.
+    $7,581.50  [1W]  7579.93 (Jul-06) and 7581.50 (Jul-13). (4) b-wave cap.
+    $7,844.52  [1D]  7816.70 (08-13), 7844.52 (10-06), 7821.67 (10-12) — swept, buy-side liquidity taken
+    $7,770.40  [1D]  7773.76 (08-10), 7771.48 (08-28), 7770.40 (10-21) — overhead resistance shelf
+    $7,821.67  [4H]  7820.57 (10-09 12:00) and 7821.67 (10-12 08:00): failed retests below the 7844.52 top on the lowest volume in the window
+    $7,736.24  [30m]  Tops at 7736.06 (10-27 12:00), 7736.24 (10-27 15:30), 7736.33 and 7736.47 (10-28 10:00 and 10:30). The 7758.43 (b) high swept them and failed.
+
+  📦 EQUAL LOWS (8)
+    $7,504.78  [1M]  Aug-26 low of 7504.78 and Sep-26 low of 7507.77; sell-side liquidity resting beneath the current range.
+    $7,507.77  [1W]  7507.77 (Sep-14) and 7527.56 (Oct-26). Sell-side liquidity resting below; a weekly close under it is the BOS.
+    $7,294.18  [1W]  7294.18 (Jun-22) and 7313.92 (Jul-27), above the 7237.85 major low.
+    $7,507.77  [1D]  7507.77 (09-16) and 7527.56 (10-30) — sell-side liquidity pool, BOS trigger
+    $7,611.20  [1D]  7611.20 (09-01), 7616.78 (10-01), 7612.07 (10-23) — broken on 10-30
+    $7,690.94  [4H]  7693.31 (10-14), 7688.45 (10-19) and 7690.94 (10-29): swept by the 10-30 gap
+    $7,690.94  [30m]  7690.63 (10-27 10:30) and 7690.94 (10-29 13:30). The 10-30 gap took them out.
+    $7,596.62  [30m]  7596.62 (10:00), 7594.97 (11:30) and 7590.19 (12:00) on 10-30. Wave v swept them, and the area now acts as resistance.
+
+📊 MARKET STRUCTURE
+────────────────────────────────────────────────────────────
+  Highest Tf Wave Read:
+    The 16 quarterly bars from the 2023-03-31 bar (low 3794.33) to the current 2026-12-31 bar (high 7844.52, last 7580.07) show a five-wave advance that is mature and probably in its final leg
+    Earlier history, including the Oct-2022 low near 3491, is outside this window, so the count is anchored at 3794.33.
+    The first advance ran from 3794.33 to the 2023-09-30 high of 4607.07, a gain of 812.74 points
+    It was corrected to the 2023-12-31 low of 4103.78, a 62% retrace with the sharp, frightening character of a wave 2
+    Volume was 274.3B in Q1-23 and drifted down to 235.4B in Q3-23.
+    From there price moved in a persistent, low-volatility trend through Q1-24 to Q4-24
+    Quarterly volume stayed in a tight 240–252B band and every quarter made a higher high (5264.85, 5523.64, 5767.37, 6099.97)
+    This peaked at 6147.43 in the 2025-03-31 bar, a gain of 2043.65 points or 2.51 times the first advance, which fits third-wave personality.
+    The 2025-06-30 bar then flushed to 4835.04 and reversed to close at 6204.95, near the quarter's high, forming a long-tailed hammer
+    Volume of 330.7B was 31% above the 2024 average of about 247B, marking a capitulation-style wave 4 low
+    That low retraced 64% of the prior advance and held above the first-wave top at 4607.07, so there is no overlap.
+    The current leg from 4835.04 has subdivided into three parts:
+    - A thrust to 7002.28 (2026-03-31 bar).
+    - A pullback to 6316.91 in the same bar
+    That quarter carried the highest volume in the window, 351.2B, on a bearish range.
+    - A powerful Q2-26 expansion from 6474.94 to 7620.90 (344.2B), followed by a narrowing Q3-26 bar (7313.92–7816.70) on lower volume (320.6B)
+    The current Q4-26 bar is grinding to 7844.52, has closed back down at 7580.07, and has printed 122.7B so far.
+    The leg now measures 3009.48 points, which is 1.272 times the 2353.10-point length of the first three waves, projected from 4835.04 (projection 7828.18)
+    Price is within 0.2% of that extended-fifth target.
+    Wave personality is mixed:
+    - Higher highs on falling volume after the Q1-26 volume peak point to fifth-wave exhaustion.
+    - Q3-26 and Q4-26 are overlapping, small-range bars.
+    - Breadth is not deteriorating
+    Equal-weight is outperforming cap-weight by 5.87% over 20 days, small caps are leading, and credit is calm with HYG +0.3%
+    That argues against an imminent major top.
+    - The defensive tilt (XLU +2.07% versus XLK -3.66% over 5 days) and the 4.93% 10-year yield are classic late-cycle mega-cap fatigue.
+    Key quarterly structure:
+    - Support: 7313.92 (Q3-26 low), then the unfilled gap at 7002.28–7313.92, then 6316.91–6474.94.
+    - Ultimate invalidation for any bullish continuation of this wave degree: 4835.04.
+    The 24 monthly bars from 2024-11-01 to 2026-10-01 refine the 3M Primary wave 5 thesis and broadly confirm it
+    They show the advance from the 4835.04 wave-4 low aging, but they do not show a confirmed top.
+    The 2025-04-01 bar is the pivot of the whole window
+    It ranged 5695.31 to 4835.04, closed at 5569.06 with a long lower wick, and carried 118.9B volume, then the highest in the window
+    It followed the 2025-03-01 breakdown bar (low 5488.73, 111.4B)
+    That capitulation hammer sits 228 points above the 3M wave-1 high of 4607.07, so the impulse remains valid.
+    From there the monthly chart shows a clean, gap-driven thrust
+    May-25 through Oct-25 printed six straight higher highs, from 5968.61 to 6920.34
+    That run left two unfilled monthly bullish FVGs: 5695.31–5861.43 (Jun-25) and 5968.61–6177.97 (Jul-25)
+    Volume rose with the move into the Oct-25 high (129.7B), which is wave-3-of-5 personality.
+    Nov-25 (low 6521.92, 100.9B) and Dec-25 were a shallow pause
+    The Jan-26 high at 7002.28 completed Intermediate (1) at 2167.24 points.
+    The Mar-26 bar was the sharpest decline since Apr-25
+    It fell to 6316.91 on 129.1B volume, a 31.6% retrace and wave (2)
+    The Apr-26 reversal bar ran from 6474.94 to a close of 7209.01, near its high, and left a third unfilled bullish FVG at 6901.01–7174.12
+    May-26 extended to 7599.38, and Jun-26 marked 7620.90 as wave (3)
+    That leg measured 1303.99 points, only 0.60 × wave (1), so wave (3) is shorter than wave (1)
+    That caps wave (5) at 1303.99 points (8617.91) if this is an impulse.
+    Jun-26 closed down on 126.0B, high volume for a down month, and Jul-26 found 7313.92 as wave (4)
+    That low holds 311.64 points above the wave-(1) high, so there is no overlap.
+    Aug-26 made a new high at 7816.70 on the LOWEST volume of the 2026 window (100.6B)
+    This is classic fifth-wave volume divergence
+    Sep-26 retested 7507.77
+    Oct-26 marked a marginal higher high at 7844.52, the 1.272 extension of 0–3 at 7828.18, then reversed to close at 7580.07
+    That left a 264-point upper wick on expanded volume (122.7B).
+    The Aug–Oct bars form a tight 7504.78–7844.52 overlapping range with equal highs at 7816.70 and 7844.52
+    That overlap is not third-wave behavior, and it weakens the Cycle-III reading
+    However, the monthly closes (7686, 7652, 7580) are only drifting lower, and no monthly structural break has occurred.
+    The first monthly CHoCH is a close below the 7507.77 Sep low
+    The decisive break is below the 7313.92 wave-(4) low, which also confirms the 3M top.
+    Sentiment is mixed
+    Rotation into defensives (XLU +2.07%, XLK -3.66%) and SPY -1.26% fit fading mega-cap leadership
+    RSP's 20-day lead of +5.87%, calm HYG and VIX at 19.4 in contango argue against an imminent crash-type top
+    They favor a distribution-then-correction path rather than a waterfall.
+  Mid Tf Wave Read:
+    The 40 weekly bars from 2026-01-26 to 2026-10-26 add three things the monthly chart could not show.
+    First, Intermediate (4) was deeper and more complex than the monthly label suggests
+    After the 2026-06-01 high at 7620.90, the 2026-06-08 week printed 7237.85
+    That low sits below the 7313.92 level the 1M analysis treated as the (4) terminal
+    It was followed by 7294.18 on 2026-06-22, on 32.28B, the second-highest volume in the window
+    The bounce reached 7579.93 on 2026-07-06 and 7581.50 on 2026-07-13, then price made a higher low at 7313.92 in the 2026-07-27 week
+    So (4) is best read as a running flat: a 7237.85, b 7581.50, c 7313.92, ending above the a-low
+    The true structural floor is therefore 7237.85, not 7313.92, and every invalidation keyed to 7313.92 must account for the 75-point gap.
+    Second, the advance from 7313.92 does not look like an impulse:
+    - The 2026-08-03 week was a strong breakout bar: open at the low of 7504.78, high 7793.68, close 7757.64, on 27.07B.
+    - It extended to 7816.70 on 2026-08-10, but that week's volume fell to 23.19B.
+    - A 61.3% retrace followed, to 7507.77 on 2026-09-14 (308.93 / 502.78)
+    That fully filled the Aug 7512.04–7717.25 FVG, on 29.34B.
+    - The next push reached only 7844.52 on 2026-10-05, on 26.84B
+    That is 336.75 points, shorter than the 502.78-point first leg.
+    The sequence is contracting, overlapping and fading in volume
+    That is the signature of an ending diagonal or a three-wave move, not of a third wave.
+    Third, the decline since 7844.52 is orderly but heavy:
+    - Lower highs at 7821.67, 7770.40 and 7758.43.
+    - Lower lows at 7631.77, 7612.07 and 7527.56.
+    - The 2026-10-26 week traded down to 7527.56 on 32.71B, the highest volume of all 40 weekly bars, then closed at 7580.07 with a 52-point lower wick.
+    That close lands almost exactly on the 7580.06 Sep-07 low and the 0.5 retrace of 7313.92–7844.52 (7579.22)
+    The weekly is sitting on the last support shelf above the 7507.77 sell-side liquidity.
+    Market structure:
+    - The weekly has not yet produced a bearish BOS
+    That requires a close below 7507.77.
+    - A close below 7237.85 would be a CHoCH of the entire Mar–Oct advance from 6316.91.
+    - On the upside, only a weekly close above 7844.52 restores bullish structure.
+    The unfilled weekly FVG at 6845.77–7046.55 (Apr 6–20) and the micro-FVG at 7168.59–7174.12 are the magnets if 7237.85 fails
+    They coincide with the 0.5 (7080.72) and 0.618 (6900.46) retraces of 6316.91–7844.52.
+    Macro tape: defensive rotation (XLU +2.07% vs XLK −3.66%) and SPY −1.26% vs RSP +0.47% fit a late-cycle internal rotation
+    Calm credit and falling 10y yields argue against an imminent crash
+    The weekly lean is a topping process with the burden of proof on the bulls, but no confirmed break yet.
+    The 60 daily bars from 2026-08-07 to 2026-10-30 show one wide overlapping range, 7507.77–7844.52, that has held for about 56 sessions
+    The range is capped by a pair of equal-to-slightly-higher tops
+    Volume is heavier on declines than on advances
+    The daily chart sharpens the weekly picture in four ways.
+    1
+    The top is a double top with fading volume
+    The first high was 7816.70 on 2026-08-13, on 4.83B
+    Price rolled through 7641.16 (08-20), 7638.17 (08-24) and 7611.20 (09-01), then made a capitulation low at 7507.77 on 2026-09-16 (5.31B)
+    The next day, 09-17, recovered +86 to 7637.76
+    The 09-18 bar printed the window's volume record, 8.86B, consistent with quad-witching absorption, and was followed by the 09-21 gap-and-go to 7764.70
+    The rally from 7507.77 is three waves, not five: a = 7782.19 (09-22), b = 7616.78 (10-01), c = 7844.52 (10-06)
+    Measured, a = 274.42 and c = 227.74 (0.83× a)
+    The 10-06 high came on 5.02B, below the 5.84B of 10-05, and the 10-12 retest at 7821.67 came on only 4.15B
+    That is a classic equal-high liquidity sweep with no thrust behind it.
+    2
+    The decline from 7844.52 is corrective-to-impulsive and expanding:
+    - First leg to 7631.77 (10-16), 212.75 points
+    The 10-14 bar (5.96B) left an unfilled bearish FVG at 7754.15–7786.11.
+    - Bounce to 7770.40 (10-21), a 65% retrace, failing below the 7782.19 lower high.
+    - Drop to 7612.07 (10-23).
+    - A deep 92% bounce to 7758.43 (10-28).
+    - Gap-down on 10-30: open 7631.07 against the prior close of 7720.39, low 7527.56, close 7580.07, on 6.15B, the highest volume outside 09-18.
+    The 10-30 gap left a fresh bearish FVG at 7637.48–7718.37.
+    3
+    Price is sitting on a dense confluence
+    The 10-30 close of 7580.07 equals the 09-10 low (7580.06), the 0.786 retrace of 7507.77–7844.52 (7579.84), and the 0.5 retrace of 7313.92–7844.52 (7579.22)
+    A 52-point lower wick shows absorption, but the close sits in the lower third of the bar, beneath a gap.
+    4
+    Internal lengths stress the diagonal count
+    Wave-4 analog = 7844.52 − 7527.56 = 316.96, which exceeds the wave-2 analog of 7816.70 − 7507.77 = 308.93
+    That is a contraction violation for scenario A's ending diagonal
+    The 1-3 and 2-4 trendlines are now nearly parallel rather than converging.
+    Structure and levels:
+    - BOS: the daily structure is a series of lower highs (7844.52, 7821.67, 7770.40, 7758.43).
+    - Sell-side BOS trigger: a daily close below 7507.77.
+    - Bullish CHoCH: requires a reclaim of 7758.43–7770.40.
+    - Projections: the zigzag from the top projects C = 1.618 × 212.75 = 344.23, giving 7770.40 − 344.23 = 7426.17
+    That aligns with the 0.786 retrace of the Intermediate (5) leg at 7427.47, a strong daily magnet if 7507.77 breaks.
+    Cross-check with sentiment:
+    - SPY −1.26% versus RSP +0.47% over 5 days, with XLK −3.66% and XLU +2.07%: mega-cap distribution with defensive rotation.
+    - Calm credit (HYG +0.3%) and falling yields (4.99 to 4.93) argue against a crash-type third wave.
+    - VIX rose only 1.03 to 19.42, in normal contango.
+    The 40 4H bars from 2026-10-05 08:00 to 2026-10-30 12:00 cover the whole Minor 3 top and the Minor 4 / Minor i–iii decline the daily identified
+    They add three things.
+    First, the top is a distribution shelf, not a spike
+    The 7844.52 high printed on the 2026-10-06 08:00 bar, a morning bar of only 553.2M
+    It came after a bullish gap (10-05 12:00 high 7794.35, 10-06 08:00 low 7805.96) that never attracted afternoon follow-through: the 10-06 12:00 bar closed 7819.83, below its open, on 1.08B
+    The 10-09 12:00 high of 7820.57 and the 10-12 08:00 high of 7821.67 form a pair of equal highs beneath the top
+    The 10-12 bars carried the lowest volume in the window (442.3M and 929.7M), so the retest was demand-starved
+    The shelf 7731.26–7844.52 held for 18 bars until the 10-14 08:00 gap down (open 7774.18 against the prior 7805.59 close)
+    That gap left a bearish FVG at 7731.53–7792.88 which the 10-21 (7770.40) and 10-28 (7758.43) rallies failed to close.
+    Second, the decline from 7844.52 is overlapping, not impulsive
+    On the way down to 7631.77 (10-16 12:00, 1.38B), price went 7731.26 (10-08 12:00), then rallied to 7821.67 (an 80% retrace), then fell to 7693.31 (10-14 12:00), bounced to 7754.15 (10-15 12:00) and finally broke to 7631.77
+    That is a three-wave or double-three shape
+    It fits a corrective Minute a of Minor 4 (Scenario A) or wave a of a C-leg (D) better than C's clean Minor i impulse
+    The next rally to 7770.40 (10-21 12:00, 1.20B) was a three
+    Then the 10-22 gap (open 7694.62) drove down to 7612.07 (10-23 08:00), on 1.53B for 10-22 12:00, the heaviest afternoon bar before 10-30.
+    Third, the final leg from the 7758.43 lower high (10-28 12:00, 1.43B, a rally that sold into volume) is the sharpest of the move
+    The path was:
+    - 10-29 08:00 gap to 7695.75.
+    - 7690.94 at 10-29 12:00, which closed on its high at 7721.02.
+    - A 90-point breakaway gap on 10-30 08:00 (open 7631.07), leaving bearish FVGs at 7637.48–7695.75 and 7603.61–7690.94.
+    - A low of 7527.56 on 10-30 12:00, on 1.72B, the largest bar in the window.
+    That last bar closed at 7580.95, 53 points off its low, a hammer just 19.79 points above the 7507.77 Minor 2 pivot
+    The highest volume coinciding with a long lower wick into major demand is ambiguous: it is either a Minuette selling climax completing c (A and D) or the heart of a Minuette iii with iv now bouncing (C).
+    The equal lows near 7688.45–7693.31 have already been swept
+    The 7507.77 sell-side liquidity is the next magnet, and a 4H close below it is the decisive event across A, C and D
+    A, B and D require no 4H acceptance below 7507.77 and a reclaim of 7637.48–7695.75
+    C requires the 10-30 bounce to stall below 7648.64 (the 0.382 of the decline) and the 7721.02 Minuette ii.
+  Lowest Tf Wave Read:
+    The 30m window runs 50 bars, from 2026-10-27 10:30 to 2026-10-30 15:30
+    It shows how Minuette (b) ended, how the whole 7758.43 to 7527.56 leg subdivides, and the first reaction off the low.
+    1) Distribution, 10-27 to 10-28
+    On 10-27, price rallied from 7690.63 (10:30 open, 163.2M) to 7736.06 (12:00)
+    The rest of the session drifted sideways on light volume, 97.6M to 115.6M, and the 15:30 bar closed 7722.98 on 440.0M after printing 7736.24
+    Price tagged the same ceiling again at 7736.33 (10-28 10:00) and 7736.47 (10:30), forming four equal highs near 7736
+    On 10-28 the session swept that liquidity
+    The 12:30 bar reached 7751.06 on only 121.8M
+    The 14:30 bar printed the Minuette (b) high at 7758.43 on 233.8M, the heaviest mid-session bar of the window, but it closed 7738.27, 20 points off its high
+    The 15:00 bar (196.1M) gave back to 7722.78
+    The 7758.43 high was therefore a failed sweep with a long upper wick, not a breakout
+    The 10-28 range of 7718.37 to 7758.43 is a distribution shelf.
+    2) The 7758.43 to 7527.56 decline
+    The 10-29 09:30 bar gapped down from 7748.03 to 7699.61 and made a low of 7695.75 on 268.5M
+    That is Subminuette i, 62.68 points
+    The bounce to 7732.21 (11:30, 148.2M) retraced 58% and is wave ii
+    Price then slipped to 7690.94 (13:30, 123.6M), almost exactly the 10-27 7690.63 low, creating equal lows
+    A late bounce reached 7721.02 on the 15:30 bar (500.8M), but it could not reclaim 7732.21.
+    The 10-30 09:30 bar opened with a 90-point breakaway gap at 7631.07 (313.8M)
+    That left an unfilled bearish FVG from 7637.48 to 7702.14
+    The 10:00 bar flushed to 7596.62 on 278.1M, completing wave iii
+    That leg measured 7732.21 to 7596.62, 135.59 points, or 2.16 × i
+    The 10:30 bar bounced to 7627.32 on 227.5M, wave iv
+    It stayed far below the 7695.75 low of wave i, so there is no overlap.
+    Wave v then ground lower in a stair-step:
+    - 7594.97 at 11:30 and 7590.19 at 12:00, forming an equal low with 7596.62.
+    - 7576.94, 7574.19 and 7560.76.
+    - 7536.14 at 14:00 (186.7M).
+    - 7527.56 at 14:30 (182.1M).
+    Wave v measured 7627.32 to 7527.56, 99.76 points, or 1.59 × i
+    Its terminal bars carried noticeably less volume than the 278M to 314M opening thrust, a classic fifth-wave volume divergence
+    The low held 19.79 points above the critical 7507.77 level.
+    3) The reaction
+    The 15:00 bar rose to 7558.96 on 226.1M
+    The 15:30 bar reached 7588.76 and closed at 7580.95 on 619.7M, a strong close near its high
+    Two cautions apply:
+    - 15:30 bars routinely carry 440M to 500M of MOC volume, so 619.7M is only about 24% above normal, not an outright capitulation print.
+    - The 7588.76 high sits within 0.45 points of the 0.618 retrace of wave v (7589.21)
+    It also stopped just under the 7590.19 breakdown low, which is now the lower edge of a bearish FVG at 7583.83 to 7590.19.
+    4) Structural verdict
+    The decline from the 7758.43 high to the 7527.56 low (230.87 points) counts most cleanly as a completed five-wave sequence:
+    - i: 7695.75
+    - ii: 7732.21
+    - iii: 7596.62
+    - iv: 7627.32
+    - v: 7527.56
+    A fifth-wave volume divergence marks the end
+    A 30m five down can be read three ways:
+    - the (c) leg ending Minor 4 of the diagonal (A);
+    - Minuette (iii) of D's C-leg, with (iv) and (v) still pending;
+    - Minuette iii of C's Minute (iii), with iv and v still pending.
+    The 30m cannot yet separate these outcomes
+    It does define the decision levels:
+    - 7589.21 to 7590.19: first test, already reached.
+    - 7601.46 (0.382 of 7721.02 to 7527.56) and 7615.75 (0.382 of 7758.43 to 7527.56): the corrective-bounce zone.
+    - 7612.07: the hard ceiling for D's (iv), since (iv) cannot overlap (i).
+    - 7624.29 to 7637.48: the 0.5 retrace and the gap floor.
+    - 7690.94 to 7702.14: C's ceiling and the top of the gap.
+    On the downside, any trade below 7527.56 restarts the decline, and a break of 7507.77 voids A.
+  Coherence: conflicting
+  Frameworks: Elliott Wave, Fibonacci, Volume Analysis, Fair Value Gaps, Breadth/Intermarket, Market Structure (BOS/CHoCH), Breadth/Sentiment, Liquidity (equal highs/lows), Intermarket/Breadth, Sector Rotation/Breadth, Market Structure, Liquidity Sweeps, Fibonacci Retracement/Extension, Liquidity Sweeps (equal highs/lows)
+
+🎯 SCENARIOS
+────────────────────────────────────────────────────────────
+
+  [A] Intermediate (5) Ending Diagonal — Minor 4 (c) Completes as Clean 30m Five at 7527.56; Minor 5 Zigzag Toward 7615–7736, Truncation Risk
+      Probability: 38%  |  Bias: NEUTRAL  |  Invalidation: 7507.77  |  Confirmation: 7637.48
+      Timeframes: 3M, 1M, 1W, 1D, 4H, 30m
+      Frameworks: Elliott Wave, Fibonacci Extension, Volume Analysis, Fair Value Gaps, Liquidity Sweeps
+      🌊 EW: The 30m subdivides Minuette (c) of Minute c of Minor 4 (7758.43 to 7527.56) into a five-wave sequence:
+- i: 7695.75 (10-29 09:30)
+- ii: 7732.21 (10-29 11:30)
+- iii: 7596.62 (10-30 10:00), passing through 7690.94 and the 10-30 breakaway gap
+- iv: 7627.32 (10-30 10:30)
+- v: 7527.56 (10-30 14:30)
+Wave v ended on falling volume. Minor 4 is therefore structurally complete above 7507.77. The 15:30 surge to 7588.76 would be the first leg of Minor 5, which should be a three-wave zigzag of at most 336.75 points.  |  Ending Diagonal  |  Subminuette degree  |  ~92% complete
+      Fib: Subminuette i = 7758.43 − 7695.75 = 62.68. iii = 7732.21 − 7596.62 = 135.59 = 2.16 × i. v = 7627.32 − 7527.56 = 99.76 = 1.59 × i. iv (7627.32) stays below i (7695.75), so there is no overlap.
+      Fib: Minuette (c) = 230.87 = 1.458 × (a) of 158.33, a complete zigzag.
+      Fib: Minor 5 first targets: 0.382 = 7615.75 and 0.5 = 7643.00 of 7758.43 to 7527.56. 0.618 × Minor 3 = 7527.56 + 208.12 = 7735.68.
+      Fib: Minor 5 cap: 7527.56 + 336.75 = 7864.31.
+      ⚠ EW violations: none. The diagonal contraction guideline is still strained: wave 4 (316.96) exceeds wave 2 (308.93). Any trade below 7507.77 voids the count.
+            The 30m gives A its cleanest internal evidence so far, so the degree narrows to Subminuette. Minuette (c)
+      subdivides into a textbook five: i 7695.75, ii 7732.21, iii 7596.62 (2.16 × i), iv 7627.32 and v 7527.56 (1.59 ×
+      i). The volume profile matches a fifth-wave ending. Wave iii's bars carried 278M to 314M (10-30 09:30 and 10:00).
+      Wave v's final bars carried only 186.7M and 182.1M (14:00 and 14:30). Wave v also swept the triple equal lows at
+      7590 to 7597, then stopped 19.79 points above 7507.77. The reversal into the close (15:30, 619.7M, close 7580.95
+      near the high) is consistent with a completed zigzag. Even so, 15:30 bars normally carry 440M to 500M, so this is
+      a firm close rather than a true climax. The (b) high at 7758.43 also fits A. It was a failed sweep of four equal
+      highs near 7736 that closed 20 points off its top on 233.8M, which is good b-wave behavior. I raise the scenario
+      from 37% to 38% and wave_continuation from 24% to 27%. A's Minor 5 should be a three-wave rally. The 7637.48 to
+      7702.14 gap and 7735.68 are where it should stall, and that would leave a truncated or marginal top. The 30m
+      cannot yet distinguish A from C or D, because all three accept a five down into 7527.56. The tests: - A 30m close
+      above the 7637.48 gap floor favors A. It breaks C's iv-zone logic and kills D outright, because D's (iv) must stay
+      below 7612.07. - Failure at 7601 to 7616 followed by a break of 7527.56 shifts weight to C and D. Rejected
+      alternative: wave v still extending below 7527.56. The divergence and the reclaim of 7574 to 7584 argue against
+      it.
+      ⧗ last refined on 1W — 3 finer timeframe(s) added nothing to this count
+
+  [B] Degree Challenge — Cycle III, Minor 1-2 of Intermediate (3) of Primary 3, Targets 8484–8618 (Weakening)
+      Probability: 13%  |  Bias: BULLISH  |  Invalidation: 7237.85  |  Confirmation: 7844.52
+      Timeframes: 3M, 1M, 1W, 1D, 4H, 30m
+      Frameworks: Elliott Wave, Fibonacci Extension, Breadth
+      🌊 EW: This keeps Cycle I at 6147.43, Cycle II at 4835.04, Primary 1 at 7002.28 and Primary 2 at 6316.91. Within Primary 3, Intermediate (1) ended at 7620.90 (2026-06-01).
+The weekly forces (2) to be re-labeled. It is a flat: a 7237.85 (2026-06-08), b 7581.50 (2026-07-13), c 7313.92 (2026-07-27). Its extreme low is 7237.85, not 7313.92.
+Intermediate (3) then subdivides as:
+- Minor 1: 7816.70 (2026-08-10).
+- Minor 2: 7507.77 (2026-09-14).
+The 7844.52 high and the drop to 7527.56 would have to be a nested i-ii, or an expanded-flat Minor 2 still unfolding, before third-wave acceleration.  |  Impulse  |  Minor degree  |  ~15% complete
+      Fib: Minor 3 = 1.618 × Minor 1 (502.78) = 813.50, giving 7507.77 + 813.50 = 8321.27.
+      Fib: Intermediate (3) = 1.0 × (1) = 1303.99, giving 7313.92 + 1303.99 = 8617.91. This clusters with the Cycle III target of 8642.36.
+      Fib: Primary 3 = 1.0 × Primary 1 = 6316.91 + 2167.24 = 8484.15.
+      ⚠ EW violations: none formally. Personality is badly off: the supposed i-ii-i-ii nesting has gained only 30 points net over 12 weeks, and the highest-volume week (Oct-26, 32.71B) closed down.
+            This degree challenge remains the counterweight to A and C, but the weekly is unkind to it. The weekly
+      reveals Minor sub-structure inside Intermediate (3), so the degree narrows to Minor. It also corrects the (2)
+      extreme to 7237.85 (2026-06-08), so the invalidation moves from 7313.92 to 7237.85. A break of the 7237.85 low
+      makes the Jun–Oct structure corrective, ending the nested-third thesis. The problem is behavior. Third waves of
+      Cycle degree should be the strongest, broadest, highest-volume segment of the trend. Instead, the Aug-03 breakout
+      week (27.07B) was the only thrust bar. Everything since has overlapped inside 7507.77–7844.52 for 12 weeks. The
+      single highest-volume week (Oct-26) was a down week. The Fibonacci cluster near 8618–8642 and the breadth data
+      (RSP leading by 5.87% over 20 days, IWM +0.84% over 5 days, falling yields) keep B alive. The 1W lens adds no
+      positive evidence. I cut the probability from 25% to 17%. Confirmation tightens to a weekly close above 7844.52.
+      That would invalidate A's diagonal (once above its 7864.31 cap) and shift weight here. Until then, B is a tail
+      risk for shorts, not a working thesis. [1D] The daily adds only negatives. The 7507.77–7844.52 rally subdivides as
+      a 3-wave zigzag (c = 0.83a), not an impulsive third, and down-days carry the volume. Nested-third acceleration
+      would need a reclaim of 7770.40 and a close above 7844.52. Trimmed 17% to 15%; invalidation stays at 7237.85. [4H]
+      The 4H adds no bullish evidence. Every 4H rally since 7844.52 has been a three-wave lower high (7821.67, 7770.40,
+      7758.43), the 10-28 12:00 rally sold into 1.43B, and the 10-30 breakaway gaps leave 7603.61–7695.75 unfilled
+      overhead. Nested-third acceleration would need impulsive reclaims of 7690.94, then 7770.40 and 7844.52, and none
+      has begun. The 10-30 hammer only defends 7507.77; it does not signal a third wave. Trimmed from 15% to 14%.
+      Invalidation stays at 7237.85 and confirmation at 7844.52. [30m] The 30m adds no bullish impulse evidence. The
+      10-30 bounce (7527.56 to 7588.76, 61.2 points) stalled exactly at the 0.618 retrace of wave v (7589.21), beneath
+      the unfilled 7583.83–7590.19 and 7637.48–7702.14 gaps. Nested-third acceleration would need an impulsive five-wave
+      reclaim of 7702.14 and 7758.43; none is visible. Trimmed from 14% to 13%. Invalidation stays at 7237.85 and
+      confirmation at 7844.52.
+
+  [C] Top In at 7844.52 — Cycle A-Wave, Minuette iii Done at 7527.56, Minuette iv Bounce Capped 7601–7637 (Max 7690.94), Then v to 7534–7492
+      Probability: 28%  |  Bias: BEARISH  |  Invalidation: 7690.94  |  Confirmation: 7527.56
+      Timeframes: 3M, 1M, 1W, 1D, 4H, 30m
+      Frameworks: Elliott Wave, Fibonacci Extension, Volume Analysis, Fair Value Gaps, Sector Rotation
+      🌊 EW: Prior 4H labels:
+- 0: 7844.52
+- Minor i: 7631.77
+- Minor ii: 7770.40
+- Minute (i): 7612.07
+- Minute (ii): 7758.43 (30m exact: 10-28 14:30)
+The 30m places Minuette i of Minute (iii) at 7690.94 (10-29 13:30) and ii at 7721.02 (10-29 15:30, 500.8M). Minuette iii runs through the 10-30 gap and subdivides:
+- 1: 7596.62 (10:00)
+- 2: 7627.32 (10:30)
+- 3: 7536.14 (14:00)
+- 4: 7547.13 (14:30 high)
+- 5: 7527.56 (14:30)
+Minuette iv began with the 15:30 rally to 7588.76. It should stall at 7589 to 7624 and must stay below 7690.94. Minuette v below 7527.56 then completes Minute (iii) near 7502.  |  Impulse  |  Subminuette degree  |  ~14% complete
+      Fib: Minuette iii = 7721.02 − 7527.56 = 193.46 = 2.87 × i (67.49), an extended third.
+      Fib: Minuette iv zone: 0.382 of iii = 7601.46 and 0.5 = 7624.29. The first touch of 7588.76 is a 0.317 retrace, so iv is probably not complete. The hard cap is 7690.94.
+      Fib: Minuette v = i (67.49) from 7601.46 = 7533.97. v = 1.618 × i = 7492.26.
+      Fib: Minute (iii) = 1.618 × (i) = 7502.25, and 2.618 × (i) = 7343.92. Minor iii = 7426.17.
+      ⚠ EW violations: none. Inside Minuette iii, sub-wave 3 (91.18) is shorter than sub-wave 1 (124.40), which is legal only because sub-wave 5 (19.57) is shorter still. The weakness is that the 30m reads more naturally as one complete five from 7758.43, which suits A and D, than as a nested i-ii followed by an extended iii. Minor i as a leading diagonal remains a concern.
+            The 30m narrows C to Subminuette by subdividing Minuette iii. The 10-30 move breaks down as an opening flush
+      to 7596.62 on 278.1M, a weak bounce to 7627.32, and a stair-step decline to 7527.56. The 7637.48 to 7702.14
+      breakaway gap is unfilled. Lower highs follow one another (7758.43, 7732.21, 7721.02, 7637.48, 7627.32), and every
+      rally was sold. Defensive rotation supports a genuine downtrend (XLK −3.66% versus XLU +2.07%, VIX up 1.03). The
+      bounce stopped at 7588.76, exactly the 0.618 retrace of the final leg (7589.21). It also stopped under the 7583.83
+      to 7590.19 breakdown FVG. A Minuette iv should extend into 7601 to 7624 and then fail. The 30m also cuts against
+      C. Wave v's terminal bars had lighter volume than the opening thrust, and the move from 7758.43 counts more
+      naturally as a single complete five. That is the end-of-zigzag signature that A and D favor. C's nested reading
+      gives Minuette iii an awkward internal shape: a long 1, a shorter 3 and a stub 5. I trim the probability from 29%
+      to 28% and wave_continuation from 65% to 62%. The working invalidation tightens to 7690.94, where iv would overlap
+      i. The broader scenario stop stays at 7770.40. Confirmation is a 30m close below 7527.56 after a corrective
+      three-wave iv. Targets are 7533.97, 7502.25, 7492.26 and then 7426.17. Rejected alternative: iv already complete
+      at 7588.76. It is too shallow at 0.317 and too brief at two bars relative to ii.
+
+  [D] Intermediate (4) Expanded Flat — C-Leg Minuette (iii) Done at 7527.56, (iv) Must Cap Below 7612.07, (v) to 7443–7426
+      Probability: 21%  |  Bias: BULLISH  |  Invalidation: 7612.07  |  Confirmation: 7426.17
+      Timeframes: 1W, 1D, 4H, 30m
+      Frameworks: Elliott Wave, Fibonacci Extension, Breadth, Volume Analysis, Market Structure
+      🌊 EW: Intermediate (4) is an expanded flat:
+- A: 7237.85
+- B: 7844.52
+- Minor a of C: 7631.77
+- Minor b of C: 7770.40
+- Minuette (i): 7612.07 (10-23 08:00)
+- Minuette (ii): 7758.43 (30m: 10-28 14:30)
+The 30m subdivides Minuette (iii) into Subminuette waves:
+- i: 7695.75 (10-29 09:30)
+- ii: 7732.21 (10-29 11:30)
+- iii: 7596.62 (10-30 10:00)
+- iv: 7627.32 (10-30 10:30)
+- v: 7527.56 (10-30 14:30)
+Minuette (iii) is complete. Minuette (iv) began at 7588.76 (15:30) and cannot exceed the (i) low of 7612.07. Minuette (v) should then finish C in the 7443 to 7426 band, with an extreme of 7357.  |  Expanded Flat  |  Subminuette degree  |  ~80% complete
+      Fib: Minuette (iii) = 7758.43 − 7527.56 = 230.87 = 1.458 × (i) of 158.33.
+      Fib: (iv) zone: 0.236 to 0.382 of (iii) = 7582.04 to 7615.75, hard-capped at 7612.07. 7601.46 is the preferred stall.
+      Fib: (v) = (i) of 158.33 from 7601.46 = 7443.13. Minor c = 1.618 × a = 7426.17. C = 1.272 × A = 7357.28.
+      Fib: Afterward, Intermediate (5) = 0.618 × (3) from the C low projects toward roughly 8030 (8030.63 from 7224.75).
+      ⚠ EW violations: none. Correction to prior input: the earlier listed invalidation of 7690.94 was too loose. In a five-wave C-leg, (iv) may not enter (i) territory, so 7612.07 is the binding level. B at 1.584 × A remains at the expanded-flat limit. Wave (4) must hold 7002.28.
+            The 30m confirms that Minuette (iii) of D's C-leg is a complete five: 7695.75, 7732.21, 7596.62, 7627.32 and
+      7527.56. Wave iii is 2.16 × i, and the fifth wave diverges on lower volume (182.1M at the low versus 278M to 314M
+      in wave iii). The degree narrows to Subminuette. D now has the tightest and most testable short-term constraint of
+      the four scenarios. Minuette (iv) must stall below the (i) low of 7612.07. The natural zone is the 7589 to 7601
+      confluence: the bounce already hit 7588.76, which is 0.618 of wave v, and 7601.46 is the 0.382 of 7721.02 to
+      7527.56. I correct the previously carried 7690.94 invalidation to 7612.07, because the previous level ignored the
+      (i)/(iv) overlap rule. Breadth still frames this as rotation rather than liquidation: RSP leads by 5.87% over 20
+      days, IWM is up 0.84%, yields are falling and HYG is calm. That suits a final C-leg flush into 7443 to 7426 that
+      is then bought, rather than a cycle top. The probability rises from 20% to 21% because the (iii) structure is now
+      clean. Separating D from C requires the next leg. A five-wave (v) that terminates around 7443 to 7426 on fading
+      volume and then quickly reclaims 7637.48 favors D. An impulsive break through 7357 toward 7237.85 favors C.
+      Separating D from A: a bounce above 7612.07 kills D's current count and hands the weight to A. Rejected
+      alternative: C ending truncated at 7527.56. The C-leg would then lack its (iv) and (v).
+
+📡 SIGNALS — SWING
+────────────────────────────────────────────────────────────
+
+  🆕 🔴 SHORT  |  NEW  |  SWING  |  COUNTER_TREND  |  Confidence: 32%
+    🌊 Wave context: Scenario C: the top is in at 7844.52 and Cycle A is starting. Minuette iii of Minute (iii) of Minor iii ran 7721.02 to 7527.56. Minuette iv is now retracing into 7601–7624, and Minuette v plus the higher-degree thirds should follow to 7344 and then 7261.
+    Entry: 7601.46–7624.29
+    📌 Based on: demand_zone [1D] formed 2026-09-10
+    Stop: 7702.48  |  Targets: [$7,344, $7,261]
+    R:R blended 3.46 / best 4.65  |  Risk: 89.6pts
+    📐 Entry model: ew_count_fib_retrace
+    🎯 Trigger (ew_count): Sell with limits into the Minuette iv retrace, at the 0.382 and 0.5 levels of Minuette iii (7721.02 to 7527.56). These levels sit inside the unfilled 4H breakaway-gap bar at 7590.19–7637.48 and the 30m opening-drive supply at 7596.62–7637.48. Targets: Minute (iii) at 2.618×(i) = 7343.92, then the first-leg zone at 7260.97, which is the 0.382 retrace of 6316.91–7844.52 and sits above the 7237.85 (4) low.
+       Confirm TF: 4H
+       📏 wave_invalidation_price: $7,690.94
+       📏 wave_invalidation_rule: count_invalidation_new_high
+       📏 active_wave_start_price: $7,721.02
+       📏 active_wave_end_price: $7,527.56
+       📏 active_wave_label: Minuette iii
+       📏 wave_degree: Minuette
+       📏 entry_levels: [{'price': 7601.46, 'fib_ratio': '0.382', 'size_pct': 0.5, 'stated_price': None}, {'price': 7624.29, 'fib_ratio': '0.5', 'size_pct': 0.5, 'stated_price': None}]
+       📏 alternate_count_caution_price: $7,637.48
+       📏 alternate_count_description: Scenario A is the alternate. Minor 4 of the Intermediate (5) ending diagonal would be complete at 7527.56, with Minor 5 rallying in a zigzag toward 7643–7736 (cap 7864.31). A 30m close above the 7637.48 gap floor shifts the weight to A.
+       ✗ Setup dies if: close_above $7,691  — Minuette iv would overlap Minuette i (7690.94), which voids the nested impulse-down count.
+    Valid: 21d
+    Management: (1) Once price closes below 7527.56 (Minuette v underway), move the stop to 7637.48. After 7343.92 fills, move the stop to breakeven at the entry average. (2) The alternate-count caution level is 7637.48. A 30m close above it means Scenario A's Minor 5 rally is live, so cut the position by 50% and keep the hard stop at 7702.48. (3) Take 40% off at 7343.92 and 60% at 7260.97. Watch the 7507.77 sell-side liquidity sweep for a reaction, but do not take profit there. The blended R:R is about 3.5.
+
+📡 SIGNALS — INTRADAY
+────────────────────────────────────────────────────────────
+
+  🆕 🟢 LONG  |  NEW  |  INTRADAY  |  COUNTER_TREND  |  Confidence: 28%
+    🌊 Wave context: Scenario A: Minor 4 of the Intermediate (5) ending diagonal completed as a clean 30m five at 7527.56. The 7527.56→7588.76 surge is Subminuette (a)/i of Minor 5. Buy its corrective pullback for the next leg into the 10-30 gap at 7643–7702.
+    Entry: 7540.66–7550.94
+    📌 Based on: demand_zone [1W] formed 2026-09-14
+    Stop: 7516.27  |  Targets: [$7,643, $7,702]
+    R:R blended 4.29 / best 6.62  |  Risk: 29.53pts
+    📐 Entry model: ew_count_fib_retrace
+    🎯 Trigger (ew_count): Buy with limits at the 0.618 and 0.786 retrace of the first Minor 5 leg (7527.56→7588.76). This sits inside the untested 30m demand at 7527.56–7547.23, the wave-v terminal where volume was falling. Target 1 is the 0.5 retrace of 7758.43→7527.56 at 7642.99, just above the 7637.48 gap floor. Target 2 is the top of the 30m bearish FVG at 7702.14. This is a different degree and different thesis from the swing short. It only becomes active if price pulls back before testing 7601.
+       Confirm TF: 30m
+       📏 wave_invalidation_price: $7,527.56
+       📏 wave_invalidation_rule: wave_ii_cannot_retrace_beyond_wave_i_origin
+       📏 active_wave_start_price: $7,527.56
+       📏 active_wave_end_price: $7,588.76
+       📏 active_wave_label: Subminuette (a) of Minor 5
+       📏 wave_degree: Subminuette
+       📏 entry_levels: [{'price': 7550.94, 'fib_ratio': '0.618', 'size_pct': 0.5, 'stated_price': None}, {'price': 7540.66, 'fib_ratio': '0.786', 'size_pct': 0.5, 'stated_price': None}]
+       📏 alternate_count_caution_price: $7,533.97
+       📏 alternate_count_description: Scenarios C and D are the alternates. Under them, 7588.76 is only the start of Minuette iv/(iv), and Minuette v/(v) breaks below 7527.56 toward 7502–7443. A drive into 7534 with impulsive volume favors C or D.
+       ✗ Setup dies if: close_below $7,528  — A pullback beyond the origin of the Minor 5 first leg voids that leg as wave (a)/i, and Minor 4 would still be extending.
+    Valid: 36h
+    Management: (1) After 7642.99 fills, move the stop to breakeven. Trail the stop under the 7601.46 pivot if price holds above the 7637.48 gap floor. (2) The alternate-count caution level is 7533.97. If price trades there on expanding volume, cut 50% early, because C/D's wave v is the likely move. Exit fully on a 30m close below 7527.56. (3) Take 50% off at 7642.99 and 50% at 7702.14. If the swing short limits at 7601–7624 fill first, stand aside on this long.
+
+💬 TELEGRAM
+────────────────────────────────────────────────────────────
+  📊 *?* | $7,580
+⚪ [A] Intermediate (5) Ending Diagonal — Minor 4 (c) Com — 38%
+🟢 [B] Degree Challenge — Cycle III, Minor 1-2 of Interme — 13%
+🔴 [C] Top In at 7844.52 — Cycle A-Wave, Minuette iii Don — 28%
+
+*— SWING —*
+🔻 *SHORT* (Scenario C: the top is in at 7844.52 and Cycle A is starting. Minuette iii of Minute (iii) of Minor iii ran 7721.02 to 7527.56. Minuette iv is now retracing into 7601–7624, and Minuette v plus the higher-degree thirds should follow to 7344 and then 7261.) [counter_trend]
+  Entry $7,601–$7,624 | Stop $7,702
+  Targets: $7,344 / $7,261
+  RR 4.65:1 | Conf 32%
+  📐 `ew_count_fib_retrace`
+  📌 Zone: demand_zone (1D)
+  ⚠️ _Sell with limits into the Minuette iv retrace, at the 0.382 and 0.5 levels of Minuette iii (7721.02 to 7527.56). These levels sit inside the unfilled 4H breakaway-gap bar at 7590.19–7637.48 and the 30m opening-drive supply at 7596.62–7637.48. Targets: Minute (iii) at 2.618×(i) = 7343.92, then the first-leg zone at 7260.97, which is the 0.382 retrace of 6316.91–7844.52 and sits above the 7237.85 (4) low._
+
+*— INTRADAY —*
+🔺 *LONG* (Scenario A: Minor 4 of the Intermediate (5) ending diagonal completed as a clean 30m five at 7527.56. The 7527.56→7588.76 surge is Subminuette (a)/i of Minor 5. Buy its corrective pullback for the next leg into the 10-30 gap at 7643–7702.) [counter_trend]
+  Entry $7,541–$7,551 | Stop $7,516
+  Targets: $7,643 / $7,702
+  RR 6.62:1 | Conf 28%
+  📐 `ew_count_fib_retrace`
+  📌 Zone: demand_zone (1W)
+  ⚠️ _Buy with limits at the 0.618 and 0.786 retrace of the first Minor 5 leg (7527.56→7588.76). This sits inside the untested 30m demand at 7527.56–7547.23, the wave-v terminal where volume was falling. Target 1 is the 0.5 retrace of 7758.43→7527.56 at 7642.99, just above the 7637.48 gap floor. Target 2 is the top of the 30m bearish FVG at 7702.14. This is a different degree and different thesis from the swing short. It only becomes active if price pulls back before testing 7601._
+
+════════════════════════════════════════════════════════════
+
+  📁 Saved: 20261101.json (2 signals)
+[2026-11-01T04:33:20]   ✓ SPXUSD recorded
+[2026-11-01T04:33:20] → XAUUSD  (as-of 2026-11-01, profile=swing, sentiment=as_of)
+
+════════════════════════════════════════════════════════════
+  HISTORICAL ANALYSIS — XAUUSD
+  As-of date: 2026-11-01
+  Profile: swing  |  TFs: 30m → 4H → 1D → 1W → 1M → 3M
+════════════════════════════════════════════════════════════
+
+⏳ Fetching & truncating OHLCV to 2026-11-01...
+  ✓ 30m: 1152 bars  (2026-09-27 → 2026-10-30)
+  ✓ 4H: 307 bars  (2026-08-21 → 2026-10-30)
+  ✓ 1D: 251 bars  (2025-10-31 → 2026-10-30)
+  ✓ 1W: 105 bars  (2024-10-28 → 2026-10-26)
+  ✓ 1M: 52 bars  (2021-11-01 → 2026-10-01)
+  ✓ 3M: 41 bars  (2016-12-31 → 2026-12-31)
+  📊 Price at 2026-11-01: $3,898.90
+
+🕰  Reconstructing sentiment as of 2026-11-01...
+    Fetching real yields + TIP ETF...
+    Fetching gold/silver ratio...
+    Fetching CFTC COT (GOLD) — ~5 MB download, may take 15s...
+  ✓ 14 field(s) reconstructed
+
+📡 Calling Claude (historical cascade, 2026-11-01)...
+
+📡 Step 1/7 — 3M (highest tier)...
+  ✓ 3M step tokens: 2 in / 9,688 out / 5,786 cache-write / 3,200 cache-read  |  Cost: $0.1680
+
+📡 Step 2/7 — 1M (highest tier)...
+  ✓ 1M step tokens: 2 in / 9,184 out / 14,359 cache-write / 3,200 cache-read  |  Cost: $0.1926
+
+📡 Step 3/7 — 1W (mid tier)...
+  ✓ 1W step tokens: 2 in / 11,164 out / 18,263 cache-write / 3,200 cache-read  |  Cost: $0.2369
+
+📡 Step 4/7 — 1D (mid tier)...
+  ✓ 1D step tokens: 2 in / 13,522 out / 23,014 cache-write / 3,200 cache-read  |  Cost: $0.2901
+
+📡 Step 5/7 — 4H (mid tier)...
+  ✓ 4H step tokens: 2 in / 7,823 out / 26,856 cache-write / 3,200 cache-read  |  Cost: $0.2190
+
+📡 Step 6/7 — 30m (lowest tier)  [lowest]...
+  ✓ 30m step tokens: 2 in / 11,218 out / 31,995 cache-write / 3,200 cache-read  |  Cost: $0.2892
+
+📡 Step 7/7 — signals  [FINAL]...
+  ⚠ Validation failed (2 issue(s)):
+     - signals/0/entry_zone: {'low': 3961.8, 'high': 3981.3} is not of type 'array'
+     - signals/1/entry_zone: {'low': 3883.5, 'high': 3889.1} is not of type 'array'
+  ✓ Schema valid after 1 correction round(s)
+  ✓ Tokens: 6 in / 5,960 out / 58,262 cache-write / 60,846 cache-read  |  Cost: $0.3262  |  Mode: full
+
+🔍 Validating signals...
+  ⚠ XAUUSD_I LONG: opposes this run's lead scenario (BEARISH) — recorded and scored, hidden from the tradeable output
+  ✓ XAUUSD_S SHORT: Entry 1.9% above price, aligned with demand_zone
+  ✓ XAUUSD_S SHORT: stop aligned with demand_zone
+  ✓ XAUUSD_S SHORT: 3 target(s) match [demand_zone, demand_zone, demand_zone]
+  ✓ XAUUSD_S SHORT: 0/0 confirm levels match structure
+  ✓ XAUUSD_I LONG: Entry 0.3% below price, aligned with demand_zone
+  ✓ XAUUSD_I LONG: stop aligned with fib_level
+  ✓ XAUUSD_I LONG: 3 target(s) match [demand_zone, demand_zone, demand_zone]
+  ✓ XAUUSD_I LONG: 0/0 confirm levels match structure
+  📐 Entry zone adjusted: [3961.8, 3981.3] → [3961.8, 3981.27]
+  ⚠ EW validation: active_wave_end_price (3898.9) is within 0.5% of current price (3898.9) — verify this is the wave BEING RETRACED, not the wave currently forming.
+  📐 Entry zone adjusted: [3883.5, 3889.1] → [3883.49, 3889.1]
+  📐 EW math validation: 2 signal(s) checked
+
+════════════════════════════════════════════════════════════
+  ?  |  3898.9  |  2026-11-01T16:00:00+00:00
+  Run: XAUUSD-BT-2026-11-01  |  Trigger: historical_backtest
+════════════════════════════════════════════════════════════
+
+🏗  STRUCTURAL LEVELS
+────────────────────────────────────────────────────────────
+
+  🟩 DEMAND ZONES (22)
+    $3,509.90–$3,842.80  [3M]  fvg_retest  2025-09-30
+    $3,263.90–$3,509.90  [3M]  order_block  2025-09-30
+    $2,970.40–$3,132.50  [3M]  accumulation  2025-06-30
+    $3,842.80–$3,955.40  [3M]  order_block  2026-06-30  (2× tested)
+    $3,534.10–$3,842.80  [1M]  fvg_retest  2025-09-01
+    $3,263.90–$3,451.70  [1M]  accumulation  2025-07-01
+    $2,970.40–$3,132.50  [1M]  order_block  2025-04-01
+    $3,879.30–$3,955.40  [1W]  accumulation  2026-06-29  (3× tested)
+    $3,986.50–$4,074.00  [1W]  order_block  2026-07-27  (2× tested)
+    $4,100.00–$4,413.40  [1W]  order_block  2026-03-23  (2× tested)
+    $4,495.00–$4,626.20  [1W]  accumulation  2026-04-27  (3× tested)
+    $3,879.30–$3,938.00  [1D]  accumulation  2026-10-30
+    $3,989.10–$4,016.30  [1D]  order_block  2026-10-23  (2× tested)
+    $4,091.20–$4,095.00  [1D]  accumulation  2026-10-07  (2× tested)
+    $4,130.70–$4,143.10  [1D]  order_block  2026-09-28  (2× tested)
+    $3,879.30–$3,900.90  [4H]  order_block  2026-10-30  (1× tested)
+    $3,989.10–$4,004.50  [4H]  accumulation  2026-10-23  (3× tested)
+    $4,001.60–$4,025.80  [4H]  order_block  2026-10-27  (2× tested)
+    $3,879.30–$3,894.50  [30m]  order_block  2026-10-30  (1× tested)
+    $3,900.90–$3,914.70  [30m]  order_block  2026-10-30  (2× tested)
+    $3,974.70–$3,984.50  [30m]  order_block  2026-10-30  (2× tested)
+    $3,884.00–$3,890.30  [30m]  accumulation  2026-10-30  (3× tested)
+
+  🟥 SUPPLY ZONES (22)
+    $4,745.10–$5,586.20  [3M]  distribution  2026-03-31  (1× tested)
+    $4,584.00–$4,755.00  [3M]  distribution  2026-09-30  (1× tested)
+    $4,186.70–$4,341.10  [3M]  order_block  2026-09-30  (1× tested)
+    $4,558.50–$4,755.00  [1M]  distribution  2026-08-01
+    $4,522.20–$4,917.70  [1M]  order_block  2026-04-01  (1× tested)
+    $4,143.10–$4,259.00  [1M]  order_block  2026-10-01  (1× tested)
+    $4,233.70–$4,278.30  [1W]  fvg_retest  2026-09-28  (2× tested)
+    $4,422.10–$4,495.00  [1W]  order_block  2026-09-07  (3× tested)
+    $4,690.40–$4,755.00  [1W]  distribution  2026-08-24  (1× tested)
+    $4,854.80–$5,014.10  [1W]  fvg_retest  2026-03-16  (2× tested)
+    $4,036.90–$4,097.20  [1D]  order_block  2026-10-28
+    $4,122.30–$4,164.30  [1D]  order_block  2026-10-22
+    $4,220.40–$4,259.00  [1D]  distribution  2026-10-02  (3× tested)
+    $4,488.80–$4,558.50  [1D]  distribution  2026-09-03  (1× tested)
+    $4,690.40–$4,755.00  [1D]  distribution  2026-08-25
+    $3,973.70–$4,009.20  [4H]  order_block  2026-10-30
+    $4,078.60–$4,097.20  [4H]  distribution  2026-10-28  (3× tested)
+    $4,059.50–$4,107.20  [4H]  order_block  2026-10-22  (1× tested)
+    $3,926.90–$3,933.20  [30m]  order_block  2026-10-30  (1× tested)
+    $3,946.00–$3,968.50  [30m]  fvg_retest  2026-10-30
+    $4,001.70–$4,009.20  [30m]  distribution  2026-10-30  (1× tested)
+    $4,016.10–$4,021.20  [30m]  distribution  2026-10-30
+
+  🔵 BULLISH FVG (16)
+    $3,509.90–$3,842.80  [3M]  2025-09-30 (unfilled)
+    $3,132.50–$3,263.90  [3M]  2025-06-30 (unfilled)
+    $2,801.80–$2,970.40  [3M]  2025-03-31 (unfilled)
+    $2,234.10–$2,327.40  [3M]  2024-06-30 (unfilled)
+    $2,152.30–$2,249.10  [3M]  2024-03-31 (unfilled)
+    $3,534.10–$3,842.80  [1M]  2025-09-01 (unfilled)
+    $3,451.70–$3,506.00  [1M]  2025-08-01 (unfilled)
+    $3,899.20–$3,935.70  [1M]  2025-10-01 (filled)
+    $4,170.70–$4,365.50  [1W]  2026-08-03 (filled)
+    $4,601.00–$4,626.20  [1W]  2026-03-30 (filled)
+    $4,597.10–$4,651.80  [1D]  2026-08-21 (filled)
+    $4,493.10–$4,506.00  [1D]  2026-08-19 (filled)
+    $4,170.70–$4,178.10  [1D]  2026-10-09 (filled)
+    $4,044.00–$4,067.70  [4H]  2026-10-27 (filled)
+    $4,004.20–$4,006.30  [30m]  2026-10-30 (filled)
+    $4,029.10–$4,032.70  [30m]  2026-10-29 (filled)
+
+  🔴 BEARISH FVG (12)
+    $4,215.50–$4,363.50  [1M]  2026-06-01 (filled)
+    $4,233.70–$4,278.30  [1W]  2026-09-28 (unfilled)
+    $4,488.80–$4,495.00  [1W]  2026-08-31 (unfilled)
+    $4,601.00–$5,014.10  [1W]  2026-03-16 (unfilled)
+    $4,050.20–$4,122.30  [1D]  2026-10-22 (unfilled)
+    $4,218.10–$4,289.20  [1D]  2026-09-28 (unfilled)
+    $4,521.50–$4,616.00  [1D]  2026-08-28 (unfilled)
+    $3,912.60–$3,973.70  [4H]  2026-10-30 (unfilled)
+    $3,900.10–$3,901.40  [30m]  2026-10-30 (unfilled)
+    $3,930.20–$3,946.00  [30m]  2026-10-30 (unfilled)
+    $3,956.00–$3,963.00  [30m]  2026-10-30 (unfilled)
+    $3,964.80–$3,968.50  [30m]  2026-10-30 (unfilled)
+
+  📍 SWING HIGHS (37)
+    $5,586.20  [3M]  2026-03-31  major
+    $4,755.00  [3M]  2026-09-30  intermediate
+    $3,509.90  [3M]  2025-06-30  intermediate
+    $2,801.80  [3M]  2024-12-31  minor
+    $2,454.20  [3M]  2024-06-30  intermediate
+    $2,085.40  [3M]  2023-06-30  minor
+    $5,586.20  [1M]  2026-01-01  major
+    $4,755.00  [1M]  2026-08-01  major
+    $4,398.00  [1M]  2025-10-01  intermediate
+    $4,259.00  [1M]  2026-10-01  minor
+    $3,509.90  [1M]  2025-04-01  major
+    $2,801.80  [1M]  2024-10-01  intermediate
+    $5,586.20  [1W]  2026-01-26  major
+    $5,434.10  [1W]  2026-03-02  intermediate
+    $4,917.70  [1W]  2026-04-13  intermediate
+    $4,755.00  [1W]  2026-08-24  major
+    $4,488.80  [1W]  2026-09-07  intermediate
+    $4,242.30  [1W]  2026-10-12  minor
+    $4,755.00  [1D]  2026-08-25  major
+    $4,558.50  [1D]  2026-09-03  intermediate
+    $4,439.80  [1D]  2026-09-18  minor
+    $4,259.00  [1D]  2026-10-02  intermediate
+    $4,242.30  [1D]  2026-10-12  intermediate
+    $4,220.40  [1D]  2026-10-16  minor
+    $4,097.20  [1D]  2026-10-28  minor
+    $4,107.20  [4H]  2026-10-22  intermediate
+    $4,097.20  [4H]  2026-10-28  major
+    $4,084.10  [4H]  2026-10-27  minor
+    $4,051.10  [4H]  2026-10-29  minor
+    $4,044.30  [4H]  2026-10-29  minor
+    $4,021.20  [4H]  2026-10-30  minor
+    $4,044.30  [30m]  2026-10-29  major
+    $4,021.20  [30m]  2026-10-30  intermediate
+    $4,009.20  [30m]  2026-10-30  intermediate
+    $3,933.20  [30m]  2026-10-30  intermediate
+    $3,912.60  [30m]  2026-10-30  minor
+    $3,894.00  [30m]  2026-10-30  minor
+
+  📍 SWING LOWS (39)
+    $3,879.30  [3M]  2026-12-31  intermediate
+    $3,955.40  [3M]  2026-06-30  intermediate
+    $3,263.90  [3M]  2025-09-30  intermediate
+    $2,970.40  [3M]  2025-06-30  minor
+    $2,327.40  [3M]  2024-09-30  intermediate
+    $1,862.30  [3M]  2023-09-30  major
+    $1,810.80  [3M]  2023-03-31  major
+    $3,879.30  [1M]  2026-10-01  major
+    $3,955.40  [1M]  2026-06-01  major
+    $4,143.10  [1M]  2026-09-01  minor
+    $3,935.70  [1M]  2025-11-01  intermediate
+    $3,263.90  [1M]  2025-07-01  major
+    $2,541.50  [1M]  2024-11-01  intermediate
+    $2,327.40  [1M]  2024-07-01  major
+    $4,423.20  [1W]  2026-02-02  intermediate
+    $4,100.00  [1W]  2026-03-23  intermediate
+    $3,955.40  [1W]  2026-06-29  major
+    $4,329.20  [1W]  2026-08-31  minor
+    $4,143.10  [1W]  2026-09-28  minor
+    $3,879.30  [1W]  2026-10-26  major
+    $4,329.20  [1D]  2026-09-02  intermediate
+    $4,273.30  [1D]  2026-09-16  minor
+    $4,143.10  [1D]  2026-09-28  intermediate
+    $4,091.20  [1D]  2026-10-07  minor
+    $4,095.00  [1D]  2026-10-14  minor
+    $3,989.10  [1D]  2026-10-23  minor
+    $3,879.30  [1D]  2026-10-30  major
+    $3,879.30  [4H]  2026-10-30  major
+    $3,989.10  [4H]  2026-10-23  intermediate
+    $3,990.90  [4H]  2026-10-25  minor
+    $4,001.60  [4H]  2026-10-27  minor
+    $4,040.50  [4H]  2026-10-28  minor
+    $4,016.30  [4H]  2026-10-29  minor
+    $3,879.30  [30m]  2026-10-30  major
+    $3,900.90  [30m]  2026-10-30  intermediate
+    $3,974.70  [30m]  2026-10-30  intermediate
+    $3,997.00  [30m]  2026-10-30  intermediate
+    $3,905.70  [30m]  2026-10-30  minor
+    $3,888.20  [30m]  2026-10-30  minor
+
+  📐 FIB LEVELS (34)
+    0.382 (retrace) → $4,163.70  of 1862.3 to 5586.2
+    0.5 (retrace) → $3,724.30  of 1862.3 to 5586.2
+    0.618 (retrace) → $3,284.80  of 1862.3 to 5586.2
+    0.786 (retrace) → $2,659.20  of 1862.3 to 5586.2
+    0.5 (retrace) → $4,448.60  of 3263.9 to 5586.2 (wave 5)
+    0.618 (retrace) → $4,151.00  of 3263.9 to 5586.2 (wave 5)
+    0.618 (extension) → $3,747.20  of wave A 5586.2-3955.4 projected from B 4755.0
+    1.0 (extension) → $3,124.20  of wave A 5586.2-3955.4 projected from B 4755.0
+    0.786 (retrace) → $3,760.90  of 3263.9 low to 5586.2 high (1M W5)
+    0.236 (retrace) → $4,282.10  of 5586.2 high (2026-01-26) to 3879.3 low (2026-10-26)
+    0.382 (retrace) → $4,531.30  of 5586.2 to 3879.3
+    0.5 (retrace) → $4,732.80  of 5586.2 to 3879.3
+    0.618 (retrace) → $4,934.20  of 5586.2 to 3879.3
+    1.618 (extension) → $3,799.90  of Minor 1 (4755.0-4329.2) projected from Minor 2 high 4488.8
+    1.618 (extension) → $3,683.00  of (i) of 3 (4488.8-4143.1) projected from (ii) high 4242.3
+    0.382 (retrace) → $4,213.80  of 4755.0 to 3879.3
+    0.5 (retrace) → $4,317.20  of 4755.0 to 3879.3
+    0.618 (retrace) → $4,420.50  of 4755.0 to 3879.3
+    0.236 (retrace) → $4,039.60  of 4558.5 to 3879.3
+    0.382 (retrace) → $4,138.80  of 4558.5 to 3879.3
+    0.5 (retrace) → $4,218.90  of 4558.5 to 3879.3
+    1.618 (extension) → $3,869.60  of Minor 1 (4755.0 to 4329.2) projected from 4558.5
+    2.0 (extension) → $3,706.90  of Minor 1 (4755.0 to 4329.2) projected from 4558.5
+    0.382 (retrace) → $3,962.50  of 4097.2 high to 3879.3 low
+    0.5 (retrace) → $3,988.30  of 4097.2 high to 3879.3 low
+    0.618 (retrace) → $4,014.00  of 4097.2 high to 3879.3 low
+    0.236 (retrace) → $3,931.60  of 4097.2 high to 3879.3 low
+    1.0 (extension) → $3,826.90  of (i) 4558.5-4143.1 projected from 4242.3
+    1.618 (extension) → $3,806.00  of 4107.2-3989.1 projected from 4097.2
+    0.236 (retrace) → $3,918.20  of 4044.3 to 3879.3
+    0.382 (retrace) → $3,942.30  of 4044.3 to 3879.3
+    0.618 (retrace) → $3,981.30  of 4044.3 to 3879.3
+    0.786 (retrace) → $4,009.00  of 4044.3 to 3879.3
+    1.618 (extension) → $3,856.70  of wave 1 (4044.3-3997.0) from 3933.2
+
+  📦 CONSOLIDATION RANGES (13)
+    $3,879.30–$4,755.00  [3M]  
+    $1,810.80–$2,152.30  [3M]  
+    $3,123.30–$3,534.10  [1M]  
+    $3,955.40–$4,755.00  [1M]  
+    $4,510.10–$4,917.70  [1W]  
+    $3,955.40–$4,215.50  [1W]  
+    $4,273.30–$4,488.80  [1W]  
+    $4,091.20–$4,259.00  [1D]  
+    $4,273.30–$4,439.80  [1D]  
+    $3,990.90–$4,044.00  [4H]  
+    $4,000.10–$4,097.20  [4H]  
+    $3,879.30–$3,912.60  [30m]  
+    $3,995.70–$4,024.90  [30m]  
+
+  📦 EQUAL HIGHS (7)
+    $4,755.00  [3M]  Q3 2026 high 4755.0 near Q1 2026 close 4745.1 - capped rally at blow-off bar close
+    $3,451.70  [1M]  May 2025 3448.2 and Jul 2025 3451.7; W4 range cap, taken in Aug 2025
+    $4,170.70  [1W]  4171.4 (07-20) / 4170.7 (07-27) cap before the B breakout
+    $4,239.00  [1W]  4238.1 (06-22), 4233.7 (10-05), 4242.3 (10-12): resistance shelf
+    $4,242.30  [1D]  4259.0 (10-02), 4233.7 (10-09), 4242.3 (10-12): (iv) ceiling, untouched since
+    $4,090.00  [4H]  4084.1 / 4090.0 / 4097.2 rejection cluster
+    $4,009.20  [30m]  4009.2 (04:30) / 4008.6 (05:00) buy-side liquidity, coincides with 0.786 retrace
+
+  📦 EQUAL LOWS (7)
+    $3,955.40  [3M]  Q2 2026 low 3955.4 and Q3 2026 low 3963.0 - double-bottom liquidity now swept by Q4 2026 low 3879.3
+    $3,955.40  [1M]  Jun 2026 3955.4 and Jul 2026 3963.0; swept by Oct 2026 to 3879.3
+    $3,955.40  [1W]  3975.7 / 3955.4 / 3963.0 (Jun-Jul 2026); liquidity swept 2026-10-26
+    $4,512.00  [1W]  4522.2 / 4510.1 / 4513.8 (Apr-May 2026)
+    $4,091.20  [1D]  4091.2 (10-07) / 4095.0 (10-14): swept 2026-10-22
+    $3,990.00  [4H]  3989.1 / 3990.9; swept and broken on 2026-10-30 00:00
+    $3,885.90  [30m]  3885.9 (14:00), 3884.0 (15:00), 3885.9 (16:00); swept to 3879.3 and reclaimed
+
+📊 MARKET STRUCTURE
+────────────────────────────────────────────────────────────
+  Highest Tf Wave Read:
+    3M XAUUSD shows a completed five-wave advance from the 2023 base, followed by a corrective sequence that is now probing new lows
+    The base formed in two bars
+    The Q1 2023 bar (2023-03-31) set the absolute low at 1810.8
+    The Q3 2023 bar (2023-09-30) then put in a higher low at 1862.3 on 10.72M volume, which I treat as the launch point of the impulse
+    The advance unfolds as follows
+    Wave 1 ran to 2454.2 in Q2 2024 (2024-06-30, 13.96M, the strongest early-trend volume)
+    Wave 2 was a shallow pullback to 2327.4 in Q3 2024 (2024-09-30)
+    Wave 3 extended to 3509.9 in Q2 2025 (2025-06-30); Q1 2025 (2025-03-31) closed near its high at 3122.8 on 11.41M, showing classic W3 breadth
+    Wave 4 retested 3263.9 in Q3 2025 (2025-09-30) without overlapping W1 territory at 2454.2
+    Wave 5 then went parabolic
+    Q4 2025 (2025-12-31) printed the highest volume of the series at 16.64M, and Q1 2026 (2026-03-31) spiked to 5586.2
+    That Q1 2026 bar closed far off its high at 4745.1 on only 6.08M, the lowest full-quarter volume in the dataset
+    Volume collapsed at the price extreme and the bar left a long upper wick, a textbook exhaustion/blow-off signature
+    Since then the structure has been corrective
+    Q2 2026 (2026-06-30) fell to 3955.4 (wave A, -1630.8) on 8.57M
+    Q3 2026 (2026-09-30) rallied to 4755.0, a 49.0% retracement of A, on 10.04M; that looks like a B wave, but the elevated volume keeps a flat/triangle alternative alive
+    The current Q4 2026 bar (partial, 3.46M) has broken below the A low to 3879.3 and sits at 3898.9
+    That break confirms C-wave development under a zigzag reading, or the C leg of an expanded flat
+    Key Fibonacci references of the full 1862.3→5586.2 impulse (3723.9 pts): 0.382 at 4163.7 (already broken), 0.5 at 3724.3, 0.618 at 3284.8
+    The last of these coincides with the prior-degree W4 zone of 3263.9–3509.9, the textbook terminal area for a correction of a completed five-wave sequence
+    C-wave projections from the 4755.0 B high: C=0.618A at 3747.2, C=1.0A at 3124.2
+    Several 3M bullish imbalances remain unfilled below price: 3509.9–3842.8, 3132.5–3263.9 and 2801.8–2970.4
+    Macro inputs work against the bearish count
+    Real yields are acting as a tailwind: the 10Y fell from 5.31 to 4.93 over 20 days while inflation expectations are rising
+    DXY is soft at 101.88, and managed money is roughly flat-to-short at a net -118, which is contrarian supportive
+    The gold/silver ratio expanding from 68.3 to 79.4 shows silver underperforming, consistent with a metals correction phase rather than a fresh impulse
+    Net read: the five waves up look complete, and price is in C of a zigzag targeting roughly 3510–3747
+    The degree of the 5586.2 top, and therefore how deep the correction runs, is the main uncertainty.
+    The 1M series has gaps (no Sep 2024, Dec 2024, Jun 2025, Feb-Mar 2026 bars), but it still resolves the 3M structure in finer detail
+    The impulse from the 2023 base appears in-window from the 2024-07-01 low of 2327.4, which matches the 3M W2 low and was set inside a 4.50M-volume month
+    Price then advanced steadily: 2570.4 (Aug 2024) and 2801.8 (Oct 2024)
+    November 2024 dipped to 2541.5 on 4.41M, a minor fourth-degree pause
+    The rally resumed to 2974.0 (Feb 2025) and 3132.5 (Mar 2025)
+    The April 2025 bar is the climactic W3 terminal
+    Its 539.5-pt range ran from 2970.4 to 3509.9 on 5.39M, the highest volume of the first half of the series, and it left a long upper wick (close 3319.1)
+    A sideways W4 followed from Apr through Aug 2025: May low 3123.3, Jul low 3263.9 and Aug low 3331.4
+    Highs capped at 3448.2/3451.7 form equal highs, then a breakout above 3509.9 came in Aug 2025 (high 3534.1, close 3516.1)
+    Wave 5 then accelerated in classic extended-fifth fashion
+    September 2025 ran 3506.0-3899.2 on 4.95M
+    October 2025 pushed to 4398.0 on 7.91M, the volume peak of the series, but closed weak at 3996.5, an early exhaustion tell
+    December 2025 reached 4584.0
+    January 2026 spiked to 5586.2 on 6.08M, below the October peak, so the final thrust made a higher price on lower participation
+    That bar's 841-pt upper wick (close 4745.1) is the blow-off signature
+    The correction shows a clear three-leg shape with notably light volume, 2.61-3.73M per month versus 4-8M during the advance
+    Wave A ran from the top through April 2026 (4522.2), May (4363.5) and June 2026 (3955.4 low, close 4038.5 on 3.09M)
+    The step-down sequence of lower highs (4917.7, 4783.4, 4577.3) is consistent with a five-wave A
+    Wave B started from the July 2026 low of 3963.0, which forms equal lows with 3955.4, and rallied in August 2026 to 4755.0 on 3.45M
+    That is a 799.6-pt advance, or a 49.0% retracement of A
+    September 2026 reversed hard: an outside-down month from 4558.5 to 4143.1, closing near the low at 4186.7 on 3.73M
+    October 2026 is still in progress
+    It has run the 3955.4/3963.0 equal-low liquidity to 3879.3, filled the 3899.2-3935.7 monthly FVG, and closes at the low (3898.9) on 3.46M
+    C now measures 875.7 pts, or 0.537×A
+    Inside C, the 1M view shows minor-degree subdivision: an i-down to 4143.1 (Sep), a shallow ii to 4259.0 (early Oct) and a iii extending now
+    A C-wave in its third sub-wave argues against an imminent bottom
+    Below price, the unfilled 3534.1-3842.8 FVG holds a target cluster: 0.786 of the monthly W5 at 3760.9, C=0.618A at 3747.2, and the 0.5 retrace of 1862.3-5586.2 at 3724.3
+    Declining corrective volume plus a macro tailwind (falling yields, net-short COT at -118) favor a W4-type terminal in that zone
+    The expanding gold/silver ratio (68.3 to 79.4) keeps the deeper 3124-3285 path alive.
+  Mid Tf Wave Read:
+    The 1W window opens on the climactic week of 2026-01-26, which is the all-time high
+    It ranged 5586.2 to 4700.4 and closed at 4745.1 on 1,948,982 contracts, the largest volume in the window by roughly 50%
+    The bar gave back 841 pts from its high, a classic blow-off reversal that fixes the 5586.2 top weekly (the 1M dates it 2026-01-01)
+    On the weekly the top is the 2026-01-26 bar.
+    The decline from the top is clearly corrective and overlapping
+    A first leg reached 4423.2 in the 2026-02-02 week (1.30M)
+    Price then rebounded to 5299.0 in the 2026-02-23 week and 5434.1 in the 2026-03-02 week, on fading 0.61-0.96M volume
+    A second impulsive-looking drop followed
+    The 2026-03-16 week fell 4478.4 (1.04M) and the 2026-03-23 week hit 4100.0 on 1,175,377
+    That drop left an unfilled bearish FVG at 4601.0-5014.1; its 4917.7 high on 2026-04-13 only partially refilled it.
+    The structure from 4100.0 to 4917.7 to 3955.4 matters
+    The rally retraced 55% of the first decline, and the subsequent grind lower made a string of lower highs: 4888.0, 4917.7, 4854.8, 4783.4, 4627.1, 4403.6 and 4238.1
+    It finished at 3975.7 (2026-06-22) and 3955.4 (2026-06-29, 505K, the lowest-volume week of the leg)
+    This makes the 5586.2→3955.4 'A' leg look like a three-wave a-b-c (4100.0 / 4917.7 / 3955.4) rather than a clean five
+    That is the most important new fact this timeframe adds: it modestly favors a flat (3-3-5) over a zigzag (5-3-5).
+    The B rally from 3955.4 was impulsive on rising volume
+    It ran 4432.3 on 2026-08-03 (782K), 4690.4 on 2026-08-17 (885K) and 4755.0 on 2026-08-24 (950K)
+    B retraced 49.0% of A.
+    The C decline from 4755.0 subdivides cleanly on the weekly
+    Minor 1 reached 4329.2 (2026-08-31, 937K)
+    Minor 2 bounced to 4488.8 (2026-09-07), leaving a small unfilled bearish FVG at 4488.8-4495.0
+    Minor 3 is now underway
+    Inside it, (i) ran to 4143.1 (2026-09-28, 835K)
+    (ii) was a flat-ish pause at 4233.7/4242.3 (2026-10-05/10-12), leaving the bearish FVG at 4233.7-4278.3
+    (iii) is accelerating: 3989.1 on 2026-10-19 (829K) and 3879.3 on 2026-10-26 on 930,623, the heaviest volume since the B top.
+    The last week swept the 3955.4/3963.0/3975.7 equal-low cluster and closed at 3898.9, within 20 pts of its low
+    That is wave-three personality (expanding volume, close at extreme), not a capitulation reversal.
+    The Fibonacci picture is as follows
+    Minor 1 = 4755.0−4329.2 = 425.8
+    Minor 3 so far = 4488.8−3879.3 = 609.5 = 1.43× Minor 1
+    At 1.618× the projection is 3799.9
+    Separately, (iii) = 1.618×(i) from 4242.3 gives 4242.3−559.3 = 3683.0
+    Both bracket the HTF 3724-3761 cluster (C = 0.618A = 3747.2; 0.5 of the whole advance = 3724.3).
+    Macro tailwinds argue for the low arriving in that cluster rather than at 3124: 10Y yield down from 5.31 to 4.93 over 20d, rising breakevens, and managed money net short at −118
+    The expanding gold/silver ratio (68.3→79.4) is the bearish counterweight.
+    Weekly structure is firmly bearish: lower highs since 4755.0 and a BOS below 3955.4
+    The first CHoCH would require a weekly close back above 4242.3, the (ii) high.
+    The 1D window (2026-08-07 to 2026-10-30, 60 bars) begins inside Intermediate wave B
+    The rally that completes B starts with the 2026-08-19 outside-up bar (4378.0 to 4582.8, close 4545.3, 250,482 contracts, the second-highest volume in the window)
+    Price then climbs through 2026-08-21 (4690.4 high, 195,566) to the daily B terminal at 4755.0 on 2026-08-25
+    The weekly dated that top to the 2026-08-24 week
+    The day after the top, 2026-08-26, closed lower on 151,459, and the 2026-08-28 bar broke the structure
+    It fell from 4688.0 to 4495.0 and closed at 4529.9 on 274,603, the heaviest volume in the window
+    That bar is the impulsive signature of a C-wave start
+    Minor 1 ended at 4329.2 on 2026-09-02, a 425.8-pt decline.
+    The daily materially refines Minor 2
+    The weekly placed it at 4488.8, but the daily shows a sharp one-day spike to 4558.5 on 2026-09-03 (209,167)
+    That is a 53.9% retracement of Minor 1
+    It was then rejected immediately on 2026-09-04 and 2026-09-08 (4488.8, 217,162).
+    From 4558.5 the decline subdivides cleanly into five Minute waves:
+    - (i) to 4273.3 on 2026-09-16 (249,081, a long-tailed bar).
+    - (ii) a sharp two-day zigzag to 4439.8 on 2026-09-18.
+    - (iii) to 4143.1 on 2026-09-28
+    That bar was a 172-pt breakdown candle on 229,031, which broke the 4273.3-4439.8 range.
+    - (iv) a 15-bar sideways expanded flat inside 4091.2-4259.0: a=4259.0 on 2026-10-02, b=4091.2 on 2026-10-07, c=4242.3 on 2026-10-12
+    Volume shrank to 102,772-137,939 during this leg, which gives good alternation with the sharp (ii)
+    The overlapping lows at 4091.2/4095.0 left an equal-low liquidity pool.
+    - (v) from 4242.3, breaking that pool on 2026-10-22 (4164.3 to 4036.8 on 214,607)
+    It then swept the weekly A low at 3955.4 and printed 3879.3 on 2026-10-30, closing at 3898.9.
+    The key daily Fibonacci observation is that Minor 3 measured from the true daily Minor 2 (4558.5 - 3879.3 = 679.2) equals 1.595x Minor 1
+    The textbook 1.618x target is 3869.6, and price stopped 9.7 pts from it.
+    Momentum and volume show early exhaustion rather than acceleration:
+    - (v) is only 1.27x (i) (363.0 vs 285.2).
+    - The breakdown below 3955.4 printed on 142,006, below the roughly 160K 60-bar average and well below the 214,607 of 2026-10-22.
+    - Caveat: 2026-10-30 volume is identical to 2026-10-29, so it may be a data artifact.
+    - The 2026-10-28 counter-rally high of 4097.2 left a bearish FVG at 4050.2-4122.3.
+    On the daily, the completed five-wave Minor 3 at 3869-3880 competes with the weekly view that (iii) is still extending
+    Both read lower in Minor 5 of C toward the 3683-3761 HTF cluster
+    A daily close above 4097.2 would favor a Minor 4 bounce toward 4039-4139 (0.236-0.382 of Minor 3)
+    Daily market-structure bias remains bearish: no lower high has been reclaimed since 4558.5, and the last bearish BOS is 3955.4.
+    The 4H window (2026-10-22 08:00 to 2026-10-30 16:00, 40 bars) covers the final leg into the 3879.3 low and the sideways structure that preceded it
+    It opens on a 4107.2 high (2026-10-22 08:00, 66,412), which is the last 4H lower high below the daily 4097.2/4122.3 supply
+    Price then sold to 4000.9 (2026-10-22 20:00) and 3989.1 (2026-10-23 08:00, 75,372 on a long lower wick)
+    That flush was absorbed: from 2026-10-25 to 2026-10-27 04:00, price held a tight 3990.9-4044.0 range for 14 bars on light volume (4,028-45,571)
+    The 2026-10-25 20:00 bar swept the low to 3990.9 and closed 4021.6, and 2026-10-27 04:00 made a higher low at 4001.6
+    The range resolved up on 2026-10-27 08:00 (4024.7 to 4078.6, close 4077.5, 52,082), leaving a bullish FVG of 4044.0-4067.7 between the 2026-10-26 12:00 high and the 2026-10-27 12:00 low
+    The bounce then stalled
+    A spike on 2026-10-28 12:00 reached 4090.0 on 62,412, and 2026-10-28 16:00 printed 4097.2 but closed 4066.6, a bearish rejection exactly at the daily 4097.2 lower-high level
+    The 4078.6-4097.2 area is therefore a three-touch supply cap (4084.1, 4090.0, 4097.2)
+    The rally from 3989.1 to 4097.2 is a choppy, overlapping three-wave move of 108.1 pts
+    Its b leg was 2026-10-27 20:00 to 2026-10-28 00:00, from 4084.1 down to 4040.5
+    Its c leg failed only 13 pts above a
+    That overlap reads as a corrective b-wave or (iv)-type bounce, not a new impulse
+    The decline from 4097.2 has five legs: 4034.4, 4051.1, 4016.3/4000.1, 4021.2, then a capitulation-style drop
+    Bar 2026-10-30 00:00 broke the 3989.1/3990.9 equal lows to 3974.7 (BOS)
+    Then 2026-10-30 08:00 was the window's largest bar: 4009.2 to 3900.9 on 92,015, the highest volume in the window and about 2.9x the 40-bar average of roughly 25.7K
+    It left a bearish FVG of 3912.6-3973.7, with 2026-10-30 12:00 low 3879.3 on 47,168
+    The final bar (2026-10-30 16:00) closed 3898.9, at its high, on just 4,656 (Friday thin session)
+    Momentum and volume on 2026-10-30 08:00 have third-wave personality: an acceleration through structural lows, with the volume peak arriving on the break rather than at the low
+    That argues the 4097.2-3879.3 leg is a sub-wave iii, with a small iv/v still to come
+    It argues against this being an exhausted terminal five
+    Still, the low printed on half the volume of the breakdown bar, and the close was off the low, so a minor fourth-wave bounce into the FVG at 3912.6-3973.7 is likely first
+    The 4H sub-leg 4097.2→3879.3 = 217.9 pts
+    Measured against the 4H first leg 4107.2→3989.1 = 118.1 pts, it is 1.845x, so it is already a dominant leg
+    For both A and B, the critical 4H levels are 3973.7-3989.1 (FVG top and broken equal lows, first resistance) and 4097.2 (the decisive structural high)
+    Below, the levels are 3826.9 (A's (iii)=(i) threshold) and 3799.9/3747.2.
+  Lowest Tf Wave Read:
+    The 30m window (2026-10-29 15:00 to 2026-10-30 16:30, 50 bars) shows a complete five-wave decline from a local high of 4044.3, with the last bar now bouncing off the low
+    The high printed on 2026-10-29 16:00 on 3,405 contracts and sits below the 4H Minuette ii top of 4097.2, so it is an internal lower high.
+    Wave 1 runs from 4044.3 down to 3997.0 (2026-10-30 00:00) through an overlapping overnight grind
+    The 21:00 bar's 5,879 volume was the first notable participation
+    That move is 47.3 pts.
+    Wave 2 is a sharp rally to 4021.2 (01:30, 3,441), a 0.51 retrace
+    The same bar reversed to close at 4001.2, an early bearish tell.
+    Wave 3 runs from 4021.2 to 3900.9 (10:00), which is 120.3 pts, or 2.54x wave 1
+    It carries the window's volume signature:
+    - An internal sub-iv bounce from 3974.7 (03:30, 5,158) to 4009.2 (04:30)
+    The 04:00 bar carried 6,456 and the 4008.6/4009.2 pair forms equal highs.
+    - Breakdown acceleration through 3973.7 (07:30, 4,907), 3963.0 (08:30, 7,338) and 3946.0 (09:00, 11,179).
+    - The climax bar at 09:30 ranged 3956.0-3924.7 on 20,660 contracts, the largest in the window by about 3.4x the window average
+    It was followed by 10:00 (3900.9 low, 17,446).
+    - This sequence left unfilled bearish FVGs at 3964.8-3968.5 and 3956.0-3963.0, plus a partly filled 3930.2-3946.0 gap.
+    Wave 4 is a quick two-bar bounce to 3933.2 (11:00, 9,062), a 0.27 retrace of wave 3
+    It stayed far below the wave 1 low at 3997.0, so there is no overlap.
+    Wave 5 runs from 3933.2 to 3879.3 (15:30), which is 53.9 pts, or 1.14x wave 1, a near-equality fifth
+    It subdivides cleanly:
+    - 3905.7 (11:30)
+    - a bounce to 3912.6 (12:00)
+    - 3888.2 (13:30, after the 13:00 bar on 10,778)
+    - a bounce to 3894.0 (14:30)
+    - a terminal sweep to 3879.3 (15:30, 6,171)
+    Volume at the final low is less than a third of the wave 3 climax, a clear momentum and volume divergence typical of a fifth wave
+    The 3884.0/3885.9/3885.9 equal lows (14:00, 15:00, 16:00) were swept and reclaimed
+    The last bar (16:30) ranged 3881.3-3898.9 and closed at its high on thin Friday-close volume (1,956)
+    That is a bullish reversal print but unconfirmed, because it remains below the 3900.1-3901.4 micro bearish FVG and the 3905.7-3912.6 wave 5 internal resistance.
+    The structural conclusion is that 4044.3 to 3879.3 (165.0 pts) is a finished five at the finest degree
+    A corrective bounce is now statistically favored for both A and B:
+    - Retracement levels: 0.382 = 3942.3, 0.5 = 3961.8, 0.618 = 3981.3.
+    - Supply above: 3926.9-3933.2 (wave 4 high) and 3946.0-3968.5 (the FVG cluster).
+    The two scenarios diverge on how far the bounce can go
+    In A, it is a sub-wave 4 that should stall at or below 3962-3981 and must not reclaim 3997.0-4021.2 decisively, followed by a new low toward 3844/3827
+    In B, Minor 4 should push through 3981.3 and fill toward 4009-4044
+    Losing 3879.3 before any bounce would mean the fifth is extending, with a 1.618x wave 1 projection from 3933.2 at 3856.7, and would favor A.
+  Coherence: transitional
+  Frameworks: Elliott Wave, Fibonacci, Volume Analysis, Fair Value Gaps, Intermarket/Macro (real yields, DXY, COT, gold/silver ratio), Fibonacci Retracement, Fibonacci Extension, Liquidity (Equal Highs/Lows), Intermarket/Macro, Market Structure (BOS/CHoCH), Liquidity, Liquidity / Fair Value Gaps, Liquidity (equal highs/lows)
+
+🎯 SCENARIOS
+────────────────────────────────────────────────────────────
+
+  [A] Primary W4 Zigzag - 30m Five Completes Sub-wave 3 of iii; Sub-4 Bounce 3942-3962 Then Sub-5 to 3844-3827
+      Probability: 42%  |  Bias: BEARISH  |  Invalidation: 4044.3  |  Confirmation: 3856.7
+      Timeframes: 3M, 1M, 1W, 1D, 4H, 30m
+      Frameworks: Elliott Wave, Fibonacci Extension, Volume Analysis, Fair Value Gaps, Market Structure (BOS/CHoCH)
+      🌊 EW: The HTF count is Primary 5 at 5586.2, A 3955.4, B 4755.0, Minor 1 4329.2, Minor 2 4558.5, Minute (i) 4143.1 and (ii) 4242.3. Minuette i ends at 3989.1 and ii at 4097.2 (4H).
+
+The 30m subdivides Minuette iii (from 4097.2) into Subminuette waves. Sub-1 runs from 4097.2 to the area below 4044.3, mostly out of window. Sub-2 is the 4044.3 lower high (2026-10-29 16:00). Sub-3 runs from 4044.3 to 3879.3 (2026-10-30 15:30) and is a clean internal five:
+- 3997.0 (00:00)
+- 4021.2 (01:30)
+- 3900.9 (10:00, the 20,660/17,446 climax)
+- 3933.2 (11:00)
+- 3879.3 on a divergent 6,171
+
+The next waves are a sub-4 bounce capped at 3942-3962 (stronger cap 3981.3), then a sub-5 that takes iii toward 3844.0 and (iii) beyond 3826.9.  |  Impulse  |  Subminuette degree  |  ~60% complete
+      Fib: Sub-3 internal: w1 = 4044.3-3997.0 = 47.3; w3 = 4021.2-3900.9 = 120.3 = 2.54x; w5 = 3933.2-3879.3 = 53.9 = 1.14x w1
+      Fib: Sub-4 bounce: 0.382 of 165.0 = 3942.3; 0.5 = 3961.8 (inside 3956.0-3968.5 FVG cluster)
+      Fib: Sub-5 = 0.618x sub-3 from ~3950: 3950-102.0 = 3848.0; aligns with iii = 1.0x i at 3844.0
+      Fib: (iii) minimum to beat (i): 3826.9; extended iii 1.618x = 3687.5; Minor 3 = 2.0x Minor 1 = 3706.9
+      ⚠ EW violations: none. The internal wave 4 (3933.2) never overlapped the wave 1 low (3997.0), and wave 3 is the longest wave. The carried-over concern remains: (iii) must still exceed 3826.9 (52.4 pts lower).
+            The 30m sharpens A's timing without changing its direction. The 4044.3-3879.3 decline is an unusually clean
+      five-wave move. Wave 3 is 2.54x wave 1 and carried the 20,660 and 17,446 climax bars at 09:30 and 10:00. Wave 5
+      equals about 1.14x wave 1 on a third of the climax volume. A completed five on this degree in A is sub-wave 3 of
+      Minuette iii, not the end of the move. The 4H had already flagged that the breakdown bar was mid-wave, and the 30m
+      confirms the climax sat inside internal wave 3, with the final leg divergent. So the next expected move is a sub-4
+      bounce, which A and B share. This is why the 30m adds discrimination power rather than a change in direction. A
+      expects the bounce to fail at the 3942.3-3961.8 retrace inside the stacked bearish FVGs (3956.0-3968.5). It must
+      not decisively retake the 3974.7-3984.5 broken demand, now flipped to resistance. The prior 4H continuation
+      invalidation of 3974.7 is effectively refined to 3981.3 (0.618). A 30m close above it argues the larger iii, not
+      just sub-3, is finished. A hard invalidation of this subdivision is 4044.3. Above it the move hands over to B's
+      Minor 4. Because the 30m inserts sub-waves between ii (4097.2) and the tip, the degree narrows to Subminuette. The
+      macro conflict persists. Falling yields (4.93) and crowded COT shorts (-118) favor the shallow end of the targets
+      (3827-3844, then 3707-3747). The probability is trimmed by 1 point to 42%: the clean divergent five slightly
+      raises the odds that the larger degree also completed.
+
+  [B] Degree Challenge - Intermediate W4 Flat; 30m Confirms Minor 3 Five Complete at 3879.3, Minor 4 to 3981-4044
+      Probability: 33%  |  Bias: BULLISH  |  Invalidation: 3509.9  |  Confirmation: 3981.3
+      Timeframes: 3M, 1M, 1W, 1D, 4H, 30m
+      Frameworks: Elliott Wave, Fibonacci Retracement, Volume Analysis, Liquidity (equal lows sweep), Intermarket/Macro, Sentiment/COT
+      🌊 EW: Intermediate W3 tops at 5586.2. The W4 flat has A at 3955.4 and B at 4755.0, and C is unfolding with Minor 1 at 4329.2 and Minor 2 at 4558.5. Minute (iv) of Minor 3 ends at 4242.3.
+
+Minute (v) breaks into Minuette waves: i at 3989.1 and ii at 4097.2. The 30m corrects the 4H labels for the rest. Minuette iii ends at 3900.9 (2026-10-30 10:00, the volume climax). Minuette iv is at 3933.2 (11:00), not the 3912.6 the 4H used.
+
+Minuette v runs from 3933.2 to 3879.3 (15:30) and subdivides into Subminuette waves:
+- i: 3905.7 (11:30)
+- ii: 3912.6 (12:00)
+- iii: 3888.2 (13:30)
+- iv: 3894.0 (14:30)
+- v: 3879.3, the sweep of the 3884-3886 equal lows on fading volume
+
+This completes Minor 3. The 16:30 close at its 3898.9 high is the first sign of Minor 4, which targets 3961.8-4013.9 with a cap at 4044.3/4097.2 below Minor 1 at 4329.2. Minor 5 then makes a final low near 3747-3837.  |  Flat (3-3-5)  |  Subminuette degree  |  ~92% complete
+      Fib: Minuette v = 3933.2-3879.3 = 53.9 < iii (4097.2-3900.9 = 196.3): valid
+      Fib: Sub-v internal: i = 27.5, iii = 3912.6-3888.2 = 24.4, v = 3894.0-3879.3 = 14.7; iv 3894.0 below i low 3905.7, no overlap
+      Fib: Minor 3 = 4558.5-3879.3 = 679.2 = 1.595x Minor 1; 1.618x = 3869.6 (9.7 pts away)
+      Fib: Minor 4: 0.618 of 4044.3-3879.3 = 3981.3; 0.618 of 4097.2-3879.3 = 4013.9; 0.236 Minor 3 = 4039.6
+      Fib: Minor 5 = 0.618x Minor 1 from ~4010: 4010-263.1 = 3746.9 (matches C = 0.618A 3747.2)
+      ⚠ EW violations: none. Concern: the sub-v internal wave iii (24.4) is shorter than wave i (27.5). That is valid only because wave v (14.7) is shorter still, which makes the terminal fifth a compressed, almost ending-diagonal-like leg.
+            The 30m materially improves B's internal structure, which the 4H had left strained. The 4H forced a 33-pt
+      fifth inside a single bar. On the 30m, the true Minuette iv is the 3933.2 bounce at 11:00, and the fifth (53.9
+      pts) visibly subdivides into five Subminuette waves. Volume behaves as a completed impulse should. The climax
+      (20,660/17,446) sits in iii, and the final sweep of the triple equal lows (3884.0/3885.9) printed only 6,171. The
+      last bar closed at its high, a liquidity grab and reclaim typical of a terminal low. Minor 3 at 679.2 pts sits
+      within 10 pts of the 1.618x Minor 1 projection. The sentiment washout (COT -118) and falling yields agree. The
+      remaining weakness is the compressed fifth, which mirrors the proportion issue the 4H raised. Also, A explains the
+      same five as an internal sub-3, so the evidence is shared. The discriminator is the depth of the bounce. A 30m
+      close above 3981.3 (0.618 of the 4044.3 leg), reclaiming the 3974.7-3984.5 flip zone, then a move through 4021.2
+      favors Minor 4 toward 4013.9-4044.3. A break below 3879.3 before 3933.2 is reclaimed means the fifth is extending.
+      Below 3826.9, the extended-(iii) case of A dominates, though B still survives above 3509.9 at the Intermediate
+      level. Because the 30m subdivides the Minuette v leg between 3933.2 and 3879.3, the degree narrows to Subminuette.
+      The probability rises by 1 point to 33% on the cleaner internal count.
+      ⧗ last refined on 3M — 5 finer timeframe(s) added nothing to this count
+
+  [C] Cycle Top - Blow-off Ends Cycle Advance; Deeper ABC to 0.618 Retrace 2970-3285
+      Probability: 25%  |  Bias: BEARISH  |  Invalidation: 4755.0  |  Confirmation: 3509.9
+      Timeframes: 3M, 1M, 1W, 1D, 4H, 30m
+      Frameworks: Elliott Wave, Fibonacci Retracement, Volume Analysis, Intermarket/Macro
+      🌊 EW: Larger degree. 5586.2 (2026-03-31) ends a Cycle-degree fifth wave, with the 1810.8 (2023-03-31) base as the final W4 low of the multi-year advance. The decline is Cycle wave A (or the start of a larger correction), subdivided as a/b/c: a=3955.4, b=4755.0, c developing toward 3124-3285, then a multi-quarter B/C phase.  |  Zigzag (5-3-5)  |  Cycle degree  |  ~30% complete
+      Fib: Advance 1810.8-5586.2 = 3775.4; 0.618 retrace = 5586.2-2333.2 = 3253.0
+      Fib: c = 1.0xa: 4755.0-1630.8 = 3124.2
+      Fib: c = 1.618xa: 4755.0-2638.6 = 2116.4 (extreme, low weight)
+      Fib: Unfilled FVG 2801.8-2970.4 as deep magnet
+            This scenario challenges degree on the bearish side. The advance went vertical: Q1 2026 alone ranged 1266.5
+      pts, more than the entire 2023 range. The top quarter's volume collapsed to 6.08M even as price spiked, and the
+      bar reversed 841 pts from its high, the kind of signature typical of a higher-degree terminal fifth, not merely a
+      Primary one. The gold/silver ratio jumping from 68.3 to 79.4 shows silver breaking down sharply, a broad metals
+      risk-off signal that often accompanies larger-degree tops. The decline has now erased the 0.382 (4163.7) retrace
+      of the whole advance in under three quarters, so momentum favors a deep target. The c=a projection of 3124.2 and
+      the 0.618 retrace of 3253.0 cluster with the unfilled 3132.5-3263.9 FVG. Conflicts: macro real-yield conditions
+      are a positive tailwind and COT positioning is already short, both of which argue against a protracted
+      Cycle-degree bear phase. There is also no 3M data before 2023 here to verify the full Cycle structure. Hence the
+      low weight. Confirmation is a quarterly close below 3509.9, rejecting the prior W4 zone. Invalidation is a move
+      above 4755.0. [1M] The 1M view adds no new degree evidence. The January 2026 top printed on lower volume (6.08M)
+      than the October 2025 peak (7.91M), a divergence consistent with a terminal fifth at either degree. Light
+      corrective volume (2.6-3.7M) slightly argues against a Cycle bear, but the expanding G/S ratio offsets that.
+      Confirmation remains a sustained break below 3509.9 and invalidation remains above 4755.0. Pivot dates on the 1M
+      are 2026-01-01, 2026-06-01, 2026-08-01 and 2026-10-01. [1W] 1W adds nothing that re-degrees the top. The
+      2026-01-26 blow-off (1.95M, 841-pt reversal) fits a terminal fifth at either degree. The three-wave weekly A leg
+      mildly argues against an impulsive Cycle-bear start, but the accelerating Minor 3 (930K, close at low) and the
+      expanding G/S ratio offset that. Confirmation remains below 3509.9; invalidation remains above 4755.0. Weekly
+      pivot dates: 5 at 2026-01-26, a at 2026-06-29, b at 2026-08-24, c at 2026-10-26. [1D] The 1D adds no degree
+      evidence for a Cycle top. The 3955.4 break on below-average volume (142,006) and the clean five-wave Minor 3 fit a
+      C-wave at either degree. The Cycle reading still needs a sustained break below 3509.9; invalidation stays above
+      4755.0 (daily date 2026-08-25). [4H] The 4H adds no evidence that re-degrees the 5586.2 top. The high-volume
+      3989.1 breakdown (92,015 on 2026-10-30 08:00) fits a C-wave or a Cycle c-wave equally. Confirmation still requires
+      a sustained break below 3509.9; invalidation is above 4755.0. [30m] The 30m adds nothing that changes the degree
+      of the 5586.2 top. The completed five from 4044.3 to 3879.3, with a divergent low, fits a C wave or a Cycle c wave
+      equally. Confirmation still requires a sustained break below 3509.9, and invalidation remains above 4755.0.
+  ⚠ 1 signal(s) withheld — they oppose this run's lead scenario (still recorded and backtested)
+
+📡 SIGNALS — SWING
+────────────────────────────────────────────────────────────
+
+  🆕 🔴 SHORT  |  NEW  |  SWING  |  TREND_FOLLOWING  |  Confidence: 38%
+    🌊 Wave context: Primary W4 zigzag, Intermediate C, Minor 3, Minute (iii), Minuette iii. Subminuette 3 completed 4044.3 to 3879.3. Short the Subminuette 4 bounce for sub-5 and the extension of (iii).
+    Entry: 3961.8–3981.27
+    📌 Based on: demand_zone [30m] formed 2026-10-30 03:30
+    Stop: 4027.2  |  Targets: [$3,827, $3,747, $3,707]
+    R:R blended 3.8 / best 5.98  |  Risk: 55.65pts
+    📐 Entry model: ew_count_fib_retrace
+    🎯 Trigger (ew_count): Scenario A reads the clean 30m five from 4044.3 to 3879.3 as Subminuette 3 of Minuette iii, not a completed Minor 3. The next expected move is a sub-4 bounce into the stacked bearish FVGs at 3956.0-3968.5 and the broken-demand flip at 3974.7-3984.5. Limit sells sit at the 0.5 and 0.618 retraces of sub-3. Minute (iii) must still exceed 3826.9 so that it is not shorter than (i).
+       Confirm TF: 30m
+       📏 wave_invalidation_price: $4,021.20
+       📏 wave_invalidation_rule: count_invalidation_new_high
+       📏 active_wave_start_price: $4,044.30
+       📏 active_wave_end_price: $3,879.30
+       📏 active_wave_label: Subminuette Wave 3 of Minuette iii
+       📏 wave_degree: Subminuette
+       📏 entry_levels: [{'price': 3961.8, 'fib_ratio': '0.5', 'size_pct': 0.5, 'stated_price': None}, {'price': 3981.27, 'fib_ratio': '0.618', 'size_pct': 0.5, 'stated_price': 3981.3}]
+       📏 alternate_count_caution_price: $3,997.00
+       📏 alternate_count_description: Scenario B: Minor 3 finished at 3879.3 as a completed Minuette v. The bounce would then be Minor 4, heading to 4013.9-4044.3 and possibly 4039.6-4097.2. A move through 3997.0 (the sub-3 wave-1 low) overlaps and favors B.
+       ✗ Setup dies if: close_below $3,827  — If price breaks below 3826.9 before the bounce reaches 3961.8, the sub-4 entry is skipped. (iii) has already extended, so re-evaluate entries at the shallower retraces.
+    Valid: 14d
+    Management: (1) After T1 at 3826.9 fills, move the stop to breakeven at about 3971. After T2, trail it to the sub-4 high. (2) Caution level 3997.0: a 30m close above it means overlap with sub-wave 1 and favors Scenario B's Minor 4. Cut the position by 50% there; the full stop is at 4027.2 (4021.2 + buffer). (3) Partial exits: 40% at 3826.9, 35% at 3747.2 (C=0.618A), 25% at 3706.9 (Minor 3 = 2.0x Minor 1).
+
+💬 TELEGRAM
+────────────────────────────────────────────────────────────
+  📊 *?* | $3,899
+🔴 [A] Primary W4 Zigzag - 30m Five Completes Sub-wave 3  — 42%
+🟢 [B] Degree Challenge - Intermediate W4 Flat; 30m Confi — 33%
+🔴 [C] Cycle Top - Blow-off Ends Cycle Advance; Deeper AB — 25%
+
+*— SWING —*
+🔻 *SHORT* (Primary W4 zigzag, Intermediate C, Minor 3, Minute (iii), Minuette iii. Subminuette 3 completed 4044.3 to 3879.3. Short the Subminuette 4 bounce for sub-5 and the extension of (iii).) [trend_following]
+  Entry $3,962–$3,981 | Stop $4,027
+  Targets: $3,827 / $3,747 / $3,707
+  RR 5.98:1 | Conf 38%
+  📐 `ew_count_fib_retrace`
+  📌 Zone: demand_zone (30m)
+  ⚠️ _Scenario A reads the clean 30m five from 4044.3 to 3879.3 as Subminuette 3 of Minuette iii, not a completed Minor 3. The next expected move is a sub-4 bounce into the stacked bearish FVGs at 3956.0-3968.5 and the broken-demand flip at 3974.7-3984.5. Limit sells sit at the 0.5 and 0.618 retraces of sub-3. Minute (iii) must still exceed 3826.9 so that it is not shorter than (i)._
+
+════════════════════════════════════════════════════════════
+
+  📁 Saved: 20261101.json (2 signals)
+[2026-11-01T04:43:24]   ✓ XAUUSD recorded
+[2026-11-01T04:43:24] → importing live runs into the scored sample
+  ⚠ skipping _history/BTC/ — Unknown symbol: 'BTC'. Available: BTCUSD, CORN, CRUDE_OIL, ETHUSD, NASUSD, SOLUSD, SPXUSD, WHEAT, XAGUSD, XAUUSD
+
+symbol      runs   new  known  distinct days
+──────────────────────────────────────────────
+BTCUSD        13     0     13             11
+           ℹ 13 runs across 11 day(s) (1.2/day) — repeat runs share their forward window and
+             are ONE observation ensembled, not several
+SPXUSD         7     0      7              7
+XAUUSD         7     0      7              7
+
+imported 0 run(s) spanning 25 distinct day(s)
+[2026-11-01T04:43:24]   ✓ live runs imported
+[2026-11-01T04:43:24] → scoring the signal layer
+
+════════════════════════════════════════════════════════════════════════════════
+  BACKTEST — BTCUSD
+  Store: _backtest_history  |  Ticker: BTC-USD  |  Limit: 50
+════════════════════════════════════════════════════════════════════════════════
+
+  Found 3 signals, backtesting...
+
+
+────────────────────────────────────────────────────────────────────────────────
+  INDIVIDUAL RESULTS (3)
+────────────────────────────────────────────────────────────────────────────────
+
+  ID         Dir    Hz         Model                     Entry     Stop     Exit Outcome                      R  Bars  AsOf        
+  ────────── ────── ────────── ────────────────────── ──────── ──────── ──────── ────────────────────── ─────── ─────  ────────────
+  🔴BTCUSD_SWI SHORT  swing      legacy                  $84,953  $85,734  $85,734 STOP_LOSS               -1.00R     3  2026-10-01  
+  🔴BTCUSD_INT SHORT  intraday   legacy                  $83,334  $84,571  $84,571 STOP_LOSS               -1.00R     1  2026-10-01  
+  •BTCUSD_SWI ?      swing      ew_count_fib_retrace          —        —        — NO_DATA                 +0.00R     0  2026-11-01  
+
+────────────────────────────────────────────────────────────────────────────────
+  AGGREGATE PERFORMANCE — BTCUSD
+────────────────────────────────────────────────────────────────────────────────
+
+  Completed trades:  2
+  Win rate:          0.0%  (0W / 2L)
+  Average R:         -1.00R
+  Total R:           -2.00R
+  Profit factor:     0.00
+  Avg win:           +0.00R
+  Avg loss:          -1.00R
+  Avg MFE:           0.32R
+  Avg MAE:           1.83R
+  Avg bars held:     2
+
+  By outcome:
+    STOP_LOSS: 2
+
+  By horizon:
+    Category                    N   Win%    AvgR     TotR
+    ──────────────────────── ──── ────── ─────── ────────
+    intraday                    1   0.0%  -1.00R   -1.00R
+    swing                       1   0.0%  -1.00R   -1.00R
+
+  By context:
+    Category                    N   Win%    AvgR     TotR
+    ──────────────────────── ──── ────── ─────── ────────
+    counter_trend               1   0.0%  -1.00R   -1.00R
+    trend_following             1   0.0%  -1.00R   -1.00R
+
+  ℹ Need ≥10 completed trades for assessment (have 2)
+
+  Signal reach rate: 3/3 (100%) — 0 never reached, 0 invalidated before entry
+
+════════════════════════════════════════════════════════════════════════════════
+
+
+════════════════════════════════════════════════════════════════════════════════════
+  STOP PLACEMENT — BTCUSD: does the structural stop beat a fixed one?
+  25 recorded signal(s) from _history
+════════════════════════════════════════════════════════════════════════════════════
+
+  structural stop distance: median 1.27% (range 0.35–2.81%)
+
+          stop    n  stopped out    mean R   total R   paired Δ       t
+  ────────────────────────────────────────────────────────────────────────────────
+    structural   12            8    -0.07R    -0.87R          —       —
+    fixed 0.5%   12            9    -0.22R    -2.66R     +0.14R   +0.62
+    fixed 1.0%   12            8    -0.03R    -0.39R     -0.04R   -0.12
+fixed 1.27% ←matched   12            7    +0.21R    +2.51R     -0.26R   -0.56
+    fixed 2.0%   12            7    -0.10R    -1.14R     +0.02R   +0.06
+    fixed 3.0%   11            6    -0.22R    -2.41R     +0.01R   +0.01
+
+  Paired Δ is (structural − fixed) per signal; positive favours the wave count.
+  Read the ←matched row (1.27%) and ignore the rest: it is distance-matched to the
+    structural median, so it isolates PLACEMENT. The wider rows flatter the wave count
+    mechanically — R divides by risk, so a wider stop scores lower R for the same move.
+  ⚠ n=12. A paired test needs ~20-30 to be worth reading; below that this is a
+    pipeline check, not a result.
+  ⚠ Same-regime caveat applies: these trades share one market period, so they are
+    not 12 independent tests of stop placement.
+
+════════════════════════════════════════════════════════════════════════════════
+  BACKTEST — BTCUSD
+  Store: _history  |  Ticker: BTC-USD  |  Limit: 50
+════════════════════════════════════════════════════════════════════════════════
+
+  Found 25 signals, backtesting...
+
+
+────────────────────────────────────────────────────────────────────────────────
+  INDIVIDUAL RESULTS (25)
+────────────────────────────────────────────────────────────────────────────────
+
+  ID         Dir    Hz         Model                     Entry     Stop     Exit Outcome                      R  Bars
+  ────────── ────── ────────── ────────────────────── ──────── ──────── ──────── ────────────────────── ─────── ─────
+  ⚪BTCUSD_SWI ?      swing      ew_count_fib_retrace          —        —        — NEVER_REACHED           +0.00R     0
+  ⚪BTCUSD_SWI ?      swing      ew_count_fib_retrace          —        —        — NEVER_REACHED           +0.00R     0
+  ⚪BTCUSD_SWI ?      swing      ew_count_fib_retrace          —        —        — NEVER_REACHED           +0.00R     0
+  ⚪BTCUSD_INT ?      intraday   ew_count_at_market            —        —        — NEVER_REACHED           +0.00R     0
+  🟢BTCUSD_SWI LONG   swing      legacy                  $77,322  $75,580  $80,506 TRAILING_STOP           +1.54R     9
+  🟢BTCUSD_INT LONG   intraday   legacy                  $76,464  $76,112  $76,464 TRAILING_STOP           +0.98R     4
+  ⚪BTCUSD_SWI ?      swing      ew_count_fib_retrace          —        —        — NEVER_REACHED           +0.00R     0
+  ⚪BTCUSD_SWI ?      swing      ew_count_fib_retrace          —        —        — NEVER_REACHED           +0.00R     0
+  ⚪BTCUSD_SWI ?      swing      ew_count_fib_retrace          —        —        — NEVER_REACHED           +0.00R     0
+  ⚪BTCUSD_SWI ?      swing      ew_count_fib_retrace          —        —        — NEVER_REACHED           +0.00R     0
+  ⚪BTCUSD_SWI ?      swing      ew_count_fib_retrace          —        —        — NEVER_REACHED           +0.00R     0
+  ⚪BTCUSD_SWI ?      swing      ew_count_fib_retrace          —        —        — NEVER_REACHED           +0.00R     0
+  🔴BTCUSD_INT SHORT  intraday   legacy                  $79,865  $81,367  $81,367 STOP_LOSS               -1.00R     1
+  ⚪BTCUSD_SWI ?      swing      ew_count_fib_retrace          —        —        — NEVER_REACHED           +0.00R     0
+  🔴BTCUSD_INT SHORT  intraday   legacy                  $78,938  $79,275  $79,275 STOP_LOSS               -1.00R     1
+  ⚪BTCUSD_SWI ?      swing      ew_count_fib_retrace          —        —        — NEVER_REACHED           +0.00R     0
+  🔴BTCUSD_INT SHORT  intraday   legacy                  $80,160  $80,659  $80,659 STOP_LOSS               -1.00R     1
+  🔴BTCUSD_SWI LONG   swing      legacy                  $78,038  $75,974  $75,974 STOP_LOSS               -1.00R     7
+  🔴BTCUSD_INT LONG   intraday   legacy                  $76,920  $76,243  $76,243 STOP_LOSS               -1.00R     2
+  🔴BTCUSD_SWI LONG   swing      legacy                  $80,515  $79,971  $79,971 STOP_LOSS               -1.00R    41
+  🔴BTCUSD_SWI LONG   swing      legacy                  $80,899  $79,345  $79,345 STOP_LOSS               -1.00R    96
+  🟢BTCUSD_INT SHORT  intraday   legacy                  $84,327  $85,239  $83,420 TRAILING_STOP           +1.09R     3
+  🔴BTCUSD_SWI LONG   swing      legacy                  $82,313  $80,202  $80,202 STOP_LOSS               -1.00R    15
+  🟢BTCUSD_INT SHORT  intraday   legacy                  $83,875  $84,237  $82,584 TRAILING_STOP           +3.52R     2
+  🔴BTCUSD_SWI LONG   swing      legacy                  $81,656  $80,481  $80,481 STOP_LOSS               -1.00R    26
+
+────────────────────────────────────────────────────────────────────────────────
+  AGGREGATE PERFORMANCE — BTCUSD
+────────────────────────────────────────────────────────────────────────────────
+
+  Completed trades:  13
+  Win rate:          30.8%  (4W / 9L)
+  Average R:         -0.14R
+  Total R:           -1.87R
+  Profit factor:     0.79
+  Avg win:           +1.78R
+  Avg loss:          -1.00R
+  Avg MFE:           2.51R
+  Avg MAE:           1.65R
+  Avg bars held:     16
+
+  By outcome:
+    STOP_LOSS: 9
+    TRAILING_STOP: 4
+
+  By horizon:
+    Category                    N   Win%    AvgR     TotR
+    ──────────────────────── ──── ────── ─────── ────────
+    intraday                    7  42.9%  +0.23R   +1.59R
+    swing                       6  16.7%  -0.58R   -3.46R
+
+  By context:
+    Category                    N   Win%    AvgR     TotR
+    ──────────────────────── ──── ────── ─────── ────────
+    counter_trend               5  40.0%  +0.32R   +1.61R
+    trend_following             8  25.0%  -0.43R   -3.48R
+
+  By lead alignment:
+    Category                    N   Win%    AvgR     TotR
+    ──────────────────────── ──── ────── ─────── ────────
+    aligned_with_lead           9  22.2%  -0.50R   -4.48R
+    contradicts_lead            4  50.0%  +0.65R   +2.61R
+
+────────────────────────────────────────────────────────────────────────────────
+  ASSESSMENT
+────────────────────────────────────────────────────────────────────────────────
+
+  ❌ NOT PROFITABLE — -1.87R over 13 trades
+     Win rate 30.8% too low.
+     Avg MAE 1.6R — stops may be too wide.
+
+  Signal reach rate: 13/25 (52%) — 12 never reached, 0 invalidated before entry
+
+════════════════════════════════════════════════════════════════════════════════
+
+[2026-11-01T04:43:46]   ✓ BTCUSD scored
+[2026-11-01T04:43:46]       Completed trades:  13
+[2026-11-01T04:43:46]       Total R:           -1.87R
+[2026-11-01T04:43:46]       contradicts_lead            4  50.0%  +0.65R   +2.61R
+
+════════════════════════════════════════════════════════════════════════════════
+  BACKTEST — SPXUSD
+  Store: _backtest_history  |  Ticker: ^GSPC  |  Limit: 50
+════════════════════════════════════════════════════════════════════════════════
+
+  Found 5 signals, backtesting...
+
+
+────────────────────────────────────────────────────────────────────────────────
+  INDIVIDUAL RESULTS (5)
+────────────────────────────────────────────────────────────────────────────────
+
+  ID         Dir    Hz         Model                     Entry     Stop     Exit Outcome                      R  Bars  AsOf        
+  ────────── ────── ────────── ────────────────────── ──────── ──────── ──────── ────────────────────── ─────── ─────  ────────────
+  🟢SPXUSD_swi SHORT  swing      legacy                   $7,749   $7,783   $7,606 TRAILING_STOP           +4.31R     9  2026-09-01  
+  🔴SPXUSD_int SHORT  intraday   legacy                   $7,638   $7,703   $7,703 STOP_LOSS               -1.00R     2  2026-09-01  
+  🔴SPXUSD_INT SHORT  intraday   legacy                   $7,714   $7,734   $7,734 STOP_LOSS               -1.00R     2  2026-10-01  
+  •SPXUSD_SWI ?      swing      ew_count_fib_retrace          —        —        — NO_DATA                 +0.00R     0  2026-11-01  
+  •SPXUSD_INT ?      intraday   ew_count_fib_retrace          —        —        — NO_DATA                 +0.00R     0  2026-11-01  
+
+────────────────────────────────────────────────────────────────────────────────
+  AGGREGATE PERFORMANCE — SPXUSD
+────────────────────────────────────────────────────────────────────────────────
+
+  Completed trades:  3
+  Win rate:          33.3%  (1W / 2L)
+  Average R:         +0.77R
+  Total R:           +2.31R
+  Profit factor:     2.15
+  Avg win:           +4.31R
+  Avg loss:          -1.00R
+  Avg MFE:           1.67R
+  Avg MAE:           1.53R
+  Avg bars held:     4
+
+  By outcome:
+    STOP_LOSS: 2
+    TRAILING_STOP: 1
+
+  By horizon:
+    Category                    N   Win%    AvgR     TotR
+    ──────────────────────── ──── ────── ─────── ────────
+    intraday                    2   0.0%  -1.00R   -2.00R
+    swing                       1 100.0%  +4.31R   +4.31R
+
+  ℹ Need ≥10 completed trades for assessment (have 3)
+
+  Signal reach rate: 5/5 (100%) — 0 never reached, 0 invalidated before entry
+
+════════════════════════════════════════════════════════════════════════════════
+
+
+════════════════════════════════════════════════════════════════════════════════════
+  STOP PLACEMENT — SPXUSD: does the structural stop beat a fixed one?
+  12 recorded signal(s) from _history
+════════════════════════════════════════════════════════════════════════════════════
+
+  structural stop distance: median 0.43% (range 0.18–1.15%)
+
+          stop    n  stopped out    mean R   total R   paired Δ       t
+  ────────────────────────────────────────────────────────────────────────────────
+    structural   12            8    +0.51R    +6.13R          —       —
+fixed 0.43% ←matched   12            7    +1.28R   +15.39R     -0.77R   -1.13
+    fixed 0.5%   11            7    +0.83R    +9.12R     -0.61R   -1.24
+    fixed 1.0%    9            6    -0.09R    -0.80R     +0.23R   +0.68
+    fixed 2.0%    7            3    -0.13R    -0.89R     +0.59R   +0.96
+    fixed 3.0%    3            0    +0.22R    +0.67R     +0.27R   +0.37
+
+  Paired Δ is (structural − fixed) per signal; positive favours the wave count.
+  Read the ←matched row (0.43%) and ignore the rest: it is distance-matched to the
+    structural median, so it isolates PLACEMENT. The wider rows flatter the wave count
+    mechanically — R divides by risk, so a wider stop scores lower R for the same move.
+  ⚠ n=12. A paired test needs ~20-30 to be worth reading; below that this is a
+    pipeline check, not a result.
+  ⚠ Same-regime caveat applies: these trades share one market period, so they are
+    not 12 independent tests of stop placement.
+
+════════════════════════════════════════════════════════════════════════════════
+  BACKTEST — SPXUSD
+  Store: _history  |  Ticker: ^GSPC  |  Limit: 50
+════════════════════════════════════════════════════════════════════════════════
+
+  Found 12 signals, backtesting...
+
+
+────────────────────────────────────────────────────────────────────────────────
+  INDIVIDUAL RESULTS (12)
+────────────────────────────────────────────────────────────────────────────────
+
+  ID         Dir    Hz         Model                     Entry     Stop     Exit Outcome                      R  Bars
+  ────────── ────── ────────── ────────────────────── ──────── ──────── ──────── ────────────────────── ─────── ─────
+  🔴SPXUSD_swi SHORT  swing      legacy                   $7,741   $7,729   $7,729 STOP_LOSS               +1.00R     1
+  🔴SPXUSD_int SHORT  intraday   legacy                   $7,657   $7,709   $7,709 STOP_LOSS               -1.00R     1
+  🔴SPXUSD_swi SHORT  swing      legacy                   $7,718   $7,768   $7,768 STOP_LOSS               -1.00R    19
+  🟢SPXUSD_int SHORT  intraday   legacy                   $7,715   $7,731   $7,636 TRAILING_STOP           +3.67R     3
+  🔴SPXUSD_swi SHORT  swing      legacy                   $7,657   $7,693   $7,693 STOP_LOSS               -1.00R     2
+  🔴SPXUSD_int SHORT  intraday   legacy                   $7,676   $7,689   $7,689 STOP_LOSS               -1.00R     1
+  🔴SPXUSD_swi SHORT  swing      legacy                   $7,699   $7,768   $7,768 STOP_LOSS               -1.00R     1
+  🔴SPXUSD_swi SHORT  swing      legacy                   $7,724   $7,794   $7,794 STOP_LOSS               -1.00R    11
+  🟢SPXUSD_int SHORT  intraday   legacy                   $7,746   $7,761   $7,724 TRAILING_STOP           +1.49R     2
+  🟢SPXUSD_swi SHORT  swing      legacy                   $7,821   $7,856   $7,659 TRAILING_STOP           +4.78R    10
+  🟢SPXUSD_int SHORT  intraday   legacy                   $7,821   $7,856   $7,720 TRAILING_STOP           +2.19R     6
+  🔴SPXUSD_swi SHORT  swing      legacy                   $7,727   $7,743   $7,743 STOP_LOSS               -1.00R     2
+
+────────────────────────────────────────────────────────────────────────────────
+  AGGREGATE PERFORMANCE — SPXUSD
+────────────────────────────────────────────────────────────────────────────────
+
+  Completed trades:  12
+  Win rate:          41.7%  (5W / 7L)
+  Average R:         +0.51R
+  Total R:           +6.13R
+  Profit factor:     1.88
+  Avg win:           +2.63R
+  Avg loss:          -1.00R
+  Avg MFE:           2.54R
+  Avg MAE:           1.79R
+  Avg bars held:     5
+
+  By outcome:
+    STOP_LOSS: 8
+    TRAILING_STOP: 4
+
+  By horizon:
+    Category                    N   Win%    AvgR     TotR
+    ──────────────────────── ──── ────── ─────── ────────
+    intraday                    5  60.0%  +1.07R   +5.35R
+    swing                       7  28.6%  +0.11R   +0.78R
+
+────────────────────────────────────────────────────────────────────────────────
+  ASSESSMENT
+────────────────────────────────────────────────────────────────────────────────
+
+  ✅ PROFITABLE — +6.13R over 12 trades, PF 1.88
+
+  Signal reach rate: 12/12 (100%) — 0 never reached, 0 invalidated before entry
+
+════════════════════════════════════════════════════════════════════════════════
+
+[2026-11-01T04:44:01]   ✓ SPXUSD scored
+[2026-11-01T04:44:01]       Total R:           +2.31R
+[2026-11-01T04:44:01]       Completed trades:  12
+[2026-11-01T04:44:01]       Total R:           +6.13R
+
+════════════════════════════════════════════════════════════════════════════════
+  BACKTEST — XAUUSD
+  Store: _backtest_history  |  Ticker: GC=F  |  Limit: 50
+════════════════════════════════════════════════════════════════════════════════
+
+  Found 4 signals, backtesting...
+
+
+────────────────────────────────────────────────────────────────────────────────
+  INDIVIDUAL RESULTS (4)
+────────────────────────────────────────────────────────────────────────────────
+
+  ID         Dir    Hz         Model                     Entry     Stop     Exit Outcome                      R  Bars  AsOf        
+  ────────── ────── ────────── ────────────────────── ──────── ──────── ──────── ────────────────────── ─────── ─────  ────────────
+  🟢XAUUSD_SWI SHORT  swing      legacy                   $4,259   $4,258   $3,902 TRAILING_STOP          +224.02R   125  2026-10-01  
+  ⚪XAUUSD_INT ?      intraday   ew_count_fib_retrace          —        —        — INVALIDATED_BEFORE_ENTRY  +0.00R     0  2026-10-01  
+  •XAUUSD_SWI ?      swing      ew_count_fib_retrace          —        —        — NO_DATA                 +0.00R     0  2026-11-01  
+  •XAUUSD_INT ?      intraday   ew_count_fib_retrace          —        —        — NO_DATA                 +0.00R     0  2026-11-01  
+
+────────────────────────────────────────────────────────────────────────────────
+  AGGREGATE PERFORMANCE — XAUUSD
+────────────────────────────────────────────────────────────────────────────────
+
+  Completed trades:  1
+  Win rate:          100.0%  (1W / 0L)
+  Average R:         +224.02R
+  Total R:           +224.02R
+  Profit factor:     inf
+  Avg win:           +224.02R
+  Avg loss:          0.00R
+  Avg MFE:           253.13R
+  Avg MAE:           0.00R
+  Avg bars held:     125
+
+  By outcome:
+    TRAILING_STOP: 1
+
+  ℹ Need ≥10 completed trades for assessment (have 1)
+
+  Signal reach rate: 3/4 (75%) — 0 never reached, 1 invalidated before entry
+
+════════════════════════════════════════════════════════════════════════════════
+
+
+════════════════════════════════════════════════════════════════════════════════════
+  STOP PLACEMENT — XAUUSD: does the structural stop beat a fixed one?
+  11 recorded signal(s) from _history
+════════════════════════════════════════════════════════════════════════════════════
+
+  structural stop distance: median 0.65% (range 0.11–2.59%)
+
+          stop    n  stopped out    mean R   total R   paired Δ       t
+  ────────────────────────────────────────────────────────────────────────────────
+    structural    8            0    +4.19R   +33.50R          —       —
+    fixed 0.5%    8            0    +4.63R   +37.01R     -0.44R   -0.36
+fixed 0.65% ←matched    8            0    +3.84R   +30.73R     +0.35R   +0.30
+    fixed 1.0%    8            0    +2.72R   +21.78R     +1.47R   +1.37
+    fixed 2.0%    7            0    +1.44R   +10.08R     +2.06R   +2.44
+    fixed 3.0%    7            0    +0.96R    +6.69R     +2.54R   +3.09
+
+  Paired Δ is (structural − fixed) per signal; positive favours the wave count.
+  Read the ←matched row (0.65%) and ignore the rest: it is distance-matched to the
+    structural median, so it isolates PLACEMENT. The wider rows flatter the wave count
+    mechanically — R divides by risk, so a wider stop scores lower R for the same move.
+  ⚠ n=8. A paired test needs ~20-30 to be worth reading; below that this is a
+    pipeline check, not a result.
+  ⚠ Same-regime caveat applies: these trades share one market period, so they are
+    not 8 independent tests of stop placement.
+
+════════════════════════════════════════════════════════════════════════════════
+  BACKTEST — XAUUSD
+  Store: _history  |  Ticker: GC=F  |  Limit: 50
+════════════════════════════════════════════════════════════════════════════════
+
+  Found 11 signals, backtesting...
+
+
+────────────────────────────────────────────────────────────────────────────────
+  INDIVIDUAL RESULTS (11)
+────────────────────────────────────────────────────────────────────────────────
+
+  ID         Dir    Hz         Model                     Entry     Stop     Exit Outcome                      R  Bars
+  ────────── ────── ────────── ────────────────────── ──────── ──────── ──────── ────────────────────── ─────── ─────
+  🟢XAUUSD_swi SHORT  swing      legacy                   $4,688   $4,762   $4,385 TRAILING_STOP           +4.38R    19
+  🟢XAUUSD_int SHORT  intraday   legacy                   $4,688   $4,705   $4,508 TRAILING_STOP           +9.02R     2
+  🟢XAUUSD_swi SHORT  swing      legacy                   $4,489   $4,565   $4,200 TRAILING_STOP           +3.70R    95
+  🟢XAUUSD_int SHORT  intraday   legacy                   $4,489   $4,503   $4,392 TRAILING_STOP           +6.34R     5
+  🟢XAUUSD_swi SHORT  swing      legacy                   $4,440   $4,565   $4,207 TRAILING_STOP           +1.79R    47
+  🟢XAUUSD_int SHORT  intraday   legacy                   $4,423   $4,452   $4,392 TRAILING_STOP           +1.89R    20
+  🟢XAUUSD_swi SHORT  swing      legacy                   $4,414   $4,446   $4,197 TRAILING_STOP           +5.78R    28
+  🟢XAUUSD_int SHORT  intraday   legacy                   $4,413   $4,446   $4,401 TRAILING_STOP           +0.60R     2
+  ⚪XAUUSD_swi ?      swing      ew_count_fib_retrace          —        —        — NEVER_REACHED           +0.00R     0
+  ⚪XAUUSD_swi ?      swing      ew_count_fib_retrace          —        —        — NEVER_REACHED           +0.00R     0
+  ⚪XAUUSD_swi ?      swing      ew_count_fib_retrace          —        —        — NEVER_REACHED           +0.00R     0
+
+────────────────────────────────────────────────────────────────────────────────
+  AGGREGATE PERFORMANCE — XAUUSD
+────────────────────────────────────────────────────────────────────────────────
+
+  Completed trades:  8
+  Win rate:          100.0%  (8W / 0L)
+  Average R:         +4.19R
+  Total R:           +33.50R
+  Profit factor:     inf
+  Avg win:           +4.19R
+  Avg loss:          0.00R
+  Avg MFE:           5.47R
+  Avg MAE:           0.07R
+  Avg bars held:     27
+
+  By outcome:
+    TRAILING_STOP: 8
+
+  By horizon:
+    Category                    N   Win%    AvgR     TotR
+    ──────────────────────── ──── ────── ─────── ────────
+    intraday                    4 100.0%  +4.46R  +17.85R
+    swing                       4 100.0%  +3.91R  +15.65R
+
+  ℹ Need ≥10 completed trades for assessment (have 8)
+
+  Signal reach rate: 8/11 (73%) — 3 never reached, 0 invalidated before entry
+
+════════════════════════════════════════════════════════════════════════════════
+
+[2026-11-01T04:44:15]   ✓ XAUUSD scored
+[2026-11-01T04:44:15]       Total R:           +224.02R
+[2026-11-01T04:44:15]       Completed trades:  8
+[2026-11-01T04:44:15]       Total R:           +33.50R
+[2026-11-01T04:44:15] ═══ done — 2026-11-01 added to the sample for: BTCUSD SPXUSD XAUUSD ═══
+[2026-11-01T04:44:15]     score once ~90d of forward bars exist:  /Users/alisa/dev/LLM_Stock_Analyst/.venv/bin/python backtest_scenarios.py <SYMBOL>

@@ -1,0 +1,40 @@
+{
+  "symbols": {
+    "BTCUSD": {
+      "enabled": false,
+      "interval_hours": 24,
+      "profile": "swing",
+      "chart_style": "candle",
+      "confirm": true
+    },
+    "ETHUSD": {
+      "enabled": false,
+      "interval_hours": 24,
+      "profile": "swing",
+      "chart_style": "candle",
+      "confirm": true
+    },
+    "XAUUSD": {
+      "enabled": false,
+      "interval_hours": 24,
+      "profile": "swing",
+      "chart_style": "candle",
+      "confirm": true
+    },
+    "SPXUSD": {
+      "enabled": true,
+      "interval_hours": 24,
+      "profile": "swing",
+      "chart_style": "text",
+      "confirm": false
+    }
+  },
+  "confirmation": {
+    "enabled": true,
+    "interval_seconds": 120
+  },
+  "heartbeat_hours": 12,
+  "max_consecutive_errors": 5,
+  "health_port": 8080,
+  "maintenance_interval_hours": 6
+}

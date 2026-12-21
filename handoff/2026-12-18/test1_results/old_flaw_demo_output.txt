@@ -1,0 +1,7 @@
+A 100 CONFIRMED day 1 primary
+B 0 INVALIDATED day 1 coupled
+C 0 CONFIRMED day 2 primary
+E 0 CONFIRMED day 2 primary
+legacy-scored counts: ['A', 'C', 'E']  outcomes [1.0, 1.0, 1.0] (sum 3 for one run)
+legacy Brier, forecaster with 100% on A (the count confirmed first): 0.667
+legacy Brier, constant 'always 100%': 0.000

@@ -1,0 +1,35 @@
+$BTC-USD: possibly delisted; no price data found (period=30d)
+Traceback (most recent call last):
+  File "/Volumes/ATM_project/claude-scratch/elliott-public-repo/tools/proof/dl_old/test_price_download.py", line 39, in wrap
+    fn()
+    ~~^^
+  File "/Volumes/ATM_project/claude-scratch/elliott-public-repo/tools/proof/dl_old/test_price_download.py", line 84, in _retry
+    df = data.fetch_ohlcv("BTC-USD", "30d", "30m")
+ValueError: No data returned for BTC-USD (30d/30m)
+$BTC-USD: possibly delisted; no price data found (period=30d)
+$BTC-USD: possibly delisted; no price data found (period=5d)
+Traceback (most recent call last):
+  File "/Volumes/ATM_project/claude-scratch/elliott-public-repo/tools/proof/dl_old/test_price_download.py", line 39, in wrap
+    fn()
+    ~~^^
+  File "/Volumes/ATM_project/claude-scratch/elliott-public-repo/tools/proof/dl_old/test_price_download.py", line 124, in _price
+    price = data.get_current_price("BTC-USD")
+KeyError: 'Close'
+$^VIX: possibly delisted; no price data found (period=30d)
+
+1. A failed download is tried again, with growing waits
+  ✗ section raised ValueError: No data returned for BTC-USD (30d/30m)
+
+2. A download that never works fails loudly, with the reason
+  ✗ it raises a PriceDataError (still a ValueError for old handlers)  ValueError
+  ✗ ...after 6 tries over 7.75 minutes (15+30+60+120+240 s)  (1, [])
+  ✗ ...naming the ticker, yfinance's own words and the network problem  No data returned for BTC-USD (30d/30m)
+
+3. The current price survives a failing live quote and an empty first answer
+  ✗ section raised KeyError: 'Close'
+
+4. Side data that cannot be downloaded is left out, and the run says so
+  ✓ the VIX block is missing (None), the run goes on
+  ✗ ...after 3 quick tries, with a printed line naming what is left out  (['^VIX'], '')
+
+❌ 6 check(s) failed: ['1. A failed download is tried again, with growing waits: ValueError', 'it raises a PriceDataError (still a ValueError for old handlers)', '...after 6 tries over 7.75 minutes (15+30+60+120+240 s)', "...naming the ticker, yfinance's own words and the network problem", '3. The current price survives a failing live quote and an empty first answer: KeyError', '...after 3 quick tries, with a printed line naming what is left out']

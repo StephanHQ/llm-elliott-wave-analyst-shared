@@ -1,0 +1,39 @@
+
+1. The instructions have a version, pinned to their text
+  ✗ src/config.py has PROMPT_VERSION, a date  None
+  ✗ the version None has a pinned fingerprint  ['2026-12-18']
+  ✗ the instruction files are the text pinned for this version  
+      the model instructions changed (prompts/system_prompt.md, src/engine/payload.py): give PROMPT_VERSION in src/config.py a new date and pin its fingerprint here:
+      "<new date>": "d79b26428572352fa96b3ff43c380c963fc00d5c08ab4c564a06a5b22de487a1",
+
+2. Version 2026-12-18 tells the model the rule the checks apply
+  ✗ payload.py builds the rule in one place (_risk_reward_rule)  
+  ✓ the minimum it quotes is the one the checks use (3.0)
+  ✗ it says how the checks measure it: from the middle of the entry zone, to the average of the targets  EVERY signal MUST have risk:reward >= 3.0. I WILL VALIDATE: risk=abs(entry_mid-stop), reward=abs(target-entry_mid). Blended R:R < 1.5 = auto-rejected. Mismatch > 0.5 = corrected.
+  ✗ it no longer says 'below 1.5 = auto-rejected' (the old rule)  EVERY signal MUST have risk:reward >= 3.0. I WILL VALIDATE: risk=abs(entry_mid-stop), reward=abs(target-entry_mid). Blended R:R < 1.5 = auto-rejected. Mismatch > 0.5 = corrected.
+  ✗ it gives the order of stop, zone and targets, and the invalidation  
+  ✓ the full analysis and the cascade's signals step are told the same rule
+  ✗ system_prompt.md, signals: 3:1 from the middle of the entry zone to the average target  
+  ✗ system_prompt.md, hard rule 6 says the same  
+  ✗ system_prompt.md, hard rule 12: prices in order, no entry beyond the invalidation  
+  ✗ the old constants RR_REJECT_BELOW and RR_WARN_BELOW are gone  
+
+3. Every run file records the version
+  ✗ a live run's _meta.prompt_version  {'cost_usd': 0.0, 'run_mode': 'full', 'saved_at': '2026-12-17T19:30:54.998516+00:00', 'model': 'claude-opus-5-5[1m]', 'effort': 'low', 'profile': None, 'llm': None}
+  ✗ a past-data run's _backtest_meta.prompt_version  {'as_of_date': '2026-01-31', 'cost_usd': 0.0, 'generated_at': '2026-12-17T19:30:54.998894+00:00', 'model': 'claude-opus-5-5[1m]', 'effort': 'low', 'profile': None, 'llm': None}
+
+════════════════════════════════════════════════════════════
+  13 check(s) FAILED
+   - src/config.py has PROMPT_VERSION, a date
+   - the version None has a pinned fingerprint
+   - the instruction files are the text pinned for this version
+   - payload.py builds the rule in one place (_risk_reward_rule)
+   - it says how the checks measure it: from the middle of the entry zone, to the average of the targets
+   - it no longer says 'below 1.5 = auto-rejected' (the old rule)
+   - it gives the order of stop, zone and targets, and the invalidation
+   - system_prompt.md, signals: 3:1 from the middle of the entry zone to the average target
+   - system_prompt.md, hard rule 6 says the same
+   - system_prompt.md, hard rule 12: prices in order, no entry beyond the invalidation
+   - the old constants RR_REJECT_BELOW and RR_WARN_BELOW are gone
+   - a live run's _meta.prompt_version
+   - a past-data run's _backtest_meta.prompt_version

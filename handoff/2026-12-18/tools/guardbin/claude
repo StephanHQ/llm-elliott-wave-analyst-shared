@@ -1,0 +1,5 @@
+#!/bin/sh
+# Guard: a test reached the claude CLI. Record it and fail loudly; never call a model.
+echo "GUARD: claude invoked with: $*" >> /Volumes/ATM_project/claude-scratch/elliott-public-repo/tools/guardbin/invocations.log
+echo "GUARD claude: refusing to run" >&2
+exit 97

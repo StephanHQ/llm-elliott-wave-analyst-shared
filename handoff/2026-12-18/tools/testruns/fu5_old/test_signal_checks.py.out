@@ -1,0 +1,122 @@
+1. Entry zone check: a named reference but no matching structural level
+  ✓ no crash with no structural levels at all
+  ✓ ...flag OK, and the reason names the model's reference (no structural levels at all)
+  ✓ no crash with structural levels that do not touch the zone
+  ✓ ...flag OK, and the reason names the model's reference (structural levels that do not touch the zone)
+
+2. Fix A, root cause: the arithmetic is right; the model used another leg
+  ✓ SPX 27 Aug: entries are the retracements of the named wave 7816.7→7639.01 (7706.89 / 7727.85 / 7778.67)
+  ✓ ...a down-wave retraces upward from its end, as a short entry should
+  ✓ ...but 7727.85 and 7778.67 lie above the model's own invalidation 7717.25
+  ✓ ...while all three of the model's own entries lie inside the latest leg, between its end 7639.01 and the projection origin 7697.11
+  ✓ XAU 27 Aug intraday: entries are the retracements of the named wave 4755.0→4638.2 (4682.82 / 4696.6 / 4716.11)
+  ✓ ...while the model's own entries 4660.9 / 4667.9 / 4677.5 are the same ratios of 4697.7→4638.2, the leg from the projection origin, within 0.4 points
+
+3. Fix A: every entry is checked against the invalidation, not the average
+  ✓ SPX 14 Sep: entry 7690.12 above the invalidation 7681.19 is named (the average 7670.57 hid it)
+  ✓ SPX 27 Aug: both recalculated entries beyond the invalidation are named
+  ✓ LONG mirrored: an entry at the invalidation (a 100% retrace) is named
+  ✓ an entry on the safe side raises no invalidation warning
+
+4. Fix A: the order of stop, entry zone and targets (check_trade_geometry)
+  ✓ check_trade_geometry exists
+  ✓ LONG in order: stop < zone < targets
+  ✓ SHORT in order: stop > zone > targets
+  ✓ a one-price zone is fine
+  ✓ zone order in the list does not matter
+  ✓ targets as {price, ext_ratio} objects are read
+  ✓ LONG stop inside the zone is a problem
+  ✓ LONG stop exactly at the zone low is a problem
+  ✓ SHORT stop inside the zone is a problem
+  ✓ SHORT stop below the whole zone is a problem
+  ✓ LONG target inside the zone is a problem
+  ✓ LONG target exactly at the zone high is a problem
+  ✓ SHORT target above the zone low is a problem
+  ✓ a target without a usable price is a problem
+  ✓ a direction other than LONG/SHORT is a problem
+  ✓ the stored SPX 27 Aug prices fail, in words a trader can read
+
+5. Fix A: the three live signals are rejected after all corrections
+  ✓ SPX 27 Aug swing short: post_process_signals runs
+  ✓ SPX 27 Aug swing short: rejected (NO_TRADE)
+  ✓ SPX 27 Aug swing short: rejected by the trade geometry check
+  ✓ SPX 27 Aug swing short: the reason names the stop and the final zone
+  ✓ SPX 27 Aug swing short: ...and how the recalculation moved the entries
+  ✓ XAU 27 Aug intraday short: post_process_signals runs
+  ✓ XAU 27 Aug intraday short: rejected (NO_TRADE)
+  ✓ XAU 27 Aug intraday short: rejected by the trade geometry check
+  ✓ XAU 27 Aug intraday short: the reason names the stop and the final zone
+  ✓ XAU 27 Aug intraday short: ...and how the recalculation moved the entries
+  ✓ XAU 21 Sep swing short: post_process_signals runs
+  ✓ XAU 21 Sep swing short: rejected (NO_TRADE)
+  ✓ XAU 21 Sep swing short: rejected by the trade geometry check
+  ✓ XAU 21 Sep swing short: the reason names the stop and the final zone
+  ✓ XAU 21 Sep swing short: ...and no recalculation note (the zone is the model's own)
+  ✓ control: XAU 27 Aug swing short (same wave, consistent) stays a NEW trade
+  ✓ control: ...its recalculated zone 4682.82-4730.0 sits below its stop 4762.1
+  ✓ an INVALIDATED signal is a withdrawal, not a trade: never rejected
+
+6. Fix B: the measure, from the middle of the zone to the average target
+  ✓ LONG: middle 105, stop 95 (risk 10), average target 140 (reward 35) -> 3.5
+  ✓ ...best case: lowest entry 100 to the farthest target 150 over risk 5 -> 10.0
+  ✓ SHORT mirrored: middle 195, stop 205, average target 160 -> 3.5; best case 10.0
+  ✓ the stored SPX 27 Aug prices: the stop below the zone middle gives no R:R (it used to read 23.59, better than the 9.33 best case)
+  ✓ the minimum each result was checked against is recorded
+
+7. Fix B: below 3.0 is rejected; best_rr is information only
+  ✓ measured 2.5 with a best case of 8.0: rejected
+  ✓ ...and the reason gives the measure, the minimum and the best case
+  ✓ exactly 3.0 passes
+  ✓ 2.99 is rejected
+  ✓ a stated R:R that is off is replaced by the measured 3.5, not the best case 10.0
+  ✓ ...and the model's own figure is kept in the record
+  ✓ an INVALIDATED signal with a poor R:R stays INVALIDATED (a withdrawal, not a trade)
+
+8. Fix B: R:R is measured on the final stop, after the recalculation
+  ✓ post_process_signals runs
+  ✓ the stop is the invalidation plus the 0.15 % buffer: 7760.92
+  ✓ the recorded R:R is measured on that stop: risk 17.86, R:R 2.42 (was 6.91 on 7749.3)
+  ✓ ...so the signal is rejected as below 3.0
+
+9. Fix B: one minimum, and the model is told the same number
+  ✓ MIN_RR_ZONE_MIDDLE_TO_AVERAGE_TARGET is 3.0
+  ✓ MIN_RR, which the model instructions quote, is that same setting
+
+10. No entry at or beyond the wave invalidation (a hard rule with a switch)
+  ✓ final_check exists
+  ✓ the switch exists and is on
+  ✓ SPX 14 Sep: rejected by the invalidation rule, naming the entry and the level
+  ✓ control: it passes the other two checks (geometry in order, R:R 27.28)
+  ✓ the zone alone is enough: without entry levels, its top 7690.12 still fails
+  ✓ so is one entry level alone: 7685 above 7681.19, with the zone below it
+  ✓ an entry exactly at the invalidation counts as beyond
+  ✓ LONG mirrored: entry 99 below the invalidation 100 fails
+  ✓ entries on the safe side pass (R:R 8.25)
+  ✓ a signal that names no invalidation is not checked against one
+  ✓ an invalidation of 0 is no level: not checked
+  ✓ switched off, SPX 14 Sep passes again (it is only warned about)
+  ✓ a run rejects such a signal on its final prices, and keeps its type
+  ✓ ...and with the switch off the run issues it
+
+11. The trader is shown the reward to risk the checks apply
+  ✓ the signal passes the checks (control)
+  ✗ the message shows 3.5:1, from the zone middle to the average target, with the best case 10.0 after it  📊 *?* | $0
+
+*— SWING —*
+🔺 *LONG*
+  Entry $100–$110 | Stop $95
+  Targets: $130 / $150
+  RR 10.0:1 | Conf 0%
+  📐 `model_1_poi_mss_fvg`
+  ⚠️ _test_
+  ✗ ...never the best case as the signal's R:R  📊 *?* | $0
+
+*— SWING —*
+🔺 *LONG*
+  Entry $100–$110 | Stop $95
+  Targets: $130 / $150
+  RR 10.0:1 | Conf 0%
+  📐 `model_1_poi_mss_fvg`
+  ⚠️ _test_
+
+❌ 2 check(s) failed: ['the message shows 3.5:1, from the zone middle to the average target, with the best case 10.0 after it', "...never the best case as the signal's R:R"]

@@ -1,0 +1,120 @@
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+  SIGNAL BACKTEST — BTCUSD, SPXUSD, XAUUSD
+  Store: /Volumes/ATM_project/claude-scratch/elliott-public-repo/wt/integration/_backtest_history  |  Prices: /Volumes/ATM_project/claude-scratch/elliott-public-repo/data_snapshot
+════════════════════════════════════════════════════════════════════════════════════════════════════
+  Scored as of 2026-12-17T11:14:11+00:00  |  17 row(s)
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+  INDIVIDUAL RESULTS (17)
+────────────────────────────────────────────────────────────────────────────────────────────────────
+
+  Market  Signal time       Hz       Dir   Status             Checks            Fill time               Fill       Exit Exit reason     R gross    R net
+  BTCUSD  2026-10-01T01:25  swing    SHORT filled             pass              2026-10-01T04:00   84,518.01  85,733.85 STOP_LOSS        -1.00R   -1.07R
+  BTCUSD  2026-10-01T01:25  intraday SHORT filled             fail R:R 2.18     2026-10-01T07:00   83,334.00  84,571.12 STOP_LOSS        -1.00R   -1.07R
+  BTCUSD  2026-11-01T03:20  swing    SHORT filled             pass              2026-11-01T04:00   78,064.38  78,734.27 STOP_LOSS        -1.00R   -1.12R
+  BTCUSD  2026-12-01T09:15  swing    SHORT filled             pass              2026-12-01T10:00   61,029.50  53,751.04 TRAILING_STOP    +5.12R   +5.08R
+  SPXUSD  2026-09-01T07:25  swing    SHORT filled             pass              2026-09-03T14:30    7,738.34   7,636.75 TRAILING_STOP    +2.65R   +2.64R
+  SPXUSD  2026-09-01T07:25  intraday SHORT filled             fail R:R 1.41     2026-09-01T13:30    7,635.47   7,702.63 STOP_LOSS        -1.04R   -1.05R
+  SPXUSD  2026-10-01T01:38  intraday SHORT expired            pass              —                          —          — —                     —        —
+  SPXUSD  2026-11-01T03:33  swing    SHORT filled             pass              2026-11-02T14:30    7,617.56   7,702.48 STOP_LOSS        -0.95R   -0.96R
+  SPXUSD  2026-11-01T03:33  intraday LONG  expired            pass              —                          —          — —                     —        —
+  SPXUSD  2026-12-01T09:28  swing    SHORT open (+0.53R)      fail R:R 2.70     2026-12-01T14:30    7,368.47          — —                     —        —
+  SPXUSD  2026-12-01T09:28  intraday SHORT invalidated        fail R:R 1.97     —                          —          — —                     —        —
+  XAUUSD  2026-10-01T01:50  swing    SHORT invalid_geometry   fail geometry     —                          —          — —                     —        —
+  XAUUSD  2026-10-01T01:50  intraday SHORT invalid_geometry   fail geometry     —                          —          — —                     —        —
+  XAUUSD  2026-11-01T03:43  swing    SHORT filled             pass              2026-11-02T14:00    3,971.53   4,027.20 STOP_LOSS        -1.00R   -1.01R
+  XAUUSD  2026-11-01T03:43  intraday LONG  expired            pass              —                          —          — —                     —        —
+  XAUUSD  2026-12-01T09:39  swing    SHORT open (+2.19R)      pass              2026-12-03T13:00    3,826.02          — —                     —        —
+  XAUUSD  2026-12-01T09:39  intraday LONG  filled             fail R:R 2.58     2026-12-01T15:00    3,644.57   3,607.70 STOP_LOSS        -1.00R   -1.01R
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+  WHERE EVERY ROW WENT
+────────────────────────────────────────────────────────────────────────────────────────────────────
+  17 row(s): 17 issued as trades (filled 9, expired 3, open 2, invalidated 1, invalid_geometry 2); 0 rejected by the checks when made, never issued
+  Today's checks: 10 issued row(s) pass, 7 row(s) fail
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+  AGGREGATE PERFORMANCE, ALL ISSUED SIGNALS — BTCUSD
+────────────────────────────────────────────────────────────────────────────────────────────────────
+
+  Completed trades:  4
+  Won:               1 (25.0%) gross, 1 net
+  Mean R:            +0.53R gross, +0.45R net
+  Median R:          -1.00R gross, -1.07R net
+  Total R:           +2.12R gross, +1.82R net
+  Profit factor:     1.71 gross, 1.56 net
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+  AGGREGATE PERFORMANCE, ALL ISSUED SIGNALS — SPXUSD
+────────────────────────────────────────────────────────────────────────────────────────────────────
+
+  Completed trades:  3
+  Won:               1 (33.3%) gross, 1 net
+  Mean R:            +0.22R gross, +0.21R net
+  Median R:          -0.95R gross, -0.96R net
+  Total R:           +0.66R gross, +0.63R net
+  Profit factor:     1.33 gross, 1.31 net
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+  AGGREGATE PERFORMANCE, ALL ISSUED SIGNALS — XAUUSD
+────────────────────────────────────────────────────────────────────────────────────────────────────
+
+  Completed trades:  2
+  Won:               0 (0.0%) gross, 0 net
+  Mean R:            -1.00R gross, -1.01R net
+  Median R:          -1.00R gross, -1.01R net
+  Total R:           -2.00R gross, -2.02R net
+  Profit factor:     0.00 gross, 0.00 net
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+  AGGREGATE PERFORMANCE, ALL ISSUED SIGNALS — ALL MARKETS
+────────────────────────────────────────────────────────────────────────────────────────────────────
+
+  Completed trades:  9
+  Won:               2 (22.2%) gross, 2 net
+  Mean R:            +0.09R gross, +0.05R net
+  Median R:          -1.00R gross, -1.01R net
+  Total R:           +0.78R gross, +0.43R net
+  Profit factor:     1.11 gross, 1.06 net
+
+  By horizon (net R):
+    intraday                     3 trades    0 won  mean -1.04R  total -3.13R
+    swing                        6 trades    2 won  mean +0.59R  total +3.56R
+
+  By entry model (net R):
+    ew_count_break_confirm       2 trades    0 won  mean -1.06R  total -2.12R
+    ew_count_fib_retrace         7 trades    2 won  mean +0.36R  total +2.55R
+
+  By context (net R):
+    counter_trend                3 trades    0 won  mean -1.01R  total -3.04R
+    trend_following              6 trades    2 won  mean +0.58R  total +3.47R
+
+  By lead alignment (net R):
+    aligned_with_lead            8 trades    2 won  mean +0.18R  total +1.44R
+    contradicts_lead             1 trades    0 won  mean -1.01R  total -1.01R
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+  ISSUED SIGNALS THAT PASS TODAY'S CHECKS
+────────────────────────────────────────────────────────────────────────────────────────────────────
+  10 row(s): filled 6, expired 3, open 1
+    BTCUSD     3 trades   1 won  total +3.12R gross +2.89R net  mean +0.96R  median -1.07R net
+    SPXUSD     2 trades   1 won  total +1.70R gross +1.68R net  mean +0.84R  median +0.84R net
+    XAUUSD     1 trades   0 won  total -1.00R gross -1.01R net  mean -1.01R  median -1.01R net
+    ALL        6 trades   2 won  total +3.82R gross +3.56R net  mean +0.59R  median -0.98R net
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+  SIGNALS THAT FAIL THE CHECKS: shadow trades, what the checks remove
+────────────────────────────────────────────────────────────────────────────────────────────────────
+  7 row(s): filled 3, open 1, invalidated 1, invalid_geometry 2
+  Failed check: R:R 5, geometry 2
+    BTCUSD     1 trades   0 won  total -1.00R gross -1.07R net  mean -1.07R  median -1.07R net
+    SPXUSD     1 trades   0 won  total -1.04R gross -1.05R net  mean -1.05R  median -1.05R net
+    XAUUSD     1 trades   0 won  total -1.00R gross -1.01R net  mean -1.01R  median -1.01R net
+    ALL        3 trades   0 won  total -3.04R gross -3.13R net  mean -1.04R  median -1.05R net
+
+  ℹ Need ≥10 completed trades for assessment (have 9)
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+
+  📁 Results written to /Volumes/ATM_project/claude-scratch/elliott-public-repo/tools/waterfall/fu18_asof_new.json

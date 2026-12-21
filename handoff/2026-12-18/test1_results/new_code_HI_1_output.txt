@@ -1,0 +1,155 @@
+⏳ 2 run(s) for BTCUSD, earliest 2026-04-01 — bars from snapshot /Volumes/ATM_project/claude-scratch/elliott-public-repo/data_snapshot/test1/BTCUSD_1d.parquet
+  ✓ 904 daily bars (2024-06-26 → 2026-12-16)
+
+  LEGACY SCORING (each count against its own two levels) — kept for comparison.
+  Its Brier and calibration treat alternatives that exclude each other as
+  independent bets; the EXCLUSIVE SCORING at the end is the fair test.
+
+════════════════════════════════════════════════════════════════════════════════════════════════
+  SCENARIO OUTCOMES — 8 scenario(s) from 2 run(s) across 2 as-of date(s)
+════════════════════════════════════════════════════════════════════════════════════════════════
+  CONFIRMED: 2   INVALIDATED: 4   UNRESOLVED: 2
+
+as_of       id    prob bias      →conf   →inv  asym baseline    outcome     days
+  ────────────────────────────────────────────────────────────────────────────────────────────
+2026-04-01  A      65% BEARISH    4.6%  11.6%   2.5 CONFIRMED   INVALIDATED   13 ✗
+2026-04-01  C      19% BEARISH   15.0%  85.4%   5.7 CONFIRMED   CONFIRMED     91 ✓
+2026-04-01  B      12% BULLISH   43.8%  27.9%   1.6 INVALIDATED UNRESOLVED     — 
+2026-04-01  D       4% BULLISH   43.8%  11.8%   3.7 INVALIDATED INVALIDATED   65 ✓
+2026-05-01  A      40% BULLISH    1.7%   4.1%   2.5 CONFIRMED   CONFIRMED      3 ✓
+2026-05-01  B      35% BEARISH    4.1%   1.7%   2.5 INVALIDATED INVALIDATED    3 ✓
+2026-05-01  C      18% BEARISH   37.2%  61.4%   1.6 CONFIRMED   UNRESOLVED     — 
+2026-05-01  D       7% BULLISH   61.4%   2.0%  30.9 INVALIDATED INVALIDATED   17 ✓
+
+────────────────────────────────────────────────────────────────────────────────────────────────
+  LEAD SCENARIO — when the run commits to a primary count, does it play out?
+
+  confirmed        1/2  (50%)
+  mean stated      52%   → overconfident by 2 pts
+  geometry alone   would have called 2/2 of these confirmations
+    2026-04-01  A  65% BEARISH  → INVALIDATED in  13d  ✗
+    2026-05-01  A  40% BULLISH  → CONFIRMED   in   3d  ✓
+
+────────────────────────────────────────────────────────────────────────────────────────────────
+  CALIBRATION — does a stated probability mean anything?
+
+  Using 5 INDEPENDENT event(s); 1 coupled scenario(s) excluded.
+  (A scenario whose two levels are another's inverted is the same binary event —
+   scoring both would count one price move twice.)
+
+  stated          n  confirmed  realised   deviation
+  0-20%           3          1       33%   +23 pts vs bucket midpoint
+  40-60%          1          1      100%   +50 pts vs bucket midpoint
+  60-80%          1          0        0%   -70 pts vs bucket midpoint
+
+────────────────────────────────────────────────────────────────────────────────────────────────
+  BRIER SCORES — probabilistic, lower is better
+
+  model (stated probability)      0.289
+  geometry (distance split)       0.133
+  climatology (always 40%)        0.240
+  skill vs geometry              -1.166   (WORSE than the reference)
+  skill vs climatology           -0.204   (WORSE than the reference)
+
+  n=5 independent event(s), base rate 40% confirmed.
+  ⚠ n=5 is far below what any of these numbers need. Directional only.
+
+────────────────────────────────────────────────────────────────────────────────────────────────
+  SYMMETRIC RACES ONLY (asymmetry <= 1.5x, opposite sides of spot) — 0/5 scenario(s)
+
+  None. Every race so far is lopsided, so nothing here isolates analysis
+  from geometry. More as-of dates would help.
+
+  Median days to resolution: 17  (range 3–91)
+
+════════════════════════════════════════════════════════════════════════════════════════════════
+  TARGET RACES — did price reach the projection before the count broke?
+════════════════════════════════════════════════════════════════════════════════════════════════
+  INVALIDATED: 24   TARGET_HIT: 2   UNRESOLVED: 9
+
+  targets reached first     2/26  (8%)
+  driftless random walk     5.8/26  (22%)   ← gambler's ruin on the same two barriers
+  edge                      -14.6 percentage points   (z = -1.95, not significant)
+
+  The null is exact, not fitted: for a driftless walk the chance of touching a
+  barrier at distance a before one at distance b is b/(a+b). A count carrying real
+  information should beat it; matching it means the projection added nothing the
+  two distances did not already imply.
+
+  By the count's own confidence:
+  stated          n  reached   actual  rand-walk    edge      z
+  0-20%           8        1      12%        16%   -3.5  -0.33
+  20-40%          4        0       0%         5%   -5.1  -0.47
+  40-60%          5        1      20%        30%  -10.3  -0.51
+  60-101%         9        0       0%        31%  -31.0  -2.06
+
+  By projection distance:
+  <=10% away      3        1      33%        37%   -3.7  -0.14
+  > 10% away     23        1       4%        20%  -16.0  -2.10
+
+  ⚠ n=26 — directional only.
+
+════════════════════════════════════════════════════════════════════════════════════════════════
+  EXCLUSIVE SCORING — the counts race each other; the first one the market confirms
+  wins (a count is out once its invalidation trades before its confirmation)
+════════════════════════════════════════════════════════════════════════════════════════════════
+  2 run(s) on 2 date(s): 2 with one winner, 0 split, 0 without a winner in 180d, 0 still open, 0 unscoreable
+
+  as_of             arm  K  winner     day  main count   fair  Brier: model  fair  unif   log: model  fair
+  ──────────────────────────────────────────────────────────────────────────────────────────────
+  2026-04-01             4  C 19%       91  A 65% ✗       72%         1.095 1.239 0.750         1.66  1.87
+  2026-05-01             4  A 40%        3  A 40% ✓       71%         0.520 0.167 0.750         0.92  0.34
+
+  SCORES over 2 run(s) on 2 date(s) — lower is better
+  forecaster               Brier     log
+  model, as stated         0.807   1.289
+  model, can-win only      0.765   1.145
+  fair game                0.703   1.105
+  closest level            0.926   1.648
+  uniform                  0.750   1.386
+  ('can-win only' rescales the model's numbers to the counts that can still be
+   confirmed first; on average 12.5% of its stated probability sat on counts that cannot.
+   Fair game on log prices instead of prices: Brier 0.699.)
+
+  PAIRED TESTS, one difference per date. Brier first, log score in brackets.
+  p = exact one-sided sign-flip test (randomisation over dates).
+                        vs               model better on     p(model better)   p(baseline better)
+  model, as stated      fair game             1 of 2          0.750 [0.750]      0.500 [0.500]
+  model, as stated      closest level         2 of 2          0.250 [0.250]      1.000 [1.000]
+  model, as stated      uniform               1 of 2          0.750 [0.500]      0.500 [0.750]
+  model, can-win only   fair game             1 of 2          0.750 [0.750]      0.500 [0.500]
+  model, can-win only   closest level         2 of 2          0.250 [0.250]      1.000 [1.000]
+  model, can-win only   uniform               1 of 2          0.750 [0.500]      0.500 [0.750]
+
+  MAIN COUNT FIRST — was the count rated highest the one the market confirmed first?
+    confirmed first          1 of 2  (50%)
+    model, as stated         expects  1.1 ( 52%)   P(>= 1) = 0.790   two-sided p = 1.00
+    model, can-win only      expects  1.2 ( 59%)   P(>= 1) = 0.837   two-sided p = 1.00
+    fair game                expects  1.4 ( 71%)   P(>= 1) = 0.918   two-sided p = 0.49
+    closest level            expects  1.0 ( 50%)   P(>= 1) = 0.778   two-sided p = 1.00
+    uniform                  expects  0.5 ( 25%)   P(>= 1) = 0.438   two-sided p = 0.44
+    (exact Poisson-binomial: each date its own chance; for the model's two readings
+     the two-sided p asks whether its numbers are right, for a baseline whether
+     the main count beat it.)
+
+  CALIBRATION — every count, by its stated probability
+  stated      n   won  realised  mean stated  fair game
+  0-20%       5     1       20%          12%         6%
+  20-40%      1     0        0%          35%        29%
+  40-60%      1     1      100%          40%        71%
+  60-80%      1     0        0%          65%        72%
+
+  The winner was known after 3-91 days (median 91).
+
+  ROBUSTNESS — shared credit: the point split among every count that won its own race
+  (2 run(s) on 2 date(s) scored, 0 still open)
+    model, as stated      Brier 0.807   log 1.289
+    model, can-win only   Brier 0.807   log 1.289
+    fair game             Brier 0.419   log 0.766   model (as stated) better on 0 of 2 dates, p = 1.000 (baseline better: 0.250)
+    closest level         Brier 0.926   log 1.648   model (as stated) better on 2 of 2 dates, p = 0.250 (baseline better: 1.000)
+    uniform               Brier 0.750   log 1.386   model (as stated) better on 1 of 2 dates, p = 0.750 (baseline better: 0.500)
+
+  THE LEGACY BRIER'S HANDICAP: the best legacy Brier any forecaster whose numbers
+  add up to 100% could reach on these runs, even knowing every outcome in advance,
+  is 0.000; the legacy constant ('always 40%') scored 0.240.
+  📁 Exclusive scoring written to /Volumes/ATM_project/claude-scratch/elliott-public-repo/test1_results/HI_1_exclusive.json

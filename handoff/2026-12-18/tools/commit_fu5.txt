@@ -1,0 +1,14 @@
+Show the trader the reward to risk the checks apply
+
+The Telegram message showed best_rr (best end of the entry zone to the
+farthest target) as the signal's R:R: "RR 10.0:1" for a trade the
+checks measure at 3.5. It now shows the measured value, from the
+middle of the entry zone to the average target, with the best case
+after it: "RR 3.5:1 (best case 10.0:1)". The console display says
+which is which instead of "blended" and "best".
+
+test_signal_checks.py section 11: 3 checks; on the code before this
+change the message reads "RR 10.0:1" and 2 fail (the control passes).
+All 12 offline test files pass.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

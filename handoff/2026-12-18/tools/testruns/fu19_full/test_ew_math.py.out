@@ -1,0 +1,112 @@
+1. Regression — mid-loop detector fires on the real incident
+  ✓ detect_ew_boundary_issues flags the mislabeled signal
+  ✓ issue text names the signal
+
+2. Regression — final-pass fallback reverts to Claude's stated price
+  ⚠ Wave boundaries still suspect — reverted to Claude's stated entry prices and flagged signal for review
+  ⚠ EW validation: active_wave_end_price (63765.72) is within 0.5% of current price (63765.72) — verify this is the wave BEING RETRACED, not the wave currently forming.
+  ⚠ EW validation: SUSPECTED WAVE BOUNDARY MISLABEL: wave_end suspiciously close to current price AND stated vs. recalculated entries deviate >1.5%.
+  📐 Entry zone adjusted: [64966.86, 65708.92] → [61247.0, 63410.0]
+  ✓ signal flagged ew_boundary_suspect
+  ✓ entry[0] reverted to Claude's stated price 63410.0 (not Python's 64966.86)
+  ✓ entry[1] reverted to 62328.5
+  ✓ entry[2] reverted to 61247.0
+  ✓ no spurious ew_math_corrected from the reverted entries
+
+3. False-positive guard — correctly labeled wave stays untouched
+  ✓ boundary_suspect stays False for a correctly labeled wave
+  ✓ ordinary small-deviation entries pass through without a CORRECTED action
+
+4. Bug 3 — target with ext_ratio gets corrected
+  ✓ recalculate_extension_price matches manual formula
+  ✓ recalculate_targets flags a CORRECTED target (stated 90000 vs correct)
+  ✓ recalculated target price matches recalculate_extension_price
+
+5. Bug 3 — pass-through for plain numbers and ext_ratio-less dicts
+  ✓ plain-number targets pass through unchanged
+  ✓ dict target without ext_ratio passes through unchanged
+
+6. current_price threading — validate_entry_zone's OK branch is reachable
+  ⚠ EW validation: Missing active_wave_start_price or active_wave_end_price
+  📐 EW math validation: 1 signal(s) checked
+  ✓ sid1 LONG: Entry 4.8% below price, aligned with demand_zone
+  ⚠ sid1 LONG: Stop 90.00 is 11.11% from demand_zone 99.0-101.0 (measured to its middle) (>0.5%)
+  ⚠ sid1 LONG: no targets match structural levels
+  ✓ sid1 LONG: 0/0 confirm levels match structure
+  ✓ sid1 LONG: R:R 5.0 from the zone middle to the average target (best case 5.0)
+  ✓ entry-zone validation reaches the OK branch when current_price is real
+
+7. Target math self-correction — large ext_ratio mismatch triggers a correction turn
+  ✓ large ext_ratio mismatch (>1.5%) is flagged for a correction turn
+  ✓ issue text names the (truncated) signal id and mentions ext_ratio
+  ✓ small deviation does not trigger a correction turn
+  ✓ ...but is still silently corrected by recalculate_targets as before
+  ✓ plain-number targets never trigger a correction turn
+
+8. wave_continuation — scenario-level continuation targets validated the same way as signal targets (reuses recalculate_targets unchanged)
+  ✓ large ext_ratio mismatch in wave_continuation.targets is flagged for a correction turn
+  ✓ issue text names the scenario and mentions ext_ratio
+  ✓ small deviation does not trigger a correction turn
+  ⚠ EW math fix scenario B wave_continuation target[0]: ext 1.618 stated 9000.0 → correct 7634.48 (1365.52pts / 17.89% off)
+  ✓ post_process_wave_continuations silently recalculates a bad target price
+  ✓ post_process_wave_continuations logs the correction on the scenario
+  ✓ scenario without wave_continuation passes through untouched, no crash
+  ✓ post_process_wave_continuations on a wave_continuation-less scenario doesn't crash
+
+9. Regression: post_process_signals must not crash when validate_rr hits an early-return/degenerate path (real BTCUSD crash: KeyError 'best_rr')
+  ❌ deg-1 LONG: missing entry/stop/targets — REJECTED
+  ✓ post_process_signals doesn't crash on missing targets
+  ✓ missing targets: signal rejected to NO_TRADE rather than left in a half-validated state
+  ❌ deg-2 LONG: zero risk (entry == stop) — REJECTED
+  ✓ post_process_signals doesn't crash on zero risk (entry == stop)
+  ✓ zero risk (entry == stop): signal rejected to NO_TRADE rather than left in a half-validated state
+  ❌ deg-3 LONG: no valid target prices — REJECTED
+  ✓ post_process_signals doesn't crash on no valid (positive) target prices
+  ✓ no valid (positive) target prices: signal rejected to NO_TRADE rather than left in a half-validated state
+
+10. projection_origin_price — projecting one wave's length from a DIFFERENT origin
+  ✓ origin omitted reproduces the OLD formula exactly (no behaviour change)
+  ✓ origin=wave_start is explicitly identical to omitting it
+  ✓ W5 = 1.0 x W1 measured from the W4 low now computes the model's own number
+  ✓ ...and the 1.618 leg too (within rounding of the stated 88,795.66)
+  ✓ a DOWN basis wave projects downward from the origin (sign preserved)
+  ✓ detect_wave_continuation_issues: correct off-origin projection no longer flagged
+  ✓ ...but the SAME targets without an origin are still flagged (check not weakened)
+  ✓ the flag now names the field that would fix it
+  ✓ genuinely wrong arithmetic is still caught even WITH an origin
+  ✓ post_process leaves a correct off-origin projection's prices intact
+  ⚠ EW math fix scenario A wave_continuation target[0]: ext 1.0 stated 83134.47 → correct 66910.06 (16224.41pts / 24.25% off)
+  ⚠ EW math fix scenario A wave_continuation target[1]: ext 1.618 stated 88795.66 → correct 72572.36 (16223.3pts / 22.35% off)
+  ✓ without an origin post_process still rewrites to the basis-start projection (unchanged legacy behaviour, not silently loosened)
+  ⚠ EW math fix scenario A [1W] wave_continuation target[0]: ext 1.0 stated 12345.0 → correct 200.0 (12145.0pts / 6072.5% off)
+  ✓ post_process also corrects wave_continuation inside wave_count_history
+  ✓ ...and records the correction against the scenario
+
+11. Signal targets get the same projection origin as wave_continuation
+  ✓ without an origin the correct off-origin targets are still flagged (unchanged)
+  ✓ with active_wave_projection_origin_price they validate clean
+  ✓ the message names the field that would fix it
+  ✓ genuinely wrong arithmetic is still caught WITH an origin
+  📐 EW math validation: 1 signal(s) checked
+  ⚠ S1 LONG: Entry 73500 (5.8% from price) has no structural level match
+  ✓ S1 LONG: R:R 3.56 from the zone middle to the average target (best case 5.27)
+  ✓ the signal survives every reject rule (still a NEW trade)
+  ✓ post_process_signals leaves a correct off-origin target's price intact (it used to silently rewrite 83,134 -> 66,910)
+
+12. Degree enum reaches the bottom of Elliott's scale
+  ✓ Minuette and Subminuette are legal degrees
+  ✓ the enum and the normalizer's token list agree exactly
+  ✓ no token is a substring of another (the scan picks by position, not overlap)
+  ✓ the exact string that failed live coerces to Subminuette
+  ✓ variant 'Sub Minuette' coerces to Subminuette
+  ✓ variant 'subminuette' coerces to Subminuette
+  ✓ variant 'SUBMINUETTE' coerces to Subminuette
+  ✓ variant 'Sub_Minuette' coerces to Subminuette
+  ✓ variant 'Subminute' coerces to Subminuette
+  ✓ a compound naming a fine degree first still picks the fine one
+  ✓ the pre-existing compound behaviour is unchanged
+  ✓ an already-canonical fine degree is left alone
+  ✓ Minuette is NOT swallowed by Minute (they differ by one letter)
+  ✓ no degree token contains a space (they land in by_degree/ filenames)
+
+✓ All checks passed

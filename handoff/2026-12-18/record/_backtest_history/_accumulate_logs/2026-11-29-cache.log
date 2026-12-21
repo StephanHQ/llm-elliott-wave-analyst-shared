@@ -1,0 +1,65 @@
+[2026-11-29T03:10:01] ═══ accumulate.sh  2026-11-29  (cache_only=true dry_run=false) ═══
+[2026-11-29T03:10:01] → refreshing sentiment cache
+
+⏳ Building 180-day sentiment history (from 2026-06-02)
+
+  macro / breadth (yfinance)
+    ✓ dxy                 130 bars  (2026-05-26 → 2026-11-27)
+    ✓ vix                 133 bars  (2026-05-25 → 2026-11-27)
+    ✓ nominal_10y_yield   130 bars  (2026-05-26 → 2026-11-27)
+    ✓ tip_etf_price       130 bars  (2026-05-26 → 2026-11-27)
+    ✓ rsp                 130 bars  (2026-05-26 → 2026-11-27)
+    ✓ spy                 130 bars  (2026-05-26 → 2026-11-27)
+    ✓ iwm                 130 bars  (2026-05-26 → 2026-11-27)
+    ✓ xlu                 130 bars  (2026-05-26 → 2026-11-27)
+    ✓ xlk                 130 bars  (2026-05-26 → 2026-11-27)
+    ✓ hyg                 130 bars  (2026-05-26 → 2026-11-27)
+    ✓ gold                130 bars  (2026-05-26 → 2026-11-27)
+    ✓ silver              130 bars  (2026-05-26 → 2026-11-27)
+
+  crypto
+    ✓ fear_greed        3220 days (full archive)
+    ✓ funding_rate       540 prints → daily means
+    ✓ open_interest       180 days (bybit)
+    ✓ long_short_ratio    180 days (bybit)
+    ⚠ taker_buy_sell_ratio failed: HTTPSConnectionPool(host='www.okx.com', port=443): Read time
+    ⚠ okx_ls_ratio failed: HTTPSConnectionPool(host='www.okx.com', port=443): Max retri
+    ⚠ okx_open_interest failed: HTTPSConnectionPool(host='www.okx.com', port=443): Max retri
+
+  index
+    ⚠ put_call failed: Error tokenizing data. C error: Expected 1 fields in line 14
+
+  commodity
+    ✓ cot 2026            97 weekly reports
+    ✓ cot 2025           103 weekly reports
+    ⚠ okx_ls_ratio: fetched 0 days in-window, cache holds 166 — kept the stored readings (fetch failure?)
+    ⚠ okx_open_interest: fetched 0 days in-window, cache holds 166 — kept the stored readings (fetch failure?)
+    ⚠ taker_buy_sell_ratio: fetched 0 days in-window, cache holds 166 — kept the stored readings (fetch failure?)
+    ✓ merged with existing cache: 266 stored dates, 99 of them now outside the 180-day window and preserved
+
+  📁 /Users/alisa/dev/LLM_Stock_Analyst/_cache/sentiment_history/daily.json  —  280 dates
+
+  field                     days covered
+  fear_greed_index                   275
+  fear_greed_label                   275
+  funding_rate                       275
+  open_interest                      274
+  ls_ratio                           274
+  taker_buy_sell_ratio               260
+  okx_ls_ratio                       260
+  okx_open_interest                  260
+  vix                                197
+  nominal_10y_yield                  194
+  tip_etf_price                      194
+  rsp                                194
+  spy                                194
+  iwm                                194
+  xlu                                194
+  xlk                                194
+  hyg                                194
+  gold                               194
+  silver                             194
+  dxy                                189
+  cot_managed_money_net               38
+[2026-11-29T03:11:27]   ✓ cache refreshed
+[2026-11-29T03:11:27] ═══ done (cache only) ═══

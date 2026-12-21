@@ -1,0 +1,15 @@
+Never delete or rotate away the record in the production loop
+
+run_maintenance (main.py start and scheduler.py, every 6 hours) deleted
+every run output in _history/<SYMBOL>/ older than 90 days, and rotated a
+market's trades.jsonl away once it passed 10 MB: truncated, the old rows
+compressed, the oldest copy deleted. Those files are the record: the scorer
+reads every signal from trades.jsonl and the issue time of older rows from
+the run outputs. It now rotates only the store's operational logs
+(_cost_log.jsonl, _confirm_log.jsonl). The weekly run (main.py run) never
+called it, so no file on this Mac was lost.
+
+test_log_rotation.py: 5 checks. On the old code the 4 record checks fail
+and the control (the cost log is still rotated) passes.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

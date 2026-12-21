@@ -1,0 +1,76 @@
+[2026-11-23T13:21:47] ═══ live_runs.sh  2026-11-23  (dry_run=false) ═══
+[2026-11-23T13:21:47] → BTCUSD
+$BTC-USD: possibly delisted; no price data found  (period=30d)
+
+1 Failed download:
+['BTC-USD']: possibly delisted; no price data found  (period=30d)
+
+🔐 Validating environment...
+  ⚠ Telegram notifications will be disabled
+  ⚠ Automated backups to DO Spaces will be disabled
+  ✓ Environment validated
+
+════════════════════════════════════════════════════════════
+  Trading Signal Bot v4.0 — cascading top-down analysis
+  Symbol: BTCUSD (BTC-USD)  |  Type: crypto
+  Profile: swing  |  Trigger: manual
+  Cascade order: 3M → 1M → 1W → 1D → 4H → 30m
+════════════════════════════════════════════════════════════
+
+⏳ Fetching market data...
+  ❌ Data fetch failed: No data returned for BTC-USD (30d/30m)
+[2026-11-23T13:21:56]   ✗ BTCUSD FAILED (exit 1) — see /Users/alisa/dev/LLM_Stock_Analyst/_backtest_history/_accumulate_logs/2026-11-23-live.log
+[2026-11-23T13:21:56] → SPXUSD
+$^GSPC: possibly delisted; no price data found  (period=30d)
+
+1 Failed download:
+['^GSPC']: possibly delisted; no price data found  (period=30d)
+
+🔐 Validating environment...
+  ⚠ Telegram notifications will be disabled
+  ⚠ Automated backups to DO Spaces will be disabled
+  ✓ Environment validated
+
+════════════════════════════════════════════════════════════
+  Trading Signal Bot v4.0 — cascading top-down analysis
+  Symbol: SPXUSD (^GSPC)  |  Type: index
+  Profile: swing  |  Trigger: manual
+  Cascade order: 3M → 1M → 1W → 1D → 4H → 30m
+════════════════════════════════════════════════════════════
+
+⏳ Fetching market data...
+  ❌ Data fetch failed: No data returned for ^GSPC (30d/30m)
+[2026-11-23T13:21:58]   ✗ SPXUSD FAILED (exit 1) — see /Users/alisa/dev/LLM_Stock_Analyst/_backtest_history/_accumulate_logs/2026-11-23-live.log
+[2026-11-23T13:21:58] → XAUUSD
+$GC=F: possibly delisted; no price data found  (period=30d)
+
+1 Failed download:
+['GC=F']: possibly delisted; no price data found  (period=30d)
+
+🔐 Validating environment...
+  ⚠ Telegram notifications will be disabled
+  ⚠ Automated backups to DO Spaces will be disabled
+  ✓ Environment validated
+
+════════════════════════════════════════════════════════════
+  Trading Signal Bot v4.0 — cascading top-down analysis
+  Symbol: XAUUSD (GC=F)  |  Type: commodity
+  Profile: swing  |  Trigger: manual
+  Cascade order: 3M → 1M → 1W → 1D → 4H → 30m
+════════════════════════════════════════════════════════════
+
+⏳ Fetching market data...
+  ❌ Data fetch failed: No data returned for GC=F (30d/30m)
+[2026-11-23T13:21:59]   ✗ XAUUSD FAILED (exit 1) — see /Users/alisa/dev/LLM_Stock_Analyst/_backtest_history/_accumulate_logs/2026-11-23-live.log
+  ⚠ skipping _history/BTC/ — Unknown symbol: 'BTC'. Available: BTCUSD, CORN, CRUDE_OIL, ETHUSD, NASUSD, SOLUSD, SPXUSD, WHEAT, XAGUSD, XAUUSD
+
+symbol      runs   new  known  distinct days
+──────────────────────────────────────────────
+BTCUSD        14     0     14             12
+           ℹ 14 runs across 12 day(s) (1.2/day) — repeat runs share their forward window and
+             are ONE observation ensembled, not several
+SPXUSD         8     0      8              8
+XAUUSD         8     0      8              8
+
+imported 0 run(s) spanning 28 distinct day(s)
+[2026-11-23T13:21:59] ═══ done with 3 failure(s) ═══

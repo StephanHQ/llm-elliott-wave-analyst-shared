@@ -1,0 +1,193 @@
+M17681:LLM_Stock_Analyst harasims$ docker exec trading-bot python main.py run SPXUSD
+
+🔐 Validating environment...
+  ⚠ Automated backups to DO Spaces will be disabled
+  ✓ Environment validated
+
+════════════════════════════════════════════════════════════
+  Trading Signal Bot v4.0
+  Symbol: SPXUSD (^GSPC)  |  Type: index
+  Style: text (OHLCV only)  |  Profile: swing  |  Trigger: manual
+  Timeframes: 30m → 4H → 1D → 1W → 1M → 3M
+════════════════════════════════════════════════════════════
+
+⏳ Fetching market data...
+  ✓ 30m: 390 bars  (2026-02-13 → 2026-03-27)
+  ✓ 4H: 165 bars  (2025-12-31 → 2026-03-27)
+  ✓ 1D: 251 bars  (2025-03-28 → 2026-03-27)
+  ✓ 1W: 105 bars  (2024-03-25 → 2026-03-23)
+  ✓ 1M: 60 bars  (2021-04-01 → 2026-03-01)
+  ✓ 3M: 40 bars  (2016-06-30 → 2026-03-31)
+
+⏳ Fetching current price...
+  ✓ $6,368.85
+
+⏳ Fetching base sentiment data...
+  ✓ dxy_last: 100.15
+
+⏳ Fetching index extras (VIX, Put/Call ratio, yields)...
+    Fetching VIX...
+    Fetching CBOE Put/Call ratio...
+    Fetching 10Y yield...
+    Fetching market breadth (RSP, IWM, sectors, HYG)...
+      ✓ rsp_5d_return_pct: -1.69
+      ✓ spy_5d_return_pct: -3.25
+      ✓ breadth_5d_spread: 1.56
+      ✓ breadth_signal_5d: broad_selling_equal_weight_stronger
+      ✓ breadth_20d_spread: -0.12
+      ✓ iwm_5d_return_pct: -1.76
+      ✓ small_cap_signal: small_caps_leading_up_risk_on
+      ✓ xlu_5d_return_pct: 1.81
+      ✓ xlk_5d_return_pct: -5.13
+      ✓ sector_rotation_signal: defensive_rotation_utilities_outperforming
+      ✓ hyg_5d_return_pct: -0.91
+      ✓ credit_stress_signal: mild_credit_concern
+  ✓ vix: 31.05
+  ✓ vix_5d_ago: 26.15
+  ✓ vix_change_5d: 4.9
+  ✓ vix_regime: fear
+  ✓ vix9d: 30.64
+  ✓ vix_term_structure: contango_normal
+  ✓ nominal_10y_yield: 4.44
+  ✓ nominal_10y_yield_5d_ago: 4.33
+  ✓ yield_direction: rising
+  ✓ yield_equity_impact: headwind_for_equities
+  ✓ rsp_5d_return_pct: -1.69
+  ✓ spy_5d_return_pct: -3.25
+  ✓ breadth_5d_spread: 1.56
+  ✓ breadth_signal_5d: broad_selling_equal_weight_stronger
+  ✓ breadth_20d_spread: -0.12
+  ✓ iwm_5d_return_pct: -1.76
+  ✓ small_cap_signal: small_caps_leading_up_risk_on
+  ✓ xlu_5d_return_pct: 1.81
+  ✓ xlk_5d_return_pct: -5.13
+  ✓ sector_rotation_signal: defensive_rotation_utilities_outperforming
+  ✓ hyg_5d_return_pct: -0.91
+  ✓ credit_stress_signal: mild_credit_concern
+
+📂 Prior: 3 theses, 10 active signals
+   Last run: 2026-03-29T18:31:49.612064+00:00
+
+⏳ Building payload...
+  ✓ 🔄 DELTA mode  |  0 image(s)  |  text-only OHLCV
+  ✓ Cached: 1M, 3M
+
+📡 Calling Claude (delta mode)...
+  ✓ Tokens: 17,990 in / 2,967 out  |  Cost: $0.0985  |  Mode: delta
+  📁 History: _history/SPXUSD/2026-03-29T18-31-49.612064_00-00.json
+
+════════════════════════════════════════════════════════════
+  SPXUSD  |  6368.85  |  2026-03-29T18:31:49.612064+00:00 [DELTA]
+  Run: SPXUSD-20260329T1831  |  Trigger: None
+════════════════════════════════════════════════════════════
+
+📊 MARKET STRUCTURE
+────────────────────────────────────────────────────────────
+  Highest Tf Wave Read:
+    Primary [A] complete at 6368.85 on 3/27 - a 634-point decline from the 7002 Cycle [3] terminus (1/28/26)
+    The 5-wave structure from 7002→6368 shows clear impulsive characteristics: Wave (1) 7002→6796 = 206pts, Wave (3) 6965→6632 = 333pts (1.62× Wave 1), Wave (5) 6520→6368 = 152pts
+    The completion at 6368 marked by climactic volume on 3/27 daily bar (5.3B vs 4-6B average) confirms Primary [A] terminus
+    Supercycle correction initiated from the January 2026 high at 7002, with Primary [B] bounce now due targeting 38.2-61.8% retracement levels: 6610-6760 zone.
+  Mid Tf Wave Read:
+    Weekly structure shows the final thrust of Primary [A] accelerating from 6506 (3/20 weekly close) to 6369 (3/27 close) - a -137 point weekly decline on massive volume
+    The 3/23 week attempted recovery to 6581 but failed, forming a lower high before the final capitulation
+    Daily timeframe confirms the terminal Wave (5) from 6520→6368 with five distinct sub-waves visible
+    The 3/27 daily bar closed at 6369 on 5.3B volume - the highest volume bar in the decline phase, suggesting exhaustion selling
+    Current price 6368.85 represents the exact low, with no meaningful bounce yet established.
+  Lowest Tf Wave Read:
+    30m structure shows the final minutes of Primary [A] completion
+    The 3/27 19:30 bar marked the absolute low at 6367.77 on massive 478M volume - the highest 30m volume in the entire dataset
+    This represents classic Wave 5 terminal behavior with climactic selling
+    Since the low, price has remained trapped in a tight 6368-6370 range with declining volume, showing no clear impulsive bounce structure yet
+    The current consolidation around 6368.85 appears to be a continuation pattern rather than a reversal, as no 5-wave bounce structure has emerged from the low.
+  Coherence: aligned
+  Frameworks: Elliott Wave, Volume Analysis, Fibonacci Relationships, Wave Personality
+
+🎯 SCENARIOS
+────────────────────────────────────────────────────────────
+
+  [A] Primary [A] Complete - [B] Zigzag Beginning, Target 6610-6760
+      Probability: 75%  |  Bias: BULLISH  |  Invalidation: 6300  |  Confirmation: 6450
+      Timeframes: 3M, 1M, 1W, 1D
+      Frameworks: Elliott Wave, Fibonacci Retracement, Volume Analysis, Sentiment Confirmation
+      🌊 EW: Primary [A] complete at 6368 - now initiating Primary [B] zigzag structure targeting standard Fibonacci retracements  |  Zigzag (5-3-5)  |  Primary degree  |  ~100% complete
+      Fib: [B] = 38.2% retrace → 6368 + (634 × 0.382) = 6610
+      Fib: [B] = 50% retrace → 6368 + (634 × 0.50) = 6685
+      Fib: [B] = 61.8% retrace → 6368 + (634 × 0.618) = 6760
+            Primary [A] completion at 6368 is confirmed by multiple factors: perfect 5-wave structure with proper
+      Fibonacci relationships (W3 = 1.62×W1), climactic volume on 3/27 (5.3B daily, 478M on 30m terminal bar), and VIX
+      spike to 31.05 indicating fear extreme. The 634-point decline from 7002→6368 provides clear measurement for [B]
+      wave targets. Sentiment data strongly supports a corrective bounce: VIX at 31+ (fear regime), defensive rotation
+      (XLU +1.8% vs XLK -5.1%), credit stress mild but present (HYG -0.9%), and broad selling with equal-weight strength
+      (SPY -3.25% vs RSP -1.69% suggesting quality leadership). Prior bearish thesis extending [A] lower has been
+      invalidated by the terminal characteristics at 6368. Volume pattern, sentiment extremes, and proper wave structure
+      all align for [B] bounce initiation.
+
+  [B] Failed Fifth Wave - [A] Extends via Diagonal, Target 6200-6000
+      Probability: 20%  |  Bias: BEARISH  |  Invalidation: 6450  |  Confirmation: 6200
+      Timeframes: 4H, 30m
+      Frameworks: Elliott Wave, Diagonal Pattern, Volume Analysis
+      🌊 EW: Wave (5) of Primary [A] subdividing into ending diagonal - current consolidation is wave 4 of diagonal  |  Ending Diagonal (3-3-3-3-3)  |  Intermediate degree  |  ~80% complete
+      Fib: Diagonal wave 5 → 1.0×wave 1 = 6200
+      Fib: Extended diagonal → 1.272×wave 1 = 6000
+            Alternative interpretation suggests the 6368 low represents wave 3 of an ending diagonal within Wave (5) of
+      Primary [A]. The lack of impulsive bounce structure from 6368 and continued consolidation below the low supports
+      this view. Diagonals often produce false completion signals with climactic volume at wave 3, not wave 5. The
+      current sideways action would represent wave 4 of the diagonal, with wave 5 targeting 6200-6000 zone. VIX
+      remaining elevated at 31+ and continued defensive rotation support additional downside. However, this scenario
+      requires the diagonal to maintain proper 3-3-3-3-3 subdivisions, and the volume characteristics at 6368 more
+      strongly suggest terminal exhaustion than mid-pattern positioning.
+
+  [C] Degree Error - Intermediate [A] Complete, Cycle [B] Multi-Month Rally
+      Probability: 5%  |  Bias: BULLISH  |  Invalidation: 6300  |  Confirmation: 6800
+      Timeframes: 3M, 1M
+      Frameworks: Elliott Wave, Degree Analysis, Historical Comparison
+      🌊 EW: Miscount - this is Intermediate [A] of Primary [2], not Primary [A] of Supercycle correction  |  Zigzag (5-3-5)  |  Cycle degree  |  ~33% complete
+      Fib: Cycle [B] = 61.8% retrace → 6368 + (1417 × 0.618) = 7243
+      Fib: Cycle [B] = 78.6% retrace → 6368 + (1417 × 0.786) = 7482
+            This challenges the degree assignment by suggesting the bull market from 3585→7002 was only Primary [1] of a
+      larger Cycle degree advance, making the current decline Intermediate [A] of Primary [2]. This would imply a much
+      larger corrective bounce targeting new highs above 7002. The swift, sharp nature of the decline (634 points in 2
+      months) could represent a typical Primary degree [2] wave A. However, the 2-year duration and 95% advance from
+      3585→7002 strongly suggests Cycle degree completion, not Primary. Market breadth deterioration, sector rotation to
+      defensives, and credit concerns all support a larger Supercycle correction beginning, not a mid-bull market
+      Primary [2].
+
+📡 SIGNALS — SWING
+────────────────────────────────────────────────────────────
+
+  🔄 🟢 LONG  |  UPDATE  |  SWING  |  COUNTER_TREND  |  Confidence: 75%
+    🌊 Wave context: Primary [B] zigzag initiation
+    Entry: 6380–6410
+    Stop: 6300  |  Targets: [$6,610, $6,685, $6,760]  |  R:R 3.9
+    🎯 Trigger (confirmation): 5-wave impulsive structure emerging from 6368 low with volume confirmation
+       Watch on: 1D
+       📏 [price.close] gt $6,400 — Daily close above 6400
+       📏 [volume.bar] gt 5000000000 — Volume exceeds 5B daily
+       🔍 [candle_pattern] 1D engulfing — Bullish engulfing pattern
+       ✗ Setup dies if: Daily close below 6300 negates [A] completion $6,300  — 
+    Valid: 21d
+    Management: Exit 40% at 6610, 35% at 6685, trail final 25% with 50-point trailing stop
+
+📡 SIGNALS — INTRADAY
+────────────────────────────────────────────────────────────
+
+  ⏸  ⚪ NEUTRAL  |  NO_TRADE  |  INTRADAY  |  TREND_FOLLOWING  |  Confidence: 0%
+    🌊 Wave context: Consolidation phase
+    No actionable setup on this horizon
+
+💬 TELEGRAM
+────────────────────────────────────────────────────────────
+  📊 *SPXUSD* | $6,369
+🟢 [A] Primary [A] Complete - [B] Zigzag Beginning, Targe — 75%
+🔴 [B] Failed Fifth Wave - [A] Extends via Diagonal, Targ — 20%
+🟢 [C] Degree Error - Intermediate [A] Complete, Cycle [B — 5%
+
+*— SWING —*
+🔺 *LONG* (Primary [B] zigzag initiation) [counter_trend]
+  Entry $6,380–$6,410 | Stop $6,300
+  Targets: $6,610 / $6,685 / $6,760
+  RR 3.9:1 | Conf 75%
+  ⚠️ _5-wave impulsive structure emerging from 6368 low with volume confirmation_
+
+════════════════════════════════════════════════════════════

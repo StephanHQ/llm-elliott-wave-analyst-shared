@@ -1,0 +1,59 @@
+
+1. An as-of signal is issued at the close of the as-of day's daily bar, or when its run saved it
+  ✓ Bitcoin, 1 Jul 2024, run made in Aug 2026: 2 Jul 00:00 UTC
+  ✓ S&P 500, 1 Sep 2026 (New York summer time): 20:00 UTC
+  ✓ S&P 500, 1 Dec 2026 (New York winter time): 21:00 UTC
+  ✓ gold, 1 Oct 2026: 17:00 New York = 21:00 UTC
+  ✓ gold, 1 Dec 2026, no save time known: 22:00 UTC
+  ✓ a run made on the as-of day before the close: issued when it saved (07:25:10 UTC)
+  ✓ Bitcoin's monthly run of 1 Oct 2026, saved 01:25 UTC: issued then
+  ✓ saved exactly at the close: the close
+
+2. A past-data signal starts at the close of its as-of day, not on prices its model saw
+  ✓ the row loads
+  ✓ issued at 1 Feb 00:00 UTC, the close of 31 Jan's daily bar (the run was made in August)
+  ✓ so the 18:00 dip on 31 Jan, inside the bar the model saw, does not count: it fills at 99.5 on 1 Feb 02:00 and takes every target, +2.17R gross
+
+3. A run made on the as-of day itself issues its signal when it saved it
+  ✓ issued at 03:20 UTC on 31 Jan, when the run saved it (not 16:00)
+  ✓ then the 18:00 dip came after the signal: it fills at 99.5 and stops at 95, -1.00R gross
+
+4. Without its run's file, an as-of row is issued at the close of the as-of day
+  ✓ issued at 1 Feb 00:00 UTC
+  ✓ control: a live row keeps its own issued_at
+
+5. save_backtest_run writes the issue time, its source and the run into every row
+  ✓ a past-data run: the row's time is 1 Feb 00:00 UTC, the close of the as-of day (not 16:00)
+  ✓ the row names its run
+  ✓ the run's file records the same issue time
+  ✓ scored as saved: +2.17R gross from 1 Feb
+  ✓ a run saved at 03:20 UTC on its as-of day: the row's time is 03:20 UTC
+  ✓ its run's file: saved 03:20, issued 03:20
+
+6. run_historical_analysis dates its output at the close of the as-of day
+
+════════════════════════════════════════════════════════════
+  HISTORICAL ANALYSIS — BTCUSD
+  As-of date: 2024-06-15
+  Profile: swing  |  TFs: 30m → 4H → 1D → 1W → 1M → 3M
+════════════════════════════════════════════════════════════
+
+⏳ Fetching & truncating OHLCV to 2024-06-15...
+  ✓ 30m: 1628 bars  (2020-01-01 → 2024-06-15)
+  ✓ 4H: 1628 bars  (2020-01-01 → 2024-06-15)
+  ✓ 1D: 1628 bars  (2020-01-01 → 2024-06-15)
+  ✓ 1W: 1628 bars  (2020-01-01 → 2024-06-15)
+  ✓ 1M: 1628 bars  (2020-01-01 → 2024-06-15)
+  ✓ 3M: 18 bars  (2020-03-31 → 2024-06-30)
+  📊 Price at 2024-06-15: $102.00
+
+🙈 Sentiment WITHHELD (live-only sources would leak the future)
+
+📡 Calling Claude (historical cascade, 2024-06-15)...
+
+🔍 Validating signals...
+  📁 Saved: 20240615.json (0 signals)
+  ✓ the run completes
+  ✓ analyzed_at is 16 Jun 2024 00:00 UTC, the close of 15 Jun's daily bar (not 16:00 on 15 Jun)
+
+✓ All checks passed

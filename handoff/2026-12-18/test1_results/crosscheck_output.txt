@@ -1,0 +1,27 @@
+2024-07-01 module: ['B'] independent: ['B'] [(3, 1)] 
+2024-07-31 module: ['B'] independent: ['B'] [(5, 1)] 
+2024-08-30 module: ['B'] independent: ['B'] [(7, 1)] 
+2024-10-29 module: ['A'] independent: ['A'] [(8, 0)] 
+2024-11-28 module: ['A'] independent: ['A'] [(7, 0)] 
+2025-01-27 module: ['A'] independent: ['A'] [(29, 0)] 
+2025-02-26 module: ['A'] independent: ['A'] [(12, 0)] 
+2025-03-28 module: ['A'] independent: ['A'] [(1, 0)] 
+2025-05-27 module: ['C'] independent: ['C'] [(1, 2)] 
+2025-06-26 module: ['B'] independent: ['B'] [(6, 1)] 
+2025-08-25 module: ['A'] independent: ['A'] [(1, 0)] 
+2025-10-24 module: ['A'] independent: ['A'] [(11, 0)] 
+2025-12-23 module: ['A'] independent: ['A'] [(13, 0)] 
+2026-01-22 module: ['A'] independent: ['A'] [(3, 0)] 
+winners agree: True
+2024-07-01 exact fair: [0.541, 0.459, 0.0, 0.0]  MC: [np.float64(0.549), np.float64(0.451), np.float64(0.0), np.float64(0.0)]
+2024-07-01 exact log : [0.557, 0.443, 0.0, 0.0]  MC: [np.float64(0.572), np.float64(0.428), np.float64(0.0), np.float64(0.0)]
+2025-01-27 exact fair: [0.354, 0.646, 0.0]  MC: [np.float64(0.349), np.float64(0.651), np.float64(0.0)]
+2025-01-27 exact log : [0.331, 0.669, 0.0]  MC: [np.float64(0.324), np.float64(0.676), np.float64(0.0)]
+2025-06-26 exact fair: [0.184, 0.816, 0.0]  MC: [np.float64(0.194), np.float64(0.806), np.float64(0.0)]
+2025-06-26 exact log : [0.176, 0.824, 0.0]  MC: [np.float64(0.186), np.float64(0.814), np.float64(0.0)]
+2025-12-23 exact fair: [0.484, 0.516, 0.0, 0.0]  MC: [np.float64(0.487), np.float64(0.513), np.float64(0.0), np.float64(0.0)]
+2025-12-23 exact log : [0.504, 0.496, 0.0, 0.0]  MC: [np.float64(0.511), np.float64(0.489), np.float64(0.0), np.float64(0.0)]
+sign-flip mine 0.62994384765625 scipy 0.62994384765625
+poisson-binomial max abs diff vs brute force: 6.661338147750939e-16
+binomial check: P(X>=11 | 14, .7) mine 0.35516742957765995 scipy 0.3551674295776599
+two-sided mine 1.0 scipy binomtest 1.0

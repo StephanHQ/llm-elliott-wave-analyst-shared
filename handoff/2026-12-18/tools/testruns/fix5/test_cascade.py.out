@@ -1,0 +1,480 @@
+$DX-Y.NYB: possibly delisted; no price data found  (1d 2024-04-16 -> 2024-06-16)
+
+1 Failed download:
+['DX-Y.NYB']: possibly delisted; no price data found  (1d 2024-04-16 -> 2024-06-16)
+1. merge_cascade_scenarios — highest-TF seed, refine, UNCHANGED, new scenario, >4 cap
+  ✓ seeds 2 scenarios with supporting_timeframes=[3M]
+  ✓ UNCHANGED patches probability_pct
+  ✓ UNCHANGED appends [TF] delta_note to reasoning
+  ✓ supporting_timeframes accumulates additively
+  ✓ new scenario C gets its own supporting_timeframes
+  ✓ untouched scenario B not retroactively tagged with 1M
+  ✓ total scenario count is 3
+  ✓ >4-scenario cap is caught as a correctable error
+
+2. First-step constraint (validate_cascade_step_output)
+  ✓ first step with 0 fresh + 1 UNCHANGED scenario -> 2 errors
+  ✓ first step with 2 fresh scenarios -> no errors
+
+3. build_context_entry — truncation, capping, uses MERGED running_scenarios
+  ✓ analysis truncates to <=600 chars
+  ✓ demand_zones capped at 3
+  ✓ scenarios_summary pulled from merged running_scenarios (has labels)
+
+4. Schema validation — TIER_STEP_SCHEMA / SIGNALS_ONLY_SCHEMA
+  ✓ valid tf step passes TIER_STEP_SCHEMA
+  ✓ step missing tier_narrative fails TIER_STEP_SCHEMA
+  ✓ valid signals-only output passes SIGNALS_ONLY_SCHEMA
+  ✓ tf-step-shaped output (no signals/cross_tf_coherence) fails SIGNALS_ONLY_SCHEMA
+
+5. cascade_store — incremental accumulation, status, final assembly conforms to FULL_OUTPUT_SCHEMA
+  ✓ next_timeframe starts at highest TF (3M)
+  ✓ total_steps accounts for the trailing signals phase (6 tf + 1 = 7)
+  ○ 1M contributed no new wave count (1 scenario(s) UNCHANGED)
+  ○ 1W contributed no new wave count (1 scenario(s) UNCHANGED)
+  ○ 1D contributed no new wave count (1 scenario(s) UNCHANGED)
+  ○ 4H contributed no new wave count (1 scenario(s) UNCHANGED)
+  ○ 30m contributed no new wave count (1 scenario(s) UNCHANGED)
+  ✓ all 6 timeframe steps recorded
+  ✓ status still in_progress before the dedicated signals step runs
+  ✓ next_timeframe is 'signals' once every timeframe is done
+  ✓ all 7 steps recorded (6 timeframes + signals)
+  ✓ status flips to complete only after the dedicated signals step
+  ✓ next_timeframe is None after the cascade finishes
+  ✓ highest tier joins 3M and 1M narratives
+  ✓ mid tier joins 1W/1D/4H narratives
+  ✓ lowest tier has the 30m narrative
+  ✓ structural_levels accumulates one zone per timeframe
+  ✓ get_cascade_status reports completed timeframes in cascade order, including the trailing 'signals' phase
+  ✓ get_cascade_status reports status=complete
+  ✓ assembled cascade output conforms to FULL_OUTPUT_SCHEMA with zero errors
+  ✓ cascade progress file cleared
+
+6. End-to-end orchestration, fully mocked — zero network, zero CLI cost
+
+════════════════════════════════════════════════════════════
+  Trading Signal Bot v4.0 — cascading top-down analysis
+  Symbol: BTCUSD (BTC-USD)  |  Type: crypto
+  Profile: swing  |  Trigger: manual
+  Cascade order: 3M → 1M → 1W → 1D → 4H → 30m
+════════════════════════════════════════════════════════════
+
+⏳ Fetching market data...
+  ✓ 30m: 30 bars  (2026-01-01 → 2026-01-30)
+  ✓ 4H: 30 bars  (2026-01-01 → 2026-01-30)
+  ✓ 1D: 30 bars  (2026-01-01 → 2026-01-30)
+  ✓ 1W: 30 bars  (2026-01-01 → 2026-01-30)
+  ✓ 1M: 30 bars  (2026-01-01 → 2026-01-30)
+  ✓ 3M: 30 bars  (2026-01-01 → 2026-01-30)
+
+⏳ Fetching current price...
+  ✓ $100.00
+
+⏳ Fetching base sentiment data...
+
+⏳ Fetching crypto derivatives (Binance)...
+
+📂 Prior: 0 theses, 0 active signals
+   Last run: None
+
+  Mode: 🔵 FULL
+
+📡 Step 1/7 — 3M (highest tier)...
+  ⚠ Dropped 1 demand_zones level(s) tagged with a different timeframe than this step (3M)
+
+📡 Step 2/7 — 1M (highest tier)...
+  ⚠ Dropped 1 demand_zones level(s) tagged with a different timeframe than this step (1M)
+  ○ 1M contributed no new wave count (1 scenario(s) UNCHANGED)
+
+📡 Step 3/7 — 1W (mid tier)...
+  ⚠ Dropped 1 demand_zones level(s) tagged with a different timeframe than this step (1W)
+  ○ 1W contributed no new wave count (1 scenario(s) UNCHANGED)
+
+📡 Step 4/7 — 1D (mid tier)...
+  ⚠ Dropped 1 demand_zones level(s) tagged with a different timeframe than this step (1D)
+  ○ 1D contributed no new wave count (1 scenario(s) UNCHANGED)
+
+📡 Step 5/7 — 4H (mid tier)...
+  ⚠ Dropped 1 demand_zones level(s) tagged with a different timeframe than this step (4H)
+  ○ 4H contributed no new wave count (1 scenario(s) UNCHANGED)
+
+📡 Step 6/7 — 30m (lowest tier)  [lowest]...
+  ⚠ Dropped 1 demand_zones level(s) tagged with a different timeframe than this step (30m)
+  ○ 30m contributed no new wave count (1 scenario(s) UNCHANGED)
+
+📡 Step 7/7 — signals  [FINAL]...
+
+🔍 Validating signals...
+
+🖼  Generating EW charts...
+  ✓ run_analysis_cascade returns total accumulated cost
+  ✓ calls happened in highest-to-lowest order across ALL 6 timeframes (no more is_final dispatch to call_claude)
+  ✓ exactly one dedicated post-loop signals-only call, phase=signals_only
+  ✓ save_run called exactly once with a schema-valid final output
+  ✓ saved output has signals from the dedicated signals call
+  ✓ saved output has structural_levels from every step
+  ✓ Fix B regression guard: wrong-timeframe demand_zones still filtered (non-exempt keys unaffected by the fib_levels exemption)
+  ✓ Fix B: fib_levels (no timeframe tag) survive the per-step filter instead of being dropped as 'wrong timeframe' on every single step
+  ✓ Fix B: identical-price fib_levels contributed by all 6 steps dedupe to 1, not 6, once the filter stops pruning them
+  ✓ save_history called exactly once
+  ✓ display called exactly once
+  ✓ cascade progress file cleared after a successful run
+  ✓ generate_cascade_charts called exactly once (mocked here — this test's fake flat OHLCV must never actually be rendered to the real charts/BTCUSD/ directory on disk)
+  ✓ generate_per_scenario_charts called exactly once (mocked, same reason)
+  ✓ generate_per_degree_charts called exactly once (mocked, same reason)
+  ✓ generate_interactive_chart called exactly once (mocked, same reason)
+  ✓ export_wave_count_tree called exactly once (mocked, same reason)
+
+7. Fix A — normalize_wave_count_degrees coerces compound degree strings (exact strings from the real BTCUSD log)
+  ✓ 'Minor within Cycle' -> 'Minor'
+  ✓ 'Minute within Minor within Cycle' -> 'Minute'
+  ✓ 'Sub-Minute within Minute within Minor within Cycle' -> 'Minute'
+  ✓ already-canonical degree left untouched, not counted
+  ✓ no canonical token found -> left as-is, not counted
+  ✓ non-dict/missing wave_count doesn't crash
+  ✓ compound degree fails TIER_STEP_SCHEMA before normalization
+  ✓ same object passes TIER_STEP_SCHEMA after normalization
+
+8. Fix B — cascade_store.py dedup guard for fib_levels (isolated from the orchestration mock above)
+  ✓ identical-price fib_levels across 2 steps dedupe to 2 total (not 4)
+  ✓ distinct-price fib_levels both retained
+
+9. Fix C — dedicated missing-field retry doesn't count against the normal correction budget
+  ✓ _extract_missing_required_fields: pure missing-property errors -> field names
+  ✓ _extract_missing_required_fields: multiple missing fields
+  ✓ _extract_missing_required_fields: mixed with a non-required-property error -> None
+  ✓ _extract_missing_required_fields: empty list -> None
+  ✓ _build_missing_field_prompt names the field and says 'before anything else'
+  ✓ Mechanism 1 fix: parse-failure correction prompt now asks to preserve unrelated fields
+  ⚠ 1D step missing required field(s) ['tier_narrative'] — dedicated retry 1/1 (free — not counted against the normal correction budget)
+  ⚠ 1D step validation failed (1 issue(s)):
+     - scenarios: [] should be non-empty
+  ✓ 1D step schema valid after 1 correction round(s) + 1 missing-field retr(ies)
+  ✓ 1D step tokens: 30 in / 60 out / 0 cache-write / 0 cache-read  |  Cost: $0.0030
+  ✓ missing-field-then-different-error sequence resolves to a fully valid output in 3 calls, proving the free retry didn't consume the 1-round normal budget
+
+10. Stage 6 part 2 — historical_analysis.py's sweep_cache write-side extension (richer shape: analysis + scenarios_summary + key_levels, not just a bare string)
+
+════════════════════════════════════════════════════════════
+  HISTORICAL ANALYSIS — BTCUSD
+  As-of date: 2024-06-15
+  Profile: swing  |  TFs: 30m → 4H → 1D → 1W → 1M → 3M
+════════════════════════════════════════════════════════════
+
+⏳ Fetching & truncating OHLCV to 2024-06-15...
+  ✓ 30m: 1628 bars  (2020-01-01 → 2024-06-15)
+  ✓ 4H: 1628 bars  (2020-01-01 → 2024-06-15)
+  ✓ 1D: 1628 bars  (2020-01-01 → 2024-06-15)
+  ✓ 1W: 1628 bars  (2020-01-01 → 2024-06-15)
+  ✓ 1M: 1628 bars  (2020-01-01 → 2024-06-15)
+  ✓ 3M: 18 bars  (2020-03-31 → 2024-06-30)
+  📊 Price at 2024-06-15: $102.00
+
+🕰  Reconstructing sentiment as of 2024-06-15...
+  ✓ 0 field(s) reconstructed  |  ABSENT: fear_greed_index, dxy_last, funding_rate_latest, oi_latest_usd, ls_ratio_latest, taker_ratio_latest
+
+📡 Calling Claude (historical cascade, 2024-06-15)...
+  ○ 1M contributed no new wave count (1 scenario(s) UNCHANGED)
+  ○ 1W contributed no new wave count (1 scenario(s) UNCHANGED)
+  ○ 1D contributed no new wave count (1 scenario(s) UNCHANGED)
+  ○ 4H contributed no new wave count (1 scenario(s) UNCHANGED)
+  ○ 30m contributed no new wave count (1 scenario(s) UNCHANGED)
+
+🔍 Validating signals...
+  📁 Saved: 20240615.json (0 signals)
+  ✓ run_historical_analysis returns a result with the mocked cascade wired in
+  ✓ sweep_cache gets an entry for every cacheable TF
+  ✓ sweep_cache[1M] has the richer shape (period_key/analysis/scenarios_summary/key_levels), not just the old 2-key {period_key, analysis}
+  ✓ sweep_cache[1M]['analysis'] carries this TF's own narrative
+  ✓ sweep_cache[1M]['scenarios_summary'] is non-empty (built from progress['scenarios'], not a bare string)
+
+11. wave_continuation — call_claude_tier_step() catches bad ext_ratio math in a scenario's wave_continuation and gets it fixed via a normal correction round
+  ⚠ 1D step wave_continuation math doesn't match ext_ratio (1 issue(s)):
+     - Scenario A wave_continuation: target[0] stated price 999.0 doesn't match its own ext_ratio 1.618 — target_price = basis_wave_start_price (no projection_origin_price given) + (basis_wave_end_price - basis_wave_start_price) × ext_ratio gives 261.8 (281.59% off, 737.2pts). Either fix the arithmetic, or — if you are projecting this wave's length from a DIFFERENT price than the basis wave's own start (e.g. wave 5 = 1.0 x wave 1 measured from the wave 4 low) — set projection_origin_price to the price you are measuring from.
+  ✓ 1D step schema valid after 1 correction round(s)
+  ✓ 1D step tokens: 20 in / 40 out / 0 cache-write / 0 cache-read  |  Cost: $0.0020
+  ✓ bad wave_continuation math resolves to the corrected output via a normal correction round (not the missing-field free retry)
+
+12. record_chart_pivots — snapshots each step's own wave_pivots for charting, keyed by timeframe, skips scenarios with no wave_pivots (e.g. UNCHANGED deltas)
+  ✓ chart_pivots seeded empty by init_cascade_progress
+  ✓ captures the scenario that has wave_pivots
+  ✓ captured entry carries the pivots array through unchanged
+  ✓ captured entry also carries the degree it was stated at (for by-degree charts)
+  ✓ UNCHANGED scenario (no wave_count/wave_pivots) is silently skipped, not an entry
+  ✓ a step with zero wave_pivots anywhere doesn't create an empty key for that tf
+  ✓ TIER_STEP_SCHEMA accepts a scenario carrying wave_pivots (with the now-required date)
+  ✓ TIER_STEP_SCHEMA rejects a wave_pivot missing its now-required date (anchoring by price alone is exactly the ambiguity dates were added to fix)
+
+13. charts.py — _resolve_panel_scenarios fallback + _fits_panel_scale guards against plotting a coarser-degree pivot chain on a much tighter panel
+  ✓ scenario A (only ever seen at 3M) still resolves at 30m via backward fallback
+  ✓ scenario B (fresher at 1D) resolves from 1D, not further back
+  ✓ at 1D itself, scenario B uses its own 1D entry (not carried)
+  ✓ Primary-degree span (2237->7793, carried onto a 30m panel) fails the fit check against a tight recent 30m range (~7650-7800)
+  ✓ a genuinely 30m-scale pivot chain (~100pt span, inside the panel's own range) fits
+  ✓ fewer than 2 prices can't be judged -> treated as fitting (nothing to compare)
+  ✓ degenerate (zero-height) panel -> treated as fitting, not a false skip
+  ✓ real BTCUSD regression: a Supercycle-degree origin (~20000) carried onto a 1D panel whose own real range is ~60000-80000 must be rejected (this exact case slipped past the earlier fixed-ratio check)
+  ✓ boundary check: candle fraction exactly at _MIN_CANDLE_FRACTION (0.4) still fits
+  ✓ boundary check: candle fraction just under _MIN_CANDLE_FRACTION (0.4) does not fit
+
+14. Cascade resume — load_resumable_progress detection (real bug: after burning 6 Claude calls, the trailing signals-only call hit a quota error and the whole cascade had to restart from scratch, re-paying for all 6)
+  ✓ no progress file on disk -> not resumable
+  ○ 1M contributed no new wave count (1 scenario(s) UNCHANGED)
+  ✓ status=complete (run actually succeeded) -> not resumable
+  ○ 1M contributed no new wave count (1 scenario(s) UNCHANGED)
+  ✓ profile mismatch vs. what's being requested now -> not resumable
+  ○ 1M contributed no new wave count (1 scenario(s) UNCHANGED)
+  ✓ next_timeframe != signals (failed mid-cascade, not on the trailing call) -> not resumable — a more general resume isn't supported
+  ○ 1M contributed no new wave count (1 scenario(s) UNCHANGED)
+  ✓ timeframe list mismatch (different steps requested than were completed) -> not resumable
+  ○ 1M contributed no new wave count (1 scenario(s) UNCHANGED)
+  ✓ missing context_entries (pre-upgrade progress file, nothing to reconstruct the signals payload from) -> not resumable
+  ○ 1M contributed no new wave count (1 scenario(s) UNCHANGED)
+  ✓ happy path: every timeframe done, only the signals call failed -> resumable
+  ✓ resumable progress carries the accumulated scenarios through
+  ✓ resumable progress carries one context_entry per completed timeframe
+
+   Orchestration-level: run_analysis_cascade actually SKIPS the per-timeframe loop and makes only the signals call when a resumable progress file exists on disk
+  ○ 1M contributed no new wave count (1 scenario(s) UNCHANGED)
+  ○ 1W contributed no new wave count (1 scenario(s) UNCHANGED)
+  ○ 1D contributed no new wave count (1 scenario(s) UNCHANGED)
+  ○ 4H contributed no new wave count (1 scenario(s) UNCHANGED)
+  ○ 30m contributed no new wave count (1 scenario(s) UNCHANGED)
+
+════════════════════════════════════════════════════════════
+  Trading Signal Bot v4.0 — cascading top-down analysis
+  Symbol: BTCUSD (BTC-USD)  |  Type: crypto
+  Profile: swing  |  Trigger: manual
+  Cascade order: 3M → 1M → 1W → 1D → 4H → 30m
+════════════════════════════════════════════════════════════
+
+⏳ Fetching market data...
+  ✓ 30m: 30 bars  (2026-01-01 → 2026-01-30)
+  ✓ 4H: 30 bars  (2026-01-01 → 2026-01-30)
+  ✓ 1D: 30 bars  (2026-01-01 → 2026-01-30)
+  ✓ 1W: 30 bars  (2026-01-01 → 2026-01-30)
+  ✓ 1M: 30 bars  (2026-01-01 → 2026-01-30)
+  ✓ 3M: 30 bars  (2026-01-01 → 2026-01-30)
+
+⏳ Fetching current price...
+  ✓ $105.00
+
+⏳ Fetching base sentiment data...
+
+⏳ Fetching crypto derivatives (Binance)...
+
+📂 Prior: 0 theses, 0 active signals
+   Last run: None
+
+  ↻ Resuming — every timeframe step already completed in a prior attempt ($2.40 already spent there); re-running only the signals step that failed last time.
+
+📡 Step 7/7 — signals  [FINAL]...
+
+🔍 Validating signals...
+
+🖼  Generating EW charts...
+  ✓ Interactive chart saved: /Volumes/ATM_project/claude-scratch/elliott-public-repo/wt/integration/charts/BTCUSD/BTCUSD_interactive.html
+  ✓ resumed run returns a cost (didn't fail)
+  ✓ resumed run calls call_claude_tier_step ZERO times — the per-timeframe loop was genuinely skipped, not silently re-run at full cost
+  ✓ resumed run still makes exactly one signals-only call
+  ✓ save_run called with the resumed scenarios intact (not lost/reset)
+  ✓ resumed run's saved current_price is the FRESH price fetched now (105.0), not the seeded attempt's stale price (100.0) — entry/stop distances must reflect where the market actually is, not where it was when the original attempt started
+  ✓ cascade progress file cleared after the resumed run completes successfully
+
+15. charts.py — _resolve_render_tf must also check bar-span legibility, not just price containment (real bug: BTCUSD_A_Primary.png crammed 4 labels onto 1-2 candles at its native 1M scale, even though every price was technically in range)
+  ✓ sanity: the 4 pivots ARE priced within the 1M bar's own range (containment alone would wrongly call this tf usable)
+  ✓ sanity: but they collapse onto a single 1M bar -- fails the span check directly
+  ✓ sanity: the same chain DOES span multiple distinct bars at 1D
+  ✓ _resolve_render_tf does NOT settle for its native 1M scale once it fails legibility there, even though 1M passes containment
+  ✓ _resolve_render_tf climbs FINER to 1D instead (spreading the same tight cluster across more, narrower bars) rather than coarser (which would only make the cramming worse)
+  ✓ regression guard: a chain reaching outside 1D's range still climbs COARSER (to 1M/3M) as before -- the new finer-search pass doesn't override this
+
+16. charts.py — date-based pivot anchoring (_nearest_bar_idx_by_date / _pivot_in_panel) is preferred over nearest-price, which is genuinely ambiguous whenever a price level recurs at an unrelated date
+  ✓ nearest-BY-PRICE alone is genuinely ambiguous here: price 100 ties between bar0 (Jan1) and bar2 (Jan3, identical range) and always resolves to the FIRST (Jan1) -- exactly the failure mode dates are meant to fix
+  ✓ nearest-BY-DATE correctly picks bar2 (Jan3) when the pivot states that date, even though price-matching alone would have picked bar0
+  ✓ a pivot with no date returns None from the date-anchor, not a guess (so the caller knows to fall back to price)
+  ✓ a pivot with an unparseable date also returns None
+  ✓ _pivots_to_xy anchors by the STATED date, not price-proximity -- lands on bar2 (Jan3), not bar0 (Jan1), for the price-100 pivot
+  ✓ _pivots_to_xy still advances chronologically for the second pivot (bar3, Jan4)
+  ✓ a pivot missing its date falls back to nearest-price anchoring (backward compatible with chart_pivots persisted before dates existed)
+  ✓ _pivot_in_panel: a pivot with a date inside the panel's date range is contained even if its price is technically outside the panel's price range -- date is authoritative when present
+  ✓ _pivot_in_panel: a pivot with a date OUTSIDE the panel's range is not contained even if its price would fall inside the panel's price range
+  ✓ _pivot_in_panel: falls back to price-range containment when no date is given
+  ✓ _nearest_bar_idx_by_date doesn't crash on a tz-AWARE df index (matches real yfinance data) against a tz-naive pivot date
+  ✓ _pivot_in_panel doesn't crash on a tz-AWARE df index either
+  ✓ _pivots_to_xy against tz-aware real-shaped data still anchors by date correctly (bar2, Jan3), not price-proximity (which would pick bar0)
+
+17. interactive.py — data export + HTML generation for the interactive chart (Plotly-based, replaces the by_timeframe/by_degree PNG sprawl)
+  ✓ _frame_records returns one dict per bar with all OHLCV fields
+  ✓ _frame_records is NOT tail-truncated -- interactive charts show full history, unlike the static PNGs' _tail_df window
+  ✓ _frame_records on empty/None df returns an empty list, not a crash
+  ✓ _scenario_traces_payload keeps only pivots with BOTH price and date -- an interactive trace can't place a point without a real (x,y) coordinate
+  ✓ _scenario_traces_payload passes through label/probability/degree/source_tf unchanged
+  ✓ _degree_tree_payload collapses consecutive SAME-degree cascade steps into ONE node (Cycle stated at both 3M and 1M -> 1 node, not 2)
+  ✓ ...keeping the FINER (later) restatement's pivots for that collapsed node (1M's 2 pivots, not 3M's 1)
+  ✓ ...and recording every timeframe that contributed to the collapsed node
+  ✓ a genuinely different degree (Primary at 1W) becomes its own SEPARATE node, not merged into the Cycle node
+  ✓ export_interactive_chart_data top-level shape has every expected key
+  ✓ export_interactive_chart_data is fully JSON-serializable (no stray DataFrame/Timestamp objects leaking into the payload)
+  ✓ zones are correctly scoped to their own timeframe (1D's demand zone doesn't leak onto 4H)
+  ✓ vendored Plotly bundle exists on disk (interactive charts silently no-op without it -- this would be a packaging regression)
+  ✓ Interactive chart saved: /Volumes/ATM_project/claude-scratch/elliott-public-repo/wt/integration/charts/TESTSYM/TESTSYM_interactive.html
+  ✓ generate_interactive_chart returns the output path and actually writes the file
+  ✓ generated HTML starts with a real doctype
+  ✓ no leftover __TOKEN__ placeholders after substitution (a silent sign the .replace() chain missed one)
+  ✓ the vendored Plotly library is actually embedded inline (page works offline) rather than loaded from a CDN <script src> tag -- note Plotly's own minified source harmlessly mentions cdn.plot.ly as an unused default config value (topojsonURL, for geo traces this page never renders), so check for the actual risk (an external script tag) instead of a blanket substring match
+  ✓ the embedded CHART_DATA block is valid, re-parseable JSON matching what export_interactive_chart_data produced
+
+18. charts.py — relabel_scenario_label / load_chart_pivots_from_wave_count_tree (the relabel-scenario CLI command's underlying data layer, no LLM call)
+  ⚠ No wave-count file at /Volumes/ATM_project/claude-scratch/elliott-public-repo/wt/integration/charts/TESTRELABEL/TESTRELABEL_wave_counts.json — run the analysis at least once first.
+  ✓ relabel_scenario_label fails cleanly (False, no crash) when no wave_counts.json exists yet for this symbol
+  ✓ Wave-count tree saved: /Volumes/ATM_project/claude-scratch/elliott-public-repo/wt/integration/charts/TESTRELABEL/TESTRELABEL_wave_counts.json  (1 scenarios)
+  ⚠ Scenario 'Z' not found in /Volumes/ATM_project/claude-scratch/elliott-public-repo/wt/integration/charts/TESTRELABEL/TESTRELABEL_wave_counts.json (available: ['A']).
+  ✓ relabel_scenario_label fails cleanly (False) for a scenario_id that doesn't exist in the file, without touching what IS there
+  ✓ [A] relabeled: 'Original label' → 'New label'
+  ✓ relabel_scenario_label succeeds (True) for a real scenario_id
+  ✓ the label is actually persisted to disk, not just returned
+  ✓ relabeling touches ONLY the label -- wave_counts/pivots/direction_bias for that scenario are byte-for-byte unchanged
+  ✓ load_chart_pivots_from_wave_count_tree reconstructs a chart_pivots dict keyed by timeframe, matching what was originally exported
+  ✓ ...and the RENAMED label carries through to every timeframe entry for that scenario (both 3M's and 1D's), not just the one that happened to be edited
+  ✓ ...pivots/degree/probability_pct survive the round-trip unchanged
+  ✓ tf_order round-trips unchanged too
+  ✓ load_chart_pivots_from_wave_count_tree returns None (not a crash) for a symbol with no wave_counts.json at all
+
+19. Tier 1 — per-timeframe detail that the cascade used to destroy on its way down
+  ✓ first full contribution seeds wave_count_history with one tagged entry
+  ✓ second full contribution appends, in cascade order (coarse -> fine)
+  ✓ history preserves each timeframe's OWN degree (Minor at 1W, Minute at 1D)
+  ✓ the 1W reading's wave_continuation survives the 1D overwrite -- THE regression this fixes
+  ✓ ...and it is genuinely absent from the current wave_count, so history is the only copy
+  ✓ the 1W reading's own fibonacci_targets survive too
+  ✓ the 1W reading's own wave_position_detail survives too
+  ✓ wave_count still holds the LATEST reading (every existing consumer unaffected)
+  ✓ UNCHANGED appends nothing to history (it states no wave_count by definition)
+  ✓ ...but UNCHANGED still patches probability, as before
+  ✓ merging does not mutate the prior list in place (no shared-reference bleed)
+  ✓ history entries are deep-copied, not aliased to the step output
+  ✓ a full contribution with no wave_count at all appends nothing (no crash)
+  ✓ both mid-tier timeframes keep their own separate narrative entry
+  ✓ the lossy tier rollup is UNCHANGED (backward compat for display/telegram/schema)
+  ✓ assemble_final_output surfaces narratives on the finished run
+  ✓ an empty narrative creates no key (no blank entries to filter downstream)
+  ○ 1D contributed no new wave count (1 scenario(s) UNCHANGED)
+  ✓ wave_count_history + narratives still validate against FULL_OUTPUT_SCHEMA
+  ✓ a delta run publishes THIS run's narratives, not the prior run's
+  ✓ ...and a delta with no narratives at all leaves the prior ones alone
+  📁 Cascade audit trail: _history/TESTARCHIVE/TESTARCHIVE-20260826T2042_cascade.json
+  ✓ archive_cascade_progress returns the path it wrote
+  ✓ archive is named for the run_id, under _history/<SYM>/
+  ✓ archived run keeps the per-step audit trail assemble_final_output drops
+  ✓ archived run keeps each step's OWN structural_levels_contributed
+  ✓ archived run keeps the context_entries handed down the cascade
+  ✓ archived run keeps the per-timeframe narratives too
+  ✓ clearing the live progress file leaves the archive intact
+  ⚠ Cascade progress archiving failed (non-fatal): Object of type set is not JSON serializable
+  ✓ archiving a non-serializable progress dict fails soft (never sinks a finished run)
+
+20. Surfacing the preserved per-timeframe readings + a reachable delta mode
+  ✓ detail index is keyed {scenario_id: {timeframe: entry}}
+  ✓ detail carries what chart_pivots always dropped
+  ✓ each timeframe gets its OWN text, not the finest step's survivor
+  ✓ absent keys are omitted rather than emitted as None
+  ✓ no history / no scenarios degrades to {} (pre-Tier-1 runs unaffected)
+  ✓ Wave-count tree saved: /Volumes/ATM_project/claude-scratch/elliott-public-repo/wt/integration/charts/TESTDETAIL/TESTDETAIL_wave_counts.json  (1 scenarios)
+  ✓ without scenarios the tree is byte-identical to before (pure opt-in)
+  ✓ Wave-count tree saved: /Volumes/ATM_project/claude-scratch/elliott-public-repo/wt/integration/charts/TESTDETAIL/TESTDETAIL_wave_counts.json  (1 scenarios)
+  ✓ with scenarios each timeframe entry carries its own reading
+  ✓ enrichment is additive — pivots/degree/probability untouched
+  ✓ the round-trip loader still reads an ENRICHED tree
+  ✓ each degree node carries its own detail block
+  ✓ degree-tree without scenarios still builds (detail simply empty)
+  ✓ a collapsed same-degree node keeps the finer step's detail
+  ✓ Interactive chart saved: /Volumes/ATM_project/claude-scratch/elliott-public-repo/wt/integration/charts/TESTDETAIL/TESTDETAIL_interactive.html
+  ✓ interactive page still generates with the enriched payload
+  ✓ the per-degree reading is actually embedded in the page
+  ✓ no undefined CSS var slipped into the new detail styles
+  ✓ last_price is preferred over the entry-zone heuristic
+  ✓ a flat market one hour later now correctly yields DELTA
+  ✓ ...while a genuine >3% move still forces FULL
+  ✓ stores written before last_price fall back to the old behaviour unchanged
+  ✓ a stale run is still FULL regardless of price
+  ✓ save_run persists last_price from the run's own current_price
+
+21. system prompt / schema contradiction — the 100%-reproducible missing tier_narrative
+  ✓ the contradiction is real: OUTPUT FORMAT never mentions tier_narrative
+  ✓ ...while TIER_STEP_SCHEMA requires exactly that field
+  ✓ stripped prompt drops the OUTPUT FORMAT section
+  ✓ ...including the worked shape that was being copied
+  ✓ every OTHER section survives intact
+  ✓ the section AFTER the block is not swallowed by the strip
+  ✓ default stays inclusive — the legacy full path is untouched
+  ✓ a prompt with no OUTPUT FORMAT section passes through unchanged
+  ✓ a trailing OUTPUT FORMAT section (no following heading) is still removed
+  ✓ the replacement instruction names the two fields that were being over-emitted
+  ✓ 1W step tokens: 10 in / 20 out / 0 cache-write / 0 cache-read  |  Cost: $0.0010
+  ✓ call_claude_tier_step actually sends the STRIPPED prompt
+  ✓ ...and appends the shape-source instruction instead
+  ✓ Tokens: 10 in / 20 out / 0 cache-write / 0 cache-read  |  Cost: $0.0010  |  Mode: full
+  ✓ the dedicated signals call (schema override) is stripped too
+  ✓ Tokens: 10 in / 20 out / 0 cache-write / 0 cache-read  |  Cost: $0.0010  |  Mode: full
+
+🔍 Validating signals...
+  ✓ the legacy full path (no schema override) KEEPS the block — its shape IS that example
+
+22. Every REQUIRED schema field must be specified in the instructions that replaced the stripped OUTPUT FORMAT block
+  ✓ tier-step instructions specify REQUIRED wave_count field 'pattern_type'
+  ✓ tier-step instructions specify REQUIRED wave_count field 'degree'
+  ✓ tier-step instructions specify REQUIRED wave_count field 'ew_rule_violations'
+  ✓ tier-step instructions specify REQUIRED scenario field 'scenario_id'
+  ✓ tier-step instructions specify REQUIRED scenario field 'label'
+  ✓ tier-step instructions specify REQUIRED scenario field 'probability_pct'
+  ✓ tier-step instructions specify REQUIRED scenario field 'direction_bias'
+  ✓ tier-step instructions specify REQUIRED scenario field 'wave_count'
+  ✓ tier-step instructions specify REQUIRED scenario field 'reasoning'
+  ✓ tier-step instructions specify REQUIRED top-level field 'tier_narrative'
+  ✓ tier-step instructions specify REQUIRED top-level field 'structural_levels'
+  ✓ tier-step instructions specify REQUIRED top-level field 'scenarios'
+  ✓ the worked shape's top-level keys ARE exactly TIER_STEP_SCHEMA's shape
+  ✓ the shape example itself validates against TIER_STEP_SCHEMA's own required list
+  ✓ instructions explicitly rule out the prior_analysis keys the model copied
+  ✓ signals instructions specify REQUIRED signal field 'signal_id'
+  ✓ signals instructions specify REQUIRED signal field 'signal_type'
+  ✓ signals instructions specify REQUIRED signal field 'trade_horizon'
+  ✓ signals instructions specify REQUIRED signal field 'direction'
+  ✓ signals instructions state the closed direction enum
+  ✓ ...and explicitly rule out the invented 'FLAT' direction that failed validation
+  ✓ signals worked shape covers both SIGNALS_ONLY_SCHEMA keys
+
+23. Scenario staleness + per-step contribution — reporting, not acting
+  ✓ a scenario refined at the finest timeframe is 0 stale
+  ✓ the real B case — stated once at 3M — reports 5 timeframes stale
+  ✓ a mid-cascade refinement counts only the steps AFTER it
+  ✓ 'signals' is excluded — it is a synthesis phase, not a timeframe
+  ✓ a scenario with no history at all reports None rather than crashing or faking 0
+  ✓ annotating never drops or reweights a stale scenario (report-only)
+  ○ 1M contributed no new wave count (1 scenario(s) UNCHANGED)
+  ○ 1W contributed no new wave count (1 scenario(s) UNCHANGED)
+  ○ 1D contributed no new wave count (1 scenario(s) UNCHANGED)
+  ○ 4H contributed no new wave count (1 scenario(s) UNCHANGED)
+  ○ 30m contributed no new wave count (1 scenario(s) UNCHANGED)
+  ✓ assemble_final_output annotates staleness on the finished run
+  ✓ ...and a scenario the later steps only marked UNCHANGED is stale too
+  ✓ the seeding step records the wave counts it contributed
+  ✓ an all-UNCHANGED step records ZERO contributed — the 1M case, now countable
+  ✓ every timeframe step carries both counters
+  ✓ a full contribution WITHOUT a wave_count is not counted as one
+  ✓ the E2E runs leave no fixture archives in the real _history/BTCUSD/
+  ✓ the tests append nothing to the real _store/_cost_log.jsonl
+
+23. Signal/scenario coherence — recorded, suppressed only at presentation
+  ✓ a signal opposing the lead scenario is flagged
+  ✓ ...and one agreeing with it is not
+  ✓ the lead is the HIGHEST-probability scenario, not the first
+  ✓ a NEUTRAL lead makes nothing contradictory
+  ✓ a suppressed signal keeps signal_type NEW so it still reaches trades.jsonl
+  ✓ ...and stays in output['signals'] rather than being removed
+  ✓ the telegram message drops the contradicting signal
+  ✓ ...while keeping the aligned one
+  ✓ suppressing every signal stops the message entirely rather than sending an empty one
+
+✓ All checks passed

@@ -1,0 +1,47 @@
+
+1a. Play every signal from its own time (not from a 60-day window)
+  ✓ a signal 121 days old fills right after its own time (1 Feb), not in the last 60 days
+  ✓ ...and is the winner it was (all targets), not the April loser
+
+1b. The monthly job downloads from before the earliest signal
+  ✓ scoring without a snapshot asks yfinance for a start, never a period
+  ✓ ...and that start lies at least 14 days before the signal (ATR history)
+  ✓ the CLI downloads once, starting before the earliest of the market's signals
+  ✓ downloaded New York-time bars come back in UTC
+
+1c. The fixed price snapshot is checked against its fingerprints
+  ✓ the snapshot loads when its fingerprint matches
+  ✓ ...and is refused after one price changes by 0.01
+
+2. A repeated signal is counted once
+  ✓ the same signal re-issued an hour later is one trade, not two
+  ✓ ...the later row is reported as a repeat of the first
+  ✓ ...and the earlier one is kept when the rows come in another order
+  ✓ a 36h signal re-issued 30 h later is a repeat; 40 h later it is a new signal
+  ✓ a re-issue with a different target is its own signal
+  ✓ the same levels on another horizon are another signal
+
+3. A signal not entered before it expires is no trade
+  ✓ a 24h signal first touched 25.5 h later is 'expired', not a trade
+  ✓ ...and the result names when it expired
+  ✓ a touch in the hour that spans the expiry (10:00-11:00) does not count
+  ✓ a touch at 05:00, inside the 24 hours, fills
+  ✓ the same touch fills a 14-day swing signal
+  ✓ a signal still valid when the prices end is 'pending', not 'expired'
+
+4. A signal whose levels cannot make a trade is never scored
+  ✓ the 27 Aug SPX short (stop 7728.86 inside its zone) is 'invalid_geometry', no R
+  ✓ ...with its stop above the zone (7800) the same signal is a trade
+  ✓ a LONG stop inside its zone (99.5 in 99-100) is 'invalid_geometry'
+  ✓ a LONG stop on the zone's low edge (99) is 'invalid_geometry'
+  ✓ a LONG first target inside its zone (99.8) is 'invalid_geometry'
+  ✓ a LONG target below its zone (98) is 'invalid_geometry'
+  ✓ the default LONG (stop 95 below 99-100, targets above) is scored
+
+7. Bars in New York time give the same result as bars in UTC
+  ✓ UTC bars: the dip at 13:00 UTC, 2.5 h after the signal, fills it on 31 Jan
+  ✓ the same bars in New York time fill it the same way, not 4-5 hours late
+  ✓ fill times are written with their zone, in UTC
+  ✓ bars without a time zone are refused, not guessed
+
+✓ All checks passed

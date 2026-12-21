@@ -1,0 +1,14 @@
+# NOTE: no `anthropic` SDK here — every LLM call shells out to the `claude` CLI
+# (see src/engine/cli_client.py), which is a separate Node/binary install, not
+# a pip package. The Docker image must install and authenticate it separately
+# (`claude setup-token` — see docs/claude_cli_auth.md).
+yfinance>=0.2.40
+pandas>=2.1.0
+matplotlib>=3.8.0
+mplfinance>=0.12.9b7
+six>=1.16.0  # mplfinance imports it but doesn't install it; quant_view.py stops without it
+Pillow>=10.0.0
+requests>=2.31.0
+python-dotenv>=1.0.0
+pyarrow>=14.0.0
+jsonschema>=4.20.0

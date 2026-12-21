@@ -1,0 +1,112 @@
+Traceback (most recent call last):
+  File "/Volumes/ATM_project/claude-scratch/elliott-public-repo/tools/proof/fu17_old/test_baseline.py", line 53, in wrap
+    fn()
+    ~~^^
+  File "/Volumes/ATM_project/claude-scratch/elliott-public-repo/tools/proof/fu17_old/test_baseline.py", line 142, in _mirror
+    need_baseline()
+    ~~~~~~~~~~~~~^^
+ImportError: src/baseline.py is missing (No module named 'src.baseline')
+Traceback (most recent call last):
+  File "/Volumes/ATM_project/claude-scratch/elliott-public-repo/tools/proof/fu17_old/test_baseline.py", line 53, in wrap
+    fn()
+    ~~^^
+  File "/Volumes/ATM_project/claude-scratch/elliott-public-repo/tools/proof/fu17_old/test_baseline.py", line 199, in _entry_style
+    need_baseline()
+    ~~~~~~~~~~~~~^^
+ImportError: src/baseline.py is missing (No module named 'src.baseline')
+Traceback (most recent call last):
+  File "/Volumes/ATM_project/claude-scratch/elliott-public-repo/tools/proof/fu17_old/test_baseline.py", line 53, in wrap
+    fn()
+    ~~^^
+  File "/Volumes/ATM_project/claude-scratch/elliott-public-repo/tools/proof/fu17_old/test_baseline.py", line 228, in _checks
+    need_baseline()
+    ~~~~~~~~~~~~~^^
+ImportError: src/baseline.py is missing (No module named 'src.baseline')
+Traceback (most recent call last):
+  File "/Volumes/ATM_project/claude-scratch/elliott-public-repo/tools/proof/fu17_old/test_baseline.py", line 53, in wrap
+    fn()
+    ~~^^
+  File "/Volumes/ATM_project/claude-scratch/elliott-public-repo/tools/proof/fu17_old/test_baseline.py", line 263, in _symmetry
+    need_baseline()
+    ~~~~~~~~~~~~~^^
+ImportError: src/baseline.py is missing (No module named 'src.baseline')
+Traceback (most recent call last):
+  File "/Volumes/ATM_project/claude-scratch/elliott-public-repo/tools/proof/fu17_old/test_baseline.py", line 53, in wrap
+    fn()
+    ~~^^
+  File "/Volumes/ATM_project/claude-scratch/elliott-public-repo/tools/proof/fu17_old/test_baseline.py", line 294, in _repeats
+    need_baseline()
+    ~~~~~~~~~~~~~^^
+ImportError: src/baseline.py is missing (No module named 'src.baseline')
+Traceback (most recent call last):
+  File "/Volumes/ATM_project/claude-scratch/elliott-public-repo/tools/proof/fu17_old/test_baseline.py", line 53, in wrap
+    fn()
+    ~~^^
+  File "/Volumes/ATM_project/claude-scratch/elliott-public-repo/tools/proof/fu17_old/test_baseline.py", line 317, in _coin_flip
+    need_baseline()
+    ~~~~~~~~~~~~~^^
+ImportError: src/baseline.py is missing (No module named 'src.baseline')
+Traceback (most recent call last):
+  File "/Volumes/ATM_project/claude-scratch/elliott-public-repo/tools/proof/fu17_old/test_baseline.py", line 53, in wrap
+    fn()
+    ~~^^
+  File "/Volumes/ATM_project/claude-scratch/elliott-public-repo/tools/proof/fu17_old/test_baseline.py", line 384, in _report
+    need_baseline()
+    ~~~~~~~~~~~~~^^
+ImportError: src/baseline.py is missing (No module named 'src.baseline')
+Traceback (most recent call last):
+  File "/Volumes/ATM_project/claude-scratch/elliott-public-repo/tools/proof/fu17_old/test_baseline.py", line 53, in wrap
+    fn()
+    ~~^^
+  File "/Volumes/ATM_project/claude-scratch/elliott-public-repo/tools/proof/fu17_old/test_baseline.py", line 430, in _whole
+    need_baseline()
+    ~~~~~~~~~~~~~^^
+ImportError: src/baseline.py is missing (No module named 'src.baseline')
+Traceback (most recent call last):
+  File "/Volumes/ATM_project/claude-scratch/elliott-public-repo/tools/proof/fu17_old/test_baseline.py", line 53, in wrap
+    fn()
+    ~~^^
+  File "/Volumes/ATM_project/claude-scratch/elliott-public-repo/tools/proof/fu17_old/test_baseline.py", line 484, in _cli
+    need_baseline()
+    ~~~~~~~~~~~~~^^
+ImportError: src/baseline.py is missing (No module named 'src.baseline')
+
+1. A twin is the same trade in the other direction, mirrored around the price at signal
+  ✗ section raised ImportError: src/baseline.py is missing (No module named 'src.baseline')
+
+2. A pullback stays a pullback, a breakout a breakout, a market order at market
+  ✓ control: the LONG is a pullback with limits at its entry levels 100 (40%) and 99 (60%)
+  ✗ section raised ImportError: src/baseline.py is missing (No module named 'src.baseline')
+
+3. The twin passes or fails the same checks as its signal
+  ✗ section raised ImportError: src/baseline.py is missing (No module named 'src.baseline')
+
+4. A winner's twin loses on the same prices, and wins the same R on the mirrored prices
+  ✓ control: the LONG fills at 99.5 and exits at all targets, +2.17R
+  ✗ section raised ImportError: src/baseline.py is missing (No module named 'src.baseline')
+
+5. A repeat's twin repeats the first signal's twin
+  ✓ control: the second row repeats the first
+  ✗ section raised ImportError: src/baseline.py is missing (No module named 'src.baseline')
+
+6. The coin flip: exact numbers by hand, draws that agree, a fixed seed
+  ✗ section raised ImportError: src/baseline.py is missing (No module named 'src.baseline')
+
+7. The report: groups, per signal and per market-day, without the largest trade
+  ✗ section raised ImportError: src/baseline.py is missing (No module named 'src.baseline')
+
+8. coin_flip_baseline mirrors, scores and reports in one call
+  ✗ section raised ImportError: src/baseline.py is missing (No module named 'src.baseline')
+
+9. backtest_signals.py --baseline prints the test and writes it to --out
+  ✗ it runs  usage: backtest_signals.py [-h] [--limit LIMIT] [--verbose] [--signal SIGNAL]
+                           [--store STORE] [--prices-snapshot DIR]
+                           [--as-of UTC] [--out PATH]
+                           SYMBOL [SYMBOL ...]
+backtest_signals.py: error: unrecognized arguments: --baseline --draws 2000 --seed 5
+
+  ✗ it prints the coin-flip test  
+  ✗ the --out file holds it, with the draws and seed asked for  {'draws': None, 'seed': None}
+  ✗ section raised ImportError: src/baseline.py is missing (No module named 'src.baseline')
+
+❌ 12 check(s) failed: ['1. A twin is the same trade in the other direction, mirrored around the price at signal: ImportError', '2. A pullback stays a pullback, a breakout a breakout, a market order at market: ImportError', '3. The twin passes or fails the same checks as its signal: ImportError', "4. A winner's twin loses on the same prices, and wins the same R on the mirrored prices: ImportError", "5. A repeat's twin repeats the first signal's twin: ImportError", '6. The coin flip: exact numbers by hand, draws that agree, a fixed seed: ImportError', '7. The report: groups, per signal and per market-day, without the largest trade: ImportError', '8. coin_flip_baseline mirrors, scores and reports in one call: ImportError', 'it runs', 'it prints the coin-flip test', 'the --out file holds it, with the draws and seed asked for', '9. backtest_signals.py --baseline prints the test and writes it to --out: ImportError']

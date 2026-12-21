@@ -1,0 +1,58 @@
+services:
+  trading:
+    build: .
+    container_name: trading-bot
+    restart: unless-stopped
+    # Must define CLAUDE_CODE_OAUTH_TOKEN — every LLM call shells out to the
+    # `claude` CLI and there is no API fallback. See docs/claude_cli_auth.md.
+    env_file: .env
+    environment:
+      - PYTHONUNBUFFERED=1
+
+    # ── Memory limits for 512 MiB droplet ──
+    # ⚠ UNVERIFIED against the CLI-based pipeline. This was sized when analysis
+    # ran in-process against the API; each call now forks a Node `claude -p`
+    # process alongside the Python heap (pandas + matplotlib). If the container
+    # OOM-kills mid-cascade, raise these and the droplet size before assuming a
+    # code fault — a killed cascade step looks like a CLI timeout in the logs.
+    mem_limit: 384m
+    memswap_limit: 512m
+
+    # ── Graceful shutdown: give in-flight API calls time to finish ──
+    stop_grace_period: 30s
+
+    # ── Expose health endpoint to host (for external checks) ──
+    ports:
+      - "127.0.0.1:8080:8080"
+
+    volumes:
+      - store_data:/app/_store
+      - cache_data:/app/_cache
+      - history_data:/app/_history
+      # Mount config so you can edit without rebuild
+      - ./schedule_config.json:/app/schedule_config.json:ro
+
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+    healthcheck:
+      # Hit the HTTP health endpoint instead of checking file mtime
+      test: ["CMD", "python", "-c",
+        "import urllib.request,sys; r=urllib.request.urlopen('http://localhost:8080/health'); sys.exit(0 if r.status==200 else 1)"]
+      interval: 2m
+      timeout: 10s
+      retries: 3
+      start_period: 3m
+      start_interval: 15s
+
+    # ── Security: drop all capabilities, run read-only where possible ──
+    security_opt:
+      - no-new-privileges:true
+
+volumes:
+  store_data:
+  cache_data:
+  history_data:

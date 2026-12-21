@@ -1,0 +1,30 @@
+Model instructions 2026-12-18: tell the model the rule the checks apply
+
+The checks reject a signal below 3:1 measured from the middle of the
+entry zone to the average target, with its prices out of order, or with
+an entry beyond its wave invalidation. The model was told "minimum 3:1"
+with no measure, "Blended R:R < 1.5 = auto-rejected", and nothing about
+the order of the prices.
+
+- prompts/system_prompt.md: the signals section and hard rule 6 say
+  how 3:1 is measured; a new bullet and hard rule 12 give the price
+  order and the invalidation.
+- payload.py: _risk_reward_rule() is the one text for the full
+  analysis and the cascade's signals step: the measure, the checks on
+  the final prices, and the price order.
+- config.py: RR_REJECT_BELOW and RR_WARN_BELOW are gone (no check used
+  them; only the old text quoted 1.5). PROMPT_VERSION = "2026-12-18",
+  written into every run file (_meta.prompt_version,
+  _backtest_meta.prompt_version). Runs before it carry no version: the
+  git history of the two files holds their text (last changed 27 Aug
+  2026, dcfee73; before that 8 Aug, dba67da).
+- test_prompt_version.py (15 checks) pins the fingerprint of the two
+  instruction files to the version, so an edit without a new version
+  fails, with the new fingerprint to pin. Checked: one added space in
+  system_prompt.md fails it. On the code before this change 13 checks
+  fail and 2 controls pass.
+
+All 12 offline test files pass, with no Claude call and no network.
+The scores do not change: they come from stored signals.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

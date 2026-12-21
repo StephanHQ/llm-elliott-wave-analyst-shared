@@ -1,0 +1,62 @@
+[2026-09-06T03:10:01] ═══ accumulate.sh  2026-09-06  (cache_only=true dry_run=false) ═══
+[2026-09-06T03:10:01] → refreshing sentiment cache
+
+⏳ Building 180-day sentiment history (from 2026-03-10)
+
+  macro / breadth (yfinance)
+    ✓ dxy                 131 bars  (2026-03-02 → 2026-09-04)
+    ✓ vix                 132 bars  (2026-03-02 → 2026-09-04)
+    ✓ nominal_10y_yield   131 bars  (2026-03-02 → 2026-09-04)
+    ✓ tip_etf_price       131 bars  (2026-03-02 → 2026-09-04)
+    ✓ rsp                 131 bars  (2026-03-02 → 2026-09-04)
+    ✓ spy                 131 bars  (2026-03-02 → 2026-09-04)
+    ✓ iwm                 131 bars  (2026-03-02 → 2026-09-04)
+    ✓ xlu                 131 bars  (2026-03-02 → 2026-09-04)
+    ✓ xlk                 131 bars  (2026-03-02 → 2026-09-04)
+    ✓ hyg                 131 bars  (2026-03-02 → 2026-09-04)
+    ✓ gold                131 bars  (2026-03-02 → 2026-09-04)
+    ✓ silver              131 bars  (2026-03-02 → 2026-09-04)
+
+  crypto
+    ✓ fear_greed        3136 days (full archive)
+    ✓ funding_rate       540 prints → daily means
+    ✓ open_interest       180 days (bybit)
+    ✓ long_short_ratio    180 days (bybit)
+    ✓ taker_buy_sell_ratio  180 days (okx)
+    ✓ okx_ls_ratio        180 days (okx)
+    ✓ okx_open_interest   180 days (okx)
+
+  index
+    ⚠ put_call failed: Error tokenizing data. C error: Expected 1 fields in line 14
+
+  commodity
+    ✓ cot 2026            74 weekly reports
+    ✓ cot 2025           103 weekly reports
+    ✓ merged with existing cache: 191 stored dates, 15 of them now outside the 180-day window and preserved
+
+  📁 /Users/alisa/dev/LLM_Stock_Analyst/_cache/sentiment_history/daily.json  —  196 dates
+
+  field                     days covered
+  fear_greed_index                   191
+  fear_greed_label                   191
+  funding_rate                       191
+  taker_buy_sell_ratio               190
+  okx_ls_ratio                       190
+  okx_open_interest                  190
+  open_interest                      190
+  ls_ratio                           190
+  vix                                137
+  nominal_10y_yield                  136
+  tip_etf_price                      136
+  rsp                                136
+  spy                                136
+  iwm                                136
+  xlu                                136
+  xlk                                136
+  hyg                                136
+  gold                               136
+  silver                             136
+  dxy                                131
+  cot_managed_money_net               27
+[2026-09-06T03:10:11]   ✓ cache refreshed
+[2026-09-06T03:10:11] ═══ done (cache only) ═══

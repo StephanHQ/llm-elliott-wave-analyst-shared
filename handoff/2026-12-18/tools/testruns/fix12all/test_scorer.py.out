@@ -1,0 +1,109 @@
+
+1a. Play every signal from its own time (not from a 60-day window)
+  ✓ a signal 121 days old fills right after its own time (1 Feb), not in the last 60 days
+  ✓ ...and is the winner it was (all targets), not the April loser
+
+1b. The monthly job downloads from before the earliest signal
+  ✓ scoring without a snapshot asks yfinance for a start, never a period
+  ✓ ...and that start lies at least 14 days before the signal (ATR history)
+  ✓ the CLI downloads once, starting before the earliest of the market's signals
+  ✓ downloaded New York-time bars come back in UTC
+
+1c. The fixed price snapshot is checked against its fingerprints
+  ✓ the snapshot loads when its fingerprint matches
+  ✓ ...and is refused after one price changes by 0.01
+
+2. A repeated signal is counted once
+  ✓ the same signal re-issued an hour later is one trade, not two
+  ✓ ...the later row is reported as a repeat of the first
+  ✓ ...and the earlier one is kept when the rows come in another order
+  ✓ a 36h signal re-issued 30 h later is a repeat; 40 h later it is a new signal
+  ✓ a re-issue with a different target is its own signal
+  ✓ the same levels on another horizon are another signal
+
+3. A signal not entered before it expires is no trade
+  ✓ a 24h signal first touched 25.5 h later is 'expired', not a trade
+  ✓ ...and the result names when it expired
+  ✓ a touch in the hour that spans the expiry (10:00-11:00) does not count
+  ✓ a touch at 05:00, inside the 24 hours, fills
+  ✓ the same touch fills a 14-day swing signal
+  ✓ a signal still valid when the prices end is 'pending', not 'expired'
+
+4. A signal whose levels cannot make a trade is never scored
+  ✓ the 27 Aug SPX short (stop 7728.86 inside its zone) is 'invalid_geometry', no R
+  ✓ ...with its stop above the zone (7800) the same signal is a trade
+  ✓ a LONG stop inside its zone (99.5 in 99-100) is 'invalid_geometry'
+  ✓ a LONG stop on the zone's low edge (99) is 'invalid_geometry'
+  ✓ a LONG first target inside its zone (99.8) is 'invalid_geometry'
+  ✓ a LONG target below its zone (98) is 'invalid_geometry'
+  ✓ the default LONG (stop 95 below 99-100, targets above) is scored
+
+7. Bars in New York time give the same result as bars in UTC
+  ✓ UTC bars: the dip at 13:00 UTC, 2.5 h after the signal, fills it on 31 Jan
+  ✓ the same bars in New York time fill it the same way, not 4-5 hours late
+  ✓ fill times are written with their zone, in UTC
+  ✓ bars without a time zone are refused, not guessed
+
+8. The trailing stop uses 1.5 x ATR(14) of the 4-hour bars before the fill
+  ✓ filled within the first bars after the signal, the trail still uses the ATR: exit at 104.5
+  ✓ ...and the result says how the distance was set (1.5, from the ATR)
+  ✓ with too little history the distance is 0.75 x risk (3.375), and the result says so
+
+9. Hourly bars, gap exits at the open, a time limit, complete bars only
+  ✓ a touch in the hour 09:00-10:00, before the 10:30 expiry, fills
+  ✓ a bar opening below the trailing stop exits at its open (104), not at the stop level
+  ✓ a trade still running 2000 h after its signal is closed by the time limit, not left open
+  ✓ ...at the close of the last bar inside the limit (24 Apr 17:00, 102), not at a May price
+  ✓ a bar that has not finished at the cut-off is not used: the signal is 'pending'
+  ✓ a signal past its expiry at the cut-off is 'expired', even with no bar after the expiry
+
+5. A trade opens the way its order would have filled
+  ✓ the 27 Aug S&P short is not filled at 7657.41, a price never traded
+  ✓ ...the session opened above its stop, so the order is cancelled ('invalidated')
+  ✓ a pullback fills only when price trades through the zone middle, at the middle (99.5)
+  ✓ a bar opening beyond the limit fills it at its open (99.2)
+  ✓ a breakout fills when price rises through its break level, at the level (99.2)
+  ✓ ...and the result names the entry: a breakout, with price below the zone as expected
+  ✓ with the zone-edge setting the trigger is the zone's near edge (99.0)
+  ✓ a breakout gapping past its trigger fills at the open (99.5), the worse price
+  ✓ a breakout whose stop is touched before its trigger is cancelled
+  ✓ an at-market signal fills at the next bar's open (31 Jan 11:00, 102.0)
+
+6. In the bar of the fill the stop counts, the targets do not
+  ✓ a bar that fills the order and goes on through the stop is a loss of 1R
+  ✓ a target reached in the bar of the fill is not taken (control: the old scorer skipped that bar)
+  ✓ the adverse move in the bar of the fill counts (MAE 0.56R)
+  ✓ ...the favourable one does not; later bars do (MFE 3.67R) (control)
+
+5b. A pullback enters in steps, at the signal's own entry levels
+  ✓ two of three entries fill: 60% of the plan at 99.71 on average, +1.29R
+  ✓ ...and the result says the entries were the signal's own levels
+  ✓ with the zone-middle setting: one order at 99.5, +2.17R
+  ✓ all entries filled, then stopped: exactly -1R, the full planned risk
+  ✓ a quarter filled, then a gap through the stop: a partial loss of 0.34R
+
+10. Every trade pays its trading costs, shown as gross and net R
+  ✓ a Bitcoin stop-out risking 185 at 64,100: -1.00R gross, -1.35R net
+  ✓ ...and the result says what the cost was based on
+  ✓ S&P 500: 0.5 points on a 25-point risk is 0.02R
+  ✓ gold: 0.30 on a 6.0 risk is 0.05R, and 0.025R for half a position
+  ✓ a market without a set cost pays none, and says so
+  ✓ the summary shows both: total -1.00R gross, -1.35R net
+
+A. A delta run's signals are timed when the run saved them
+  ✓ the signal is timed 10:30, when its run saved it, not 08:00 as its row says
+  ✓ a dip at 09:00, before the signal existed, does not fill it; the one on 2 Feb does
+  ✓ without it, the cascade file's last finished step (10:20) times the signal
+  ✓ with no run file the row's own time is used, and named as such
+
+B. New runs record when they issued their signals, and keep every run file
+  📁 History: _history/TEST/2026-12-17T18-59-20.716982_00-00.json
+  📁 History: _history/TEST/2026-12-17T18-59-20.717562_00-00.json
+  ✓ the delta run's output is a file of its own; the full run's is kept
+  ✓ every trades.jsonl row records when it was issued (the run's save time)
+
+C. test_stop_placement.py counts every closed trade
+  ✓ a trade through all its targets counts as closed
+  ✓ a signal that expired unfilled does not count as closed
+
+✓ All checks passed

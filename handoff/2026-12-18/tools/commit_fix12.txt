@@ -1,0 +1,27 @@
+Fix 12: pin the model and effort, price them right, record them
+
+MODEL was None, so every run used the CLI's default model and no run
+file said which. The CLI's own transcripts (kept about 30 days) show
+the pipeline asked for "claude-opus-5-5[1m]" at effort low on 30 Nov
+and 1 Dec 2026 (answered by claude-opus-5-5, CLI 2.1.296); for the runs
+before that the model is not known.
+
+- src/config.py: MODEL = "claude-opus-5-5[1m]", the exact string that
+  ran ([1m] = the 1M-token context window; the largest prompt was
+  161,656 tokens). Prices were Sonnet's ($3 / $15); now Opus 5.5:
+  $4 in, $20 out, cache read $0.20, cache write $5 (5 min) and $8
+  (1 hour). Every cache write in the transcripts was a 1-hour one.
+- src/engine/cli_client.py: cache writes priced by lifetime (1-hour
+  when the CLI gives no split); the usage keeps the model(s) the CLI
+  reports (modelUsage) and its own total_cost_usd.
+- src/engine/history.py, orchestrate.py, historical_analysis.py,
+  cost.py: every run file (_meta, _backtest_meta) and the cost log
+  record model, effort and profile. The weekly gate uses the profile.
+- test_model_pin.py: 15 checks, a fake CLI, no model call. On the code
+  before this commit 12 fail and the 2 effort controls pass.
+
+Counting each message once, the 30 Nov weekly run (3 markets, 25
+calls) used tokens worth $7.83 at the old prices, exactly what the run
+files recorded, and $13.44 at Opus 5.5 prices.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

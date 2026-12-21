@@ -1,0 +1,32 @@
+Traceback (most recent call last):
+  File "/Volumes/ATM_project/claude-scratch/elliott-public-repo/wt/integration/test_prompt_version.py", line 56, in wrap
+    fn()
+    ~~^^
+  File "/Volumes/ATM_project/claude-scratch/elliott-public-repo/wt/integration/test_prompt_version.py", line 145, in _recorded
+    ha.save_backtest_run("TEST", "2026-01-31", json.loads(json.dumps(out)), 0.0)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Unknown symbol: 'TEST'. Available: BTCUSD, CORN, CRUDE_OIL, ETHUSD, NASUSD, SOLUSD, SPXUSD, WHEAT, XAGUSD, XAUUSD
+
+1. The instructions have a version, pinned to their text
+  ✓ src/config.py has PROMPT_VERSION, a date
+  ✓ the version 2026-12-18 has a pinned fingerprint
+  ✓ the instruction files are the text pinned for this version
+
+2. Version 2026-12-18 tells the model the rule the checks apply
+  ✓ payload.py builds the rule in one place (_risk_reward_rule)
+  ✓ the minimum it quotes is the one the checks use (3.0)
+  ✓ it says how the checks measure it: from the middle of the entry zone, to the average of the targets
+  ✓ it no longer says 'below 1.5 = auto-rejected' (the old rule)
+  ✓ it gives the order of stop, zone and targets, and the invalidation
+  ✓ the full analysis and the cascade's signals step are told the same rule
+  ✓ system_prompt.md, signals: 3:1 from the middle of the entry zone to the average target
+  ✓ system_prompt.md, hard rule 6 says the same
+  ✓ system_prompt.md, hard rule 12: prices in order, no entry beyond the invalidation
+  ✓ the old constants RR_REJECT_BELOW and RR_WARN_BELOW are gone
+
+3. Every run file records the version
+  ✗ section raised ValueError: Unknown symbol: 'TEST'. Available: BTCUSD, CORN, CRUDE_OIL, ETHUSD, NASUSD, SOLUSD, SPXUSD, WHEAT, XAGUSD, XAUUSD
+
+════════════════════════════════════════════════════════════
+  1 check(s) FAILED
+   - 3. Every run file records the version: ValueError

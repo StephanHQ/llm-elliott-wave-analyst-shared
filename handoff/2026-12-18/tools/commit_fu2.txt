@@ -1,0 +1,33 @@
+Reject a signal with an entry beyond its wave invalidation
+
+An Elliott wave signal names the price where its count is broken
+(confirmation_levels.wave_invalidation_price); its stop sits beyond it.
+src/ew_math.py only warned when an entry lay at or beyond that price,
+so the S&P 500 swing short of 14 Sep 2026 was issued with its second
+entry, 7690.12, above its invalidation 7681.19 and 2.6 points below
+its stop 7692.71.
+
+- config.py: REJECT_ENTRY_BEYOND_INVALIDATION = True, the switch.
+- validation.py: check_entries_vs_invalidation() checks both ends of
+  the entry zone and every entry level. final_check() runs it after
+  the trade geometry and before the reward to risk, as
+  "wave_invalidation". It reads the confirmation levels from a run's
+  signal (entry_trigger) or from a trades.jsonl row. A signal that
+  names no invalidation, or one of zero, is not checked.
+- backtest.py: checks_of() passes the row's confirmation levels, so
+  the scorer applies the rule to the stored rows too;
+  backtest_signals.py names it "invalidation".
+
+Of the 58 live rows, 4 have an entry beyond their invalidation; 3
+already fail the geometry check, so the rule adds one: S&P 500 14 Sep,
+a loss of -0.82R net. On the price snapshot the issued totals are
+unchanged (30 trades, +25.03R net). Today's checks now pass 42 rows
+(22 trades, +22.08R net) and fail 16 (3 geometry, 1 invalidation,
+12 under 3:1; 8 trades, +2.95R net).
+
+test_signal_checks.py section 10: 14 checks; on the code before this
+change 7 fail and the 7 controls pass. test_rejected_signals.py: one
+more check (47); it fails on the code before. All 11 offline test
+files pass, with no Claude call and no network.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

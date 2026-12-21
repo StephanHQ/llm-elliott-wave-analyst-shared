@@ -1,0 +1,35 @@
+Record rejected signals and score them as shadow trades
+
+A signal the checks rejected became NO_TRADE and vanished: history.py
+wrote only NEW and UPDATE rows to trades.jsonl, so what the checks
+remove could not be measured.
+
+- validation.py: final_check() is the one decision (trade geometry,
+  then 3:1 from the zone middle to the average target). _final_checks
+  uses it, and _reject keeps the model's type as proposed_signal_type.
+- history.py: recorded_signals() writes the issued trades (issued true)
+  and the rejected ones (issued false, with rejected_by and the
+  reasons) to trades.jsonl; historical_analysis.py does the same for
+  past-data runs. print_trade_history marks them REJECT and no longer
+  crashes on an empty field (a signal rejected for missing prices has
+  no entry zone).
+- backtest.py: every result says whether the row was issued and
+  whether it passes today's checks. checks_of() runs final_check again
+  on the row's own prices, never on the stored reward to risk, which
+  is wrong in 26 of the 58 live rows; a rejected row keeps the check
+  recorded when it was made. An issued row never repeats a rejected
+  one. summarize() keeps the top level as all issued signals and adds
+  pass_checks and fail_checks (shadow trades, counted by check).
+- backtest_signals.py prints a Checks column and both groups;
+  test_stop_placement.py studies the issued trades only.
+
+On the price snapshot the issued totals are unchanged: 58 rows,
+30 trades, +25.03R net, and no row's outcome changed. Today's checks
+pass 43 rows (23 trades, +21.26R net) and fail 15 (3 geometry, 12
+under 3:1; 7 trades, 6 won, +3.77R net).
+
+test_rejected_signals.py: 46 checks. On the code before this change
+1 passes (a control) and the rest fail. All 11 offline test files
+pass, with no Claude call and no network.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

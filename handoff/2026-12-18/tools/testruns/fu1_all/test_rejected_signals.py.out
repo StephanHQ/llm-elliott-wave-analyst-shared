@@ -1,0 +1,63 @@
+
+1. One final check, shared by the runs and the scorer
+  ✓ src/engine/validation.py has final_check
+  ✓ geometry is checked first: a stop inside the zone fails trade_geometry
+  ✓ average target 130 from the zone middle 105 over risk 10 = 2.5 fails reward_to_risk
+  ✓ exactly 3.0 passes: (None, [])
+  ✓ a run rejects it on the same check, with the same reason
+  ✓ ...and keeps the type the model gave it: NEW
+  ✓ ...an UPDATE stays an UPDATE in proposed_signal_type
+
+2. A live run records its rejected trades in trades.jsonl, never issued
+  ✓ three rows: the issued trade and the two rejected ones; the model's own NO_TRADE and the INVALIDATED signal hold no trade
+  ✓ the one without targets is recorded as rejected for incomplete prices
+  ✓ the issued trade: signal_type NEW, issued true, no rejection
+  ✓ the rejected one: signal_type NO_TRADE, issued false, proposed NEW
+  ✓ ...with the check it failed and why
+  ✓ ...and the prices it would have traded
+  ✓ the history printout shows all three, the two rejected ones marked REJECT, the one without prices too
+
+3. A past-data run records them the same way
+  ✓ both rows are written
+  ✓ the issued one says issued true
+  ✓ the rejected one says issued false, with its check
+
+4. The scorer checks every issued row again, on its own prices
+  ✓ a row from before the checks (no issued mark) counts as issued
+  ✓ its reward to risk is measured from its prices (3.0), not the stored 1.0: passes
+  ✓ ...checked again, and the result says so
+  ✓ the stored 5.0 does not save a row whose prices give 2.5: fails reward_to_risk
+  ✓ a stop inside the zone fails trade_geometry
+  ✓ a row rejected when made is not issued, and fails on the check recorded then (entry_zone, which the row's prices alone cannot repeat)
+  ✓ rejected_by alone (no issued mark) also means never issued
+
+5. Shadow trades are scored, never counted as issued
+  ✓ A, B, C and E are played to a close
+  ✓ D, rejected an hour after the issued A with the same levels, is a repeat of A
+  ✓ E, issued an hour after the rejected C with the same levels, is NOT a repeat: no trader saw C
+  ✓ accounting: 5 rows, 3 issued, 2 never issued; statuses of the issued rows
+  ✓ all issued signals: A, B and E (3 trades), C's R is not in it
+  ✓ ...per market too
+  ✓ pass today's checks: A and E
+  ✓ fail them (shadow trades): B and C scored, D a repeat
+  ✓ ...with the checks they failed, and how many were never issued
+  ✓ every result carries its checks
+  ✓ the Checks column: pass, fail R:R 2.50, rejected entry_zone, pass
+  ✓ the printout says: 5 row(s): 3 issued as trades
+  ✓ the printout says: 2 rejected by the checks when made, never issued
+  ✓ the printout says: Today's checks: 2 issued row(s) pass, 3 row(s) fail
+  ✓ the printout says: ISSUED SIGNALS THAT PASS TODAY'S CHECKS
+  ✓ the printout says: SIGNALS THAT FAIL THE CHECKS: shadow trades
+  ✓ the printout says: Failed check: R:R 1, entry_zone 2; 2 of them rejected when made, never issued
+
+6. End to end: a run's rejected signal reaches the scorer as a shadow trade
+  ✓ both rows load
+  ✓ the issued one is issued and passes
+  ✓ the rejected one is scored as a trade that was never issued, on the check its run recorded
+  ✓ the totals count the issued trade only; the rejected one is a shadow trade
+
+7. The stop-placement study uses the issued trades only
+  ✓ a rejected row never reaches it
+
+════════════════════════════════════════════════════════════
+  All checks passed

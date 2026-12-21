@@ -1,0 +1,161 @@
+#cloud-config
+# deploy/cloud-init.yml — DigitalOcean droplet bootstrap
+# ─────────────────────────────────────────────────────
+# Security: UFW, fail2ban, SSH hardening, non-root user
+# Runtime:  Docker, docker-compose, s3cmd for backups
+
+package_update: true
+package_upgrade: true
+
+packages:
+  - docker.io
+  - docker-compose-v2
+  - fail2ban
+  - ufw
+  - unattended-upgrades
+  - apt-listchanges
+  - s3cmd
+  - logrotate
+  - jq
+
+# ── Non-root user ──
+users:
+  - name: trader
+    groups: docker, sudo
+    shell: /bin/bash
+    sudo: ['ALL=(ALL) NOPASSWD:ALL']
+    ssh_authorized_keys:
+      # Inherited from root's DO SSH keys
+      - ssh-import-id: none
+
+write_files:
+  # ── SSH hardening ──
+  - path: /etc/ssh/sshd_config.d/hardening.conf
+    content: |
+      PermitRootLogin prohibit-password
+      PasswordAuthentication no
+      PubkeyAuthentication yes
+      MaxAuthTries 3
+      LoginGraceTime 30
+      ClientAliveInterval 300
+      ClientAliveCountMax 2
+      X11Forwarding no
+      AllowTcpForwarding no
+
+  # ── Fail2ban config ──
+  - path: /etc/fail2ban/jail.local
+    content: |
+      [DEFAULT]
+      bantime = 3600
+      findtime = 600
+      maxretry = 3
+      backend = systemd
+
+      [sshd]
+      enabled = true
+      port = ssh
+      maxretry = 3
+      bantime = 7200
+
+  # ── Unattended upgrades ──
+  - path: /etc/apt/apt.conf.d/20auto-upgrades
+    content: |
+      APT::Periodic::Update-Package-Lists "1";
+      APT::Periodic::Unattended-Upgrade "1";
+      APT::Periodic::AutocleanInterval "7";
+
+  # ── .env template ──
+  - path: /opt/trading/.env.template
+    content: |
+      # Required
+      ANTHROPIC_API_KEY=sk-ant-...
+
+      # Telegram (optional but recommended)
+      TELEGRAM_BOT_TOKEN=
+      TELEGRAM_CHAT_ID=
+
+      # DO Spaces backup (optional)
+      DO_SPACES_KEY=
+      DO_SPACES_SECRET=
+      DO_SPACES_BUCKET=trading-bot-backups
+      DO_SPACES_REGION=fra1
+
+  # ── Backup cron ──
+  - path: /etc/cron.d/trading-backup
+    content: |
+      # Backup trading bot state to DO Spaces every 6 hours
+      0 */6 * * * trader /opt/trading/deploy/backup.sh >> /var/log/trading-backup.log 2>&1
+    permissions: '0644'
+
+  # ── Logrotate for backup logs ──
+  - path: /etc/logrotate.d/trading-backup
+    content: |
+      /var/log/trading-backup.log {
+        weekly
+        rotate 4
+        compress
+        missingok
+        notifempty
+      }
+
+  # ── Docker daemon config (log limits, live-restore) ──
+  - path: /etc/docker/daemon.json
+    content: |
+      {
+        "log-driver": "json-file",
+        "log-opts": {
+          "max-size": "10m",
+          "max-file": "3"
+        },
+        "live-restore": true,
+        "default-ulimits": {
+          "nofile": {
+            "Name": "nofile",
+            "Hard": 65536,
+            "Soft": 65536
+          }
+        }
+      }
+
+runcmd:
+  # ── Firewall ──
+  - ufw default deny incoming
+  - ufw default allow outgoing
+  - ufw allow ssh
+  # Health endpoint only on localhost (docker-compose binds 127.0.0.1:8080)
+  # No public port needed
+  - ufw --force enable
+
+  # ── Services ──
+  - systemctl enable docker
+  - systemctl start docker
+  - systemctl enable fail2ban
+  - systemctl start fail2ban
+  - systemctl enable unattended-upgrades
+  - systemctl start unattended-upgrades
+
+  # ── Copy root SSH keys to trader user ──
+  - mkdir -p /home/trader/.ssh
+  - cp /root/.ssh/authorized_keys /home/trader/.ssh/authorized_keys
+  - chown -R trader:trader /home/trader/.ssh
+  - chmod 700 /home/trader/.ssh
+  - chmod 600 /home/trader/.ssh/authorized_keys
+
+  # ── Project directory ──
+  - mkdir -p /opt/trading
+  - chown -R trader:trader /opt/trading
+
+  # ── Swap (helps prevent OOM on 512MB) ──
+  - fallocate -l 512M /swapfile
+  - chmod 600 /swapfile
+  - mkswap /swapfile
+  - swapon /swapfile
+  - echo '/swapfile none swap sw 0 0' >> /etc/fstab
+  # Tune swappiness low — only use swap under pressure
+  - sysctl vm.swappiness=10
+  - echo 'vm.swappiness=10' >> /etc/sysctl.conf
+
+  # ── Signal cloud-init complete ──
+  - touch /opt/trading/.cloud-init-done
+
+final_message: "Cloud-init complete. SSH as trader@$IP, set up .env, docker compose up -d --build"

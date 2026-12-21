@@ -1,0 +1,48 @@
+
+1. Monday on time: each market once, then the import
+  ✓ before 07:30 nothing runs and nothing is printed
+  ✓ at 07:30 all three markets run, once each
+  ✓ ...and the import runs once
+  ✓ a later start that day does nothing and prints nothing
+
+2. Asleep or off at 07:30: the run catches up
+  ✓ a Mac first awake at 13:54 runs all three then
+  ✓ on Tuesday the week is over: nothing runs
+  ✓ ...and the missed week is logged once
+  ✓ ...not again a quarter of an hour later
+
+3. A failed market is retried after an hour, at most 6 times
+  ✓ half an hour later SPX is not retried yet
+  ✓ an hour after its failure it is tried again, and succeeds
+  ✓ ...the others are not run again
+  ✓ ...and the new run is imported as well
+  ✓ a market that keeps failing is tried 6 times, no more
+  ✓ ...and is logged as missed after the cutoff
+
+4. No network: wait, and use no try
+  ✓ with the network down nothing runs
+  ✓ ...no try is used, and the wait is recorded
+  ✓ a quarter of an hour later, with the network up, all three run
+
+5. Runs saved outside the gate
+  ✓ a swing run saved this week is not run again (even with an old analysis time)
+  ✓ ...and the log says so once
+  ✓ an intraday run this week does not count: the swing run still runs
+  ✓ last week's run does not count, even in a file touched this week
+
+6. Interrupted runs, failed imports, the lock, the cutoff, --now
+  ✓ a try that died with the Mac (no end recorded) counts as a try; retried after an hour
+  ✓ ...and an hour later it runs
+  ✓ a failed import is logged and stops nothing
+  ✓ ...the next round with a success imports again
+  ✓ while another gate holds the lock, a second one runs nothing
+  ✓ the cutoff passing during the runs stops the next market from starting
+  ✓ --now without --dry-run is refused (a real run uses the real clock)
+
+7. The launchd template starts the gate often, not once
+  ✓ it starts at login (RunAtLoad)
+  ✓ ...and every 15 minutes (StartInterval 900)
+  ✓ ...and still at Monday 07:30
+  ✓ live_runs.sh hands over to the gate
+
+✓ All checks passed

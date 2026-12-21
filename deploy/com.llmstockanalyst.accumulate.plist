@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.llmstockanalyst.accumulate</string>
+  <!-- Monthly: one as-of run per symbol into _backtest_store/ (~3 runs, ~7 LLM
+       calls each). This is the job that grows the blind backtest sample. -->
+  <key>ProgramArguments</key>
+  <array>
+    <string>/Users/alisa/dev/LLM_Stock_Analyst/deploy/accumulate.sh</string>
+  </array>
+  <key>WorkingDirectory</key><string>/Users/alisa/dev/LLM_Stock_Analyst</string>
+  <key>EnvironmentVariables</key>
+  <dict><key>PATH</key><string>/Users/alisa/.local/bin:/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin</string></dict>
+  <key>StartCalendarInterval</key>
+  <dict><key>Day</key><integer>1</integer><key>Hour</key><integer>4</integer><key>Minute</key><integer>10</integer></dict>
+  <key>StandardOutPath</key><string>/Users/alisa/dev/LLM_Stock_Analyst/_backtest_history/_accumulate_logs/launchd-accumulate.out</string>
+  <key>StandardErrorPath</key><string>/Users/alisa/dev/LLM_Stock_Analyst/_backtest_history/_accumulate_logs/launchd-accumulate.err</string>
+</dict>
+</plist>

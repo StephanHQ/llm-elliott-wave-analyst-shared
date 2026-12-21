@@ -1,0 +1,7 @@
+[2026-08-31T18:27:05] ═══ accumulate.sh  2026-08-31  (cache_only=false dry_run=true) ═══
+[2026-08-31T18:27:05] would run: /Users/alisa/Documents/Github/LLM_Stock_Analyst/.venv/bin/python build_sentiment_history.py
+[2026-08-31T18:27:05] would run: /Users/alisa/Documents/Github/LLM_Stock_Analyst/.venv/bin/python historical_analysis.py BTCUSD --date 2026-08-31 --profile swing --sentiment as_of
+[2026-08-31T18:27:05] would run: /Users/alisa/Documents/Github/LLM_Stock_Analyst/.venv/bin/python historical_analysis.py SPXUSD --date 2026-08-31 --profile swing --sentiment as_of
+[2026-08-31T18:27:05] would run: /Users/alisa/Documents/Github/LLM_Stock_Analyst/.venv/bin/python historical_analysis.py XAUUSD --date 2026-08-31 --profile swing --sentiment as_of
+[2026-08-31T18:27:05] ═══ done — 2026-08-31 added to the sample for: BTCUSD SPXUSD XAUUSD ═══
+[2026-08-31T18:27:05]     score once ~90d of forward bars exist:  /Users/alisa/Documents/Github/LLM_Stock_Analyst/.venv/bin/python backtest_scenarios.py <SYMBOL>

@@ -1,0 +1,37 @@
+Issue an as-of signal when its data ended, or when its run saved it
+
+historical_analysis.py stamped every signal of an as-of run 16:00 UTC
+on the as-of day. Such a run keeps the daily bar of that day and takes
+its close as the current price, so its data runs to the close of that
+bar: for Bitcoin 24:00 UTC. A run made later for an earlier date (a
+past-data run) therefore had signals timed up to 8 hours before its
+data ended, and the scorer played them on prices the model had already
+seen. A run made on the as-of day itself, before that close (the monthly
+job, 01:25-09:39 UTC), had signals timed hours after they existed.
+
+- src/backtest.py as_of_issue_time: the close of the as-of day's daily
+  bar (config.AS_OF_DAY_CLOSE: crypto 24:00 UTC, the S&P 500 the 16:00
+  New York close, futures 17:00 New York; another market the end of the
+  day in UTC), or when the run saved it if that came first.
+- historical_analysis.py: rows of trades.jsonl get that time as
+  timestamp and issued_at, with issued_at_source and the run_id; the
+  run file's _backtest_meta records it; analyzed_at is that time.
+- load_signals: an older as-of row is timed the same way, from the save
+  time in its run's file in _backtest_store (generated_at), or at the
+  close without it.
+
+Test 1 was not affected: its race starts with the next day's daily bar,
+where the data ended. The live trades do not change (0 rows changed on
+the price snapshot). The 17 as-of trades in _backtest_history all come
+from same-day monthly runs: with their real issue times, 9 trades and
++0.43R net instead of 10 trades and +4.10R net (an S&P 500 intraday long
+of 1 Nov, +4.47R, expired before its fill once its 36 hours ran from
+03:33 UTC).
+
+test_as_of_time.py (24 checks): on the code before this change 12 fail
+and the 4 controls pass. All 14 offline test files pass, with no Claude
+call and no network.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+Note 18 Dec: the commit messages of 8724d45 and 1a1972c say 70 and 25 checks; the files have 66 and 24 (miscounted; history left as it is, the texts above are corrected).

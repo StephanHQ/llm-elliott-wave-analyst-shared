@@ -1,0 +1,422 @@
+{
+ "made_with": {
+  "record": {
+   "BTCUSD": "d33d29eaed78e89ea845ae11cd0dfcfa22cefde15a95a7995aa59f2d51425249",
+   "SPXUSD": "facdfb9d9a6e5e17f0a351c178bc8f0daadb3fca1300cfa474a70f334e0b682d",
+   "XAUUSD": "06ff703c59e91bbe243fed69ddf45a8564a4f3c038eee21ab0bac8fdfaae65eb"
+  },
+  "snapshot_sha256": {
+   "BTCUSD": "afadb3dd38ee70dd46c0531cd75be85896ba9292e2b0bcb82c7390c7579beb89",
+   "SPXUSD": "747c93f02c6c486c35c65e8aae31cade81d31b2a9881a3d37480b533100e375a",
+   "XAUUSD": "9c28e5c6094bf14fa2bdc36526522c0a41cc4026cc6e61a9143cbf6899d54c94"
+  },
+  "snapshot_as_of_utc": "2026-12-17T11:14:11+00:00",
+  "first_signal_utc": "2026-08-17T20:02:39.433113+00:00",
+  "last_signal_utc": "2026-11-30T07:08:00.743153+00:00",
+  "seed": 20261218,
+  "bootstrap_draws": 100000,
+  "risk_per_trade_pct": 1.0
+ },
+ "scoring_rules": {
+  "costs_round_trip": {
+   "BTCUSD": {
+    "pct_of_price": 0.1
+   },
+   "SPXUSD": {
+    "points": 0.5
+   },
+   "XAUUSD": {
+    "points": 0.3
+   }
+  },
+  "exits_at_targets": {
+   "partial_1_pct": 0.4,
+   "partial_2_pct": 0.35,
+   "partial_3_pct": 0.25
+  },
+  "entry_validity_default": {
+   "intraday": "24h",
+   "swing": "14d"
+  },
+  "max_hold_hours": 2000
+ },
+ "signals": 58,
+ "issued": 58,
+ "mirrorable": 58,
+ "portfolio": {
+  "All signals": {
+   "risk_per_trade_pct": 1.0,
+   "days": 123,
+   "trades": 30,
+   "total_pct": 25.03,
+   "per_year_pct": 74.3,
+   "max_drawdown_pct": 2.61,
+   "max_drawdown_until": "2026-09-21",
+   "sharpe_per_year": 1.95,
+   "best_day_pct": 20.51,
+   "worst_day_pct": -2.13,
+   "days_with_open_trade_pct": 54.5,
+   "max_trades_open": 6,
+   "max_open_risk_pct": 5.0
+  },
+  "All signals, without the largest trade": {
+   "risk_per_trade_pct": 1.0,
+   "days": 123,
+   "trades": 29,
+   "total_pct": 6.65,
+   "per_year_pct": 19.7,
+   "max_drawdown_pct": 3.08,
+   "max_drawdown_until": "2026-09-21",
+   "sharpe_per_year": 1.35,
+   "best_day_pct": 4.56,
+   "worst_day_pct": -2.13,
+   "days_with_open_trade_pct": 54.5,
+   "max_trades_open": 6,
+   "max_open_risk_pct": 5.0
+  },
+  "Signals that pass today's checks": {
+   "risk_per_trade_pct": 1.0,
+   "days": 123,
+   "trades": 22,
+   "total_pct": 22.08,
+   "per_year_pct": 65.5,
+   "max_drawdown_pct": 2.56,
+   "max_drawdown_until": "2026-10-24",
+   "sharpe_per_year": 1.73,
+   "best_day_pct": 20.51,
+   "worst_day_pct": -1.47,
+   "days_with_open_trade_pct": 51.2,
+   "max_trades_open": 4,
+   "max_open_risk_pct": 4.0
+  }
+ },
+ "buy_and_hold": {
+  "Bitcoin": {
+   "change_pct": -29.0,
+   "max_drawdown_pct": 50.31,
+   "sharpe_per_year": -1.5
+  },
+  "S&P 500": {
+   "change_pct": -10.02,
+   "max_drawdown_pct": 11.84,
+   "sharpe_per_year": -1.61
+  },
+  "Gold": {
+   "change_pct": -17.5,
+   "max_drawdown_pct": 25.79,
+   "sharpe_per_year": -2.03
+  },
+  "Equal weight of the three": {
+   "change_pct": -18.27,
+   "max_drawdown_pct": 26.88,
+   "sharpe_per_year": -2.06
+  }
+ },
+ "rules": {
+  "The system, as it ran": {
+   "all": {
+    "signals": 58,
+    "trades": 30,
+    "won": 15,
+    "total_r": 25.03,
+    "without_largest_r": 6.65,
+    "mean_r": 0.834,
+    "sd_r": 3.631
+   },
+   "markets": {
+    "BTCUSD": {
+     "signals": 27,
+     "trades": 15,
+     "won": 6,
+     "total_r": 16.7,
+     "without_largest_r": -1.68,
+     "mean_r": 1.113,
+     "sd_r": 5.025
+    },
+    "SPXUSD": {
+     "signals": 16,
+     "trades": 8,
+     "won": 2,
+     "total_r": -0.01,
+     "without_largest_r": -3.16,
+     "mean_r": -0.001,
+     "sd_r": 1.595
+    },
+    "XAUUSD": {
+     "signals": 15,
+     "trades": 7,
+     "won": 7,
+     "total_r": 8.34,
+     "without_largest_r": 6.2,
+     "mean_r": 1.191,
+     "sd_r": 0.744
+    }
+   },
+   "no_direction": 0
+  },
+  "Always long": {
+   "all": {
+    "signals": 58,
+    "trades": 36,
+    "won": 10,
+    "total_r": 0.5,
+    "without_largest_r": -17.88,
+    "mean_r": 0.014,
+    "sd_r": 3.266
+   },
+   "markets": {
+    "BTCUSD": {
+     "signals": 27,
+     "trades": 15,
+     "won": 6,
+     "total_r": 13.02,
+     "without_largest_r": -5.36,
+     "mean_r": 0.868,
+     "sd_r": 4.948
+    },
+    "SPXUSD": {
+     "signals": 16,
+     "trades": 9,
+     "won": 2,
+     "total_r": -4.77,
+     "without_largest_r": -5.69,
+     "mean_r": -0.53,
+     "sd_r": 0.68
+    },
+    "XAUUSD": {
+     "signals": 15,
+     "trades": 12,
+     "won": 2,
+     "total_r": -7.75,
+     "without_largest_r": -9.4,
+     "mean_r": -0.646,
+     "sd_r": 0.859
+    }
+   },
+   "no_direction": 0
+  },
+  "Always short": {
+   "all": {
+    "signals": 58,
+    "trades": 34,
+    "won": 15,
+    "total_r": 5.68,
+    "without_largest_r": 1.08,
+    "mean_r": 0.167,
+    "sd_r": 1.654
+   },
+   "markets": {
+    "BTCUSD": {
+     "signals": 27,
+     "trades": 18,
+     "won": 6,
+     "total_r": -1.88,
+     "without_largest_r": -6.48,
+     "mean_r": -0.104,
+     "sd_r": 1.856
+    },
+    "SPXUSD": {
+     "signals": 16,
+     "trades": 9,
+     "won": 2,
+     "total_r": -1.03,
+     "without_largest_r": -4.18,
+     "mean_r": -0.114,
+     "sd_r": 1.53
+    },
+    "XAUUSD": {
+     "signals": 15,
+     "trades": 7,
+     "won": 7,
+     "total_r": 8.59,
+     "without_largest_r": 6.45,
+     "mean_r": 1.227,
+     "sd_r": 0.717
+    }
+   },
+   "no_direction": 0
+  },
+  "Follow the 10-day trend": {
+   "all": {
+    "signals": 58,
+    "trades": 32,
+    "won": 9,
+    "total_r": -8.89,
+    "without_largest_r": -13.45,
+    "mean_r": -0.278,
+    "sd_r": 1.317
+   },
+   "markets": {
+    "BTCUSD": {
+     "signals": 27,
+     "trades": 15,
+     "won": 5,
+     "total_r": -2.79,
+     "without_largest_r": -7.35,
+     "mean_r": -0.186,
+     "sd_r": 1.625
+    },
+    "SPXUSD": {
+     "signals": 16,
+     "trades": 9,
+     "won": 0,
+     "total_r": -7.47,
+     "without_largest_r": -6.98,
+     "mean_r": -0.83,
+     "sd_r": 0.207
+    },
+    "XAUUSD": {
+     "signals": 15,
+     "trades": 8,
+     "won": 4,
+     "total_r": 1.37,
+     "without_largest_r": -0.77,
+     "mean_r": 0.171,
+     "sd_r": 1.31
+    }
+   },
+   "no_direction": 0
+  },
+  "Follow the 30-day trend": {
+   "all": {
+    "signals": 58,
+    "trades": 32,
+    "won": 10,
+    "total_r": -11.01,
+    "without_largest_r": -15.57,
+    "mean_r": -0.344,
+    "sd_r": 1.221
+   },
+   "markets": {
+    "BTCUSD": {
+     "signals": 27,
+     "trades": 15,
+     "won": 4,
+     "total_r": -5.49,
+     "without_largest_r": -10.05,
+     "mean_r": -0.366,
+     "sd_r": 1.602
+    },
+    "SPXUSD": {
+     "signals": 16,
+     "trades": 10,
+     "won": 2,
+     "total_r": -5.38,
+     "without_largest_r": -6.3,
+     "mean_r": -0.538,
+     "sd_r": 0.636
+    },
+    "XAUUSD": {
+     "signals": 15,
+     "trades": 7,
+     "won": 4,
+     "total_r": -0.14,
+     "without_largest_r": -1.15,
+     "mean_r": -0.02,
+     "sd_r": 0.961
+    }
+   },
+   "no_direction": 0
+  }
+ },
+ "trend_agreement": {
+  "10": {
+   "with_trend": {
+    "signals": 13,
+    "trades": 13,
+    "won": 5,
+    "total_r": 2.28,
+    "without_largest_r": -2.28,
+    "mean_r": 0.175,
+    "sd_r": 1.742
+   },
+   "against_trend": {
+    "signals": 17,
+    "trades": 17,
+    "won": 10,
+    "total_r": 22.75,
+    "without_largest_r": 4.37,
+    "mean_r": 1.338,
+    "sd_r": 4.582
+   }
+  },
+  "30": {
+   "with_trend": {
+    "signals": 15,
+    "trades": 15,
+    "won": 5,
+    "total_r": -2.12,
+    "without_largest_r": -6.68,
+    "mean_r": -0.141,
+    "sd_r": 1.526
+   },
+   "against_trend": {
+    "signals": 15,
+    "trades": 15,
+    "won": 10,
+    "total_r": 27.15,
+    "without_largest_r": 8.77,
+    "mean_r": 1.81,
+    "sd_r": 4.789
+   }
+  }
+ },
+ "statistics": {
+  "All signals": {
+   "trades": 30,
+   "mean_r": 0.834,
+   "sd_r": 3.631,
+   "range_low_r": -0.163,
+   "range_high_r": 2.305,
+   "share_at_or_below_zero": 0.0729,
+   "t_stat": 1.26,
+   "trades_needed": 118,
+   "trades_per_week_so_far": 2.02,
+   "weeks_needed_at_that_rate": 59
+  },
+  "All signals, without the largest trade": {
+   "trades": 29,
+   "mean_r": 0.229,
+   "sd_r": 1.51,
+   "range_low_r": -0.287,
+   "range_high_r": 0.788,
+   "share_at_or_below_zero": 0.2073,
+   "t_stat": 0.82,
+   "trades_needed": 269,
+   "trades_per_week_so_far": 1.95,
+   "weeks_needed_at_that_rate": 138
+  },
+  "Signals that pass today's checks": {
+   "trades": 22,
+   "mean_r": 1.004,
+   "sd_r": 4.217,
+   "range_low_r": -0.333,
+   "range_high_r": 2.981,
+   "share_at_or_below_zero": 0.1151,
+   "t_stat": 1.12,
+   "trades_needed": 110,
+   "trades_per_week_so_far": 1.48,
+   "weeks_needed_at_that_rate": 75
+  },
+  "Same, without the largest trade": {
+   "trades": 21,
+   "mean_r": 0.176,
+   "sd_r": 1.69,
+   "range_low_r": -0.481,
+   "range_high_r": 0.92,
+   "share_at_or_below_zero": 0.3254,
+   "t_stat": 0.48,
+   "trades_needed": 571,
+   "trades_per_week_so_far": 1.41,
+   "weeks_needed_at_that_rate": 404
+  }
+ },
+ "largest_trade": {
+  "ref": "BTCUSD-20260818T0834/BTCUSD_SWING_LONG_20260818_A",
+  "r_net": 18.38
+ },
+ "cross_check": {
+  "against": "handoff/2026-12-18/tools/final/final_numbers.json",
+  "problems": []
+ }
+}

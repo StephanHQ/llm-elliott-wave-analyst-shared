@@ -1,0 +1,35 @@
+Run the structure checks on the final prices; never reject a withdrawal
+
+The entry, stop, target and confirmation checks ran on the model's
+prices, before the Elliott wave recalculation moved them. What they
+recorded (entry_validation, stop_validation, stop_warning and the
+trades.jsonl fields taken from them) could describe prices that were
+never traded, and an entry zone was rejected on them.
+
+- validation.py: post_process_signals now checks the prices first
+  (incomplete_prices), then runs the recalculation, then on the final
+  prices the structure checks (_structure_checks, recorded on the
+  signal and in _validations) and the final checks. _final_checks
+  applies the entry check's REJECT (entry_zone) before trade geometry,
+  the invalidation and the reward to risk, with the recalculation note
+  when the recalculation moved the entries.
+- Only NEW and UPDATE signals can be rejected anywhere in it. The
+  first pass used to turn an INVALIDATED signal (the model withdrawing
+  an earlier signal) into NO_TRADE for missing prices or its entry zone.
+- smc_conditions.py: validate_stop_structural looked for structure on
+  the far side of the stop (below a LONG stop), so a stop just under
+  the swing low it protects was measured to the next level beneath it.
+  It now looks on the trade's side and names a zone's range. Still a
+  warning, never a rejection.
+
+Replayed on the 57 stored live rows that have a run file: every stop
+and every target sits near structure on the final prices, no entry
+zone is rejected, and the same 16 rows fail the final checks as in the
+scorer (R:R 12, geometry 3, invalidation 1). The scores do not change
+(0 rows changed on the price snapshot).
+
+test_signal_checks.py section 12 (18 checks): on the code before this
+change 11 fail and the 7 controls pass. All 12 offline test files pass,
+with no Claude call and no network.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

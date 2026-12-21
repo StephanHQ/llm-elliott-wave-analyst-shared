@@ -1,0 +1,26 @@
+Fix 11b/c: the weekly live run catches up and retries
+
+launchd started deploy/live_runs.sh once, Monday 07:30. From 7 Sep to
+14 Dec 2026 that lost 7 of 15 Mondays: four runs started when the Mac
+woke and failed at the first download (nothing tried again), and three
+never started because the Mac was asleep or off at 07:30.
+
+- deploy/live_schedule.py: a gate that launchd starts often. Each
+  market once from Monday 07:30; a failure retried hourly, at most 6
+  tries, until Monday 23:59; no try used while the network is down; a
+  swing run already saved this week (_meta.saved_at in _history/) is
+  not repeated; the import runs after each round with a success; a
+  market still not done is logged once as missed. State per week in
+  _backtest_history/_accumulate_logs/live_weeks/. An exclusive lock
+  keeps two gates apart. --status, --dry-run, --now (dry runs only).
+- deploy/live_runs.sh: hands over to the gate.
+- deploy/com.llmstockanalyst.live.plist: RunAtLoad and StartInterval
+  900 added; the Monday 07:30 slot stays.
+- deploy/SCHEDULING.md: how the gate decides; install with bootout and
+  bootstrap, and checks; the stale Full Disk Access section replaced by
+  where the repository may live.
+- test_live_schedule.py: 32 checks with a fake clock, runner and
+  network. On the code before this commit the gate sections cannot run
+  and the 3 template checks fail.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

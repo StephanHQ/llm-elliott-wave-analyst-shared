@@ -1,0 +1,32 @@
+
+1. The model and the effort are pinned and reach the CLI
+  ✓ the model is pinned to what ran on 30 Nov: claude-opus-5-5[1m]
+  ✓ the effort is pinned to low
+  ✓ the CLI is called with --model claude-opus-5-5[1m]
+  ✓ ...and --effort low
+
+2. Costs at Claude Opus 5.5 prices, cache writes by lifetime
+  ✓ input $4 and output $20 per million tokens
+  ✓ cache read $0.20, 5-minute write $5, 1-hour write $8
+  ✓ 1-hour cache writes cost $8: $0.134 for the sample call
+  ✓ without the lifetime split, writes are priced as 1-hour ones (what the CLI writes)
+  ✓ 5-minute writes cost $5: $0.104
+  ✓ the model the CLI reports and its own cost figure are kept
+
+3a. A live run file records the model, the effort and the profile
+  📁 History: _history/TEST/2026-12-18T03-51-47.134933_00-00.json
+  ✓ a live run's _meta has model, effort and profile
+
+3b. So does an as-of run
+  ✓ an as-of run's _backtest_meta has them too
+
+3c. And the cost log
+  ✓ the cost log names the model and the effort
+
+4. The weekly gate counts a saved run only when it is a swing run
+  📁 History: _history/SPXUSD/2026-12-18T03-51-47.153938_00-00.json
+  ✓ an intraday run saved now does not count for this week
+  📁 History: _history/SPXUSD/2026-12-18T03-51-47.154669_00-00.json
+  ✓ a swing run saved now counts for this week
+
+✓ All checks passed

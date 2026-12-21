@@ -1,0 +1,10 @@
+
+1. run_maintenance keeps the record and still rotates the operational logs
+  ✗ a run output older than 90 days is kept  
+  ✗ an archived cascade file older than 90 days is kept  
+  ✗ a market's trades.jsonl over 10 MB keeps every row  size 0 of 11534523
+  ✗ no compressed copy of trades.jsonl is made  ['trades.1.gz', 'trades.jsonl']
+  ✓ control: the store's cost log over 5 MB is still rotated
+
+════════════════════════════════════════════════════════════
+  ✗ 4 check(s) failed: a run output older than 90 days is kept, an archived cascade file older than 90 days is kept, a market's trades.jsonl over 10 MB keeps every row, no compressed copy of trades.jsonl is made

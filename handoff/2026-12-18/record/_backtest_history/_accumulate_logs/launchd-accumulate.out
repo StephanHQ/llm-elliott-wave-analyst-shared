@@ -1,0 +1,104 @@
+[2026-09-01T04:10:02] ═══ accumulate.sh  2026-09-01  (cache_only=false dry_run=false) ═══
+[2026-09-01T04:10:02] → refreshing sentiment cache
+[2026-09-01T04:10:17]   ✓ cache refreshed
+[2026-09-01T04:10:17] → BTCUSD  (as-of 2026-09-01, profile=swing, sentiment=as_of)
+[2026-09-01T08:47:23]   ✓ BTCUSD recorded
+[2026-09-01T08:47:23] → SPXUSD  (as-of 2026-09-01, profile=swing, sentiment=as_of)
+[2026-09-01T09:25:11]   ✓ SPXUSD recorded
+[2026-09-01T09:25:11] → XAUUSD  (as-of 2026-09-01, profile=swing, sentiment=as_of)
+[2026-09-01T09:25:36]   ✓ XAUUSD recorded
+[2026-09-01T09:25:36] → importing live runs into the scored sample
+[2026-09-01T09:25:36]   ✓ live runs imported
+[2026-09-01T09:25:36] → scoring the signal layer
+[2026-09-01T09:26:23]   ✓ BTCUSD scored
+[2026-09-01T09:26:23]       Completed trades:  7
+[2026-09-01T09:26:23]       Total R:           +46.52R
+[2026-09-01T09:26:23]       contradicts_lead            2   0.0%  -1.00R   -2.00R
+[2026-09-01T09:27:05]   ✓ SPXUSD scored
+[2026-09-01T09:27:05]       [2026-09-01T09:26:23]       contradicts_lead            2   0.0%  -1.00R   -2.00R
+[2026-09-01T09:27:05]       Completed trades:  1
+[2026-09-01T09:27:05]       Total R:           -1.00R
+[2026-09-01T09:27:22]   ✓ XAUUSD scored
+[2026-09-01T09:27:22]       [2026-09-01T09:27:05]       Total R:           -1.00R
+[2026-09-01T09:27:22]       Completed trades:  1
+[2026-09-01T09:27:22]       Total R:           +9.02R
+[2026-09-01T09:27:22] ═══ done — 2026-09-01 added to the sample for: BTCUSD SPXUSD XAUUSD ═══
+[2026-09-01T09:27:22]     score once ~90d of forward bars exist:  /Users/alisa/dev/LLM_Stock_Analyst/.venv/bin/python backtest_scenarios.py <SYMBOL>
+[2026-10-01T04:10:01] ═══ accumulate.sh  2026-10-01  (cache_only=false dry_run=false) ═══
+[2026-10-01T04:10:01] → refreshing sentiment cache
+[2026-10-01T04:13:05]   ✓ cache refreshed
+[2026-10-01T04:13:05] → BTCUSD  (as-of 2026-10-01, profile=swing, sentiment=as_of)
+[2026-10-01T04:25:57]   ✓ BTCUSD recorded
+[2026-10-01T04:25:57] → SPXUSD  (as-of 2026-10-01, profile=swing, sentiment=as_of)
+[2026-10-01T04:38:36]   ✓ SPXUSD recorded
+[2026-10-01T04:38:36] → XAUUSD  (as-of 2026-10-01, profile=swing, sentiment=as_of)
+[2026-10-01T04:50:58]   ✓ XAUUSD recorded
+[2026-10-01T04:50:58] → importing live runs into the scored sample
+[2026-10-01T04:50:58]   ✓ live runs imported
+[2026-10-01T04:50:58] → scoring the signal layer
+[2026-10-01T04:53:57]   ✓ BTCUSD scored
+[2026-10-01T04:53:57]       Completed trades:  12
+[2026-10-01T04:53:57]       Total R:           +47.53R
+[2026-10-01T04:53:57]       contradicts_lead            3  33.3%  -0.30R   -0.91R
+[2026-10-01T04:54:41]   ✓ SPXUSD scored
+[2026-10-01T04:54:41]       Total R:           +3.31R
+[2026-10-01T04:54:41]       Completed trades:  7
+[2026-10-01T04:54:41]       Total R:           -0.33R
+[2026-10-01T04:56:01]   ✓ XAUUSD scored
+[2026-10-01T04:56:01]       [2026-10-01T04:54:41]       Total R:           -0.33R
+[2026-10-01T04:56:01]       Completed trades:  8
+[2026-10-01T04:56:01]       Total R:           +33.50R
+[2026-10-01T04:56:01] ═══ done — 2026-10-01 added to the sample for: BTCUSD SPXUSD XAUUSD ═══
+[2026-10-01T04:56:01]     score once ~90d of forward bars exist:  /Users/alisa/dev/LLM_Stock_Analyst/.venv/bin/python backtest_scenarios.py <SYMBOL>
+[2026-11-01T04:10:00] ═══ accumulate.sh  2026-11-01  (cache_only=false dry_run=false) ═══
+[2026-11-01T04:10:00] → refreshing sentiment cache
+[2026-11-01T04:10:10]   ✓ cache refreshed
+[2026-11-01T04:10:10] → BTCUSD  (as-of 2026-11-01, profile=swing, sentiment=as_of)
+[2026-11-01T04:20:36]   ✓ BTCUSD recorded
+[2026-11-01T04:20:36] → SPXUSD  (as-of 2026-11-01, profile=swing, sentiment=as_of)
+[2026-11-01T04:33:20]   ✓ SPXUSD recorded
+[2026-11-01T04:33:20] → XAUUSD  (as-of 2026-11-01, profile=swing, sentiment=as_of)
+[2026-11-01T04:43:24]   ✓ XAUUSD recorded
+[2026-11-01T04:43:24] → importing live runs into the scored sample
+[2026-11-01T04:43:24]   ✓ live runs imported
+[2026-11-01T04:43:24] → scoring the signal layer
+[2026-11-01T04:43:46]   ✓ BTCUSD scored
+[2026-11-01T04:43:46]       Completed trades:  13
+[2026-11-01T04:43:46]       Total R:           -1.87R
+[2026-11-01T04:43:46]       contradicts_lead            4  50.0%  +0.65R   +2.61R
+[2026-11-01T04:44:01]   ✓ SPXUSD scored
+[2026-11-01T04:44:01]       Total R:           +2.31R
+[2026-11-01T04:44:01]       Completed trades:  12
+[2026-11-01T04:44:01]       Total R:           +6.13R
+[2026-11-01T04:44:15]   ✓ XAUUSD scored
+[2026-11-01T04:44:15]       Total R:           +224.02R
+[2026-11-01T04:44:15]       Completed trades:  8
+[2026-11-01T04:44:15]       Total R:           +33.50R
+[2026-11-01T04:44:15] ═══ done — 2026-11-01 added to the sample for: BTCUSD SPXUSD XAUUSD ═══
+[2026-11-01T04:44:15]     score once ~90d of forward bars exist:  /Users/alisa/dev/LLM_Stock_Analyst/.venv/bin/python backtest_scenarios.py <SYMBOL>
+[2026-12-01T04:19:04] ═══ accumulate.sh  2026-12-01  (cache_only=false dry_run=false) ═══
+[2026-12-01T04:19:04] → refreshing sentiment cache
+[2026-12-01T04:19:16]   ✓ cache refreshed
+[2026-12-01T04:19:16] → BTCUSD  (as-of 2026-12-01, profile=swing, sentiment=as_of)
+[2026-12-01T10:15:47]   ✓ BTCUSD recorded
+[2026-12-01T10:15:47] → SPXUSD  (as-of 2026-12-01, profile=swing, sentiment=as_of)
+[2026-12-01T10:28:31]   ✓ SPXUSD recorded
+[2026-12-01T10:28:31] → XAUUSD  (as-of 2026-12-01, profile=swing, sentiment=as_of)
+[2026-12-01T10:39:20]   ✓ XAUUSD recorded
+[2026-12-01T10:39:20] → importing live runs into the scored sample
+[2026-12-01T10:39:20]   ✓ live runs imported
+[2026-12-01T10:39:20] → scoring the signal layer
+[2026-12-01T10:39:56]   ✓ BTCUSD scored
+[2026-12-01T10:39:56]       Completed trades:  27
+[2026-12-01T10:39:56]       Total R:           -7.53R
+[2026-12-01T10:39:56]       contradicts_lead            5  20.0%  -0.10R   -0.48R
+[2026-12-01T10:40:14]   ✓ SPXUSD scored
+[2026-12-01T10:40:14]       Total R:           +6.96R
+[2026-12-01T10:40:14]       Completed trades:  12
+[2026-12-01T10:40:14]       Total R:           +15.83R
+[2026-12-01T10:40:25]   ✓ XAUUSD scored
+[2026-12-01T10:40:25]       Completed trades:  2
+[2026-12-01T10:40:25]       Total R:           +2.78R
+[2026-12-01T10:40:25]       contradicts_lead            1 100.0%  +0.93R   +0.93R
+[2026-12-01T10:40:25] ═══ done — 2026-12-01 added to the sample for: BTCUSD SPXUSD XAUUSD ═══
+[2026-12-01T10:40:25]     score once ~90d of forward bars exist:  /Users/alisa/dev/LLM_Stock_Analyst/.venv/bin/python backtest_scenarios.py <SYMBOL>

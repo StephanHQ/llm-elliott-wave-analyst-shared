@@ -1,0 +1,143 @@
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+  SIGNAL BACKTEST — BTCUSD, SPXUSD, XAUUSD
+  Store: _history  |  Prices: /Volumes/ATM_project/claude-scratch/elliott-public-repo/data_snapshot
+════════════════════════════════════════════════════════════════════════════════════════════════════
+  Scored as of 2026-12-17T11:14:11+00:00  |  58 row(s)
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+  INDIVIDUAL RESULTS (58)
+────────────────────────────────────────────────────────────────────────────────────────────────────
+
+  Market  Signal time       Hz       Dir   Status             Fill time               Fill       Exit Exit reason     R gross    R net
+  BTCUSD  2026-08-17T20:02  swing    LONG  expired            —                          —          — —                     —        —
+  BTCUSD  2026-08-18T10:01  swing    LONG  filled             2026-08-18T13:00   64,103.93  68,594.64 TRAILING_STOP   +17.61R  +17.61R
+  BTCUSD  2026-08-18T10:01  swing    LONG  repeat             —                          —          — —                     —        —
+  BTCUSD  2026-08-18T10:01  intraday LONG  filled             2026-08-18T11:00   64,128.60  64,421.44 TRAILING_STOP    +1.58R   +1.58R
+  BTCUSD  2026-08-22T17:29  swing    LONG  filled             2026-08-22T18:00   77,321.91  78,724.07 TRAILING_STOP    +0.93R   +0.93R
+  BTCUSD  2026-08-22T17:29  intraday LONG  filled             2026-08-23T05:00   76,379.00  76,052.37 STOP_LOSS        -1.22R   -1.22R
+  BTCUSD  2026-08-26T20:53  swing    LONG  expired            —                          —          — —                     —        —
+  BTCUSD  2026-08-26T21:18  swing    LONG  expired            —                          —          — —                     —        —
+  BTCUSD  2026-08-26T21:44  swing    LONG  repeat             —                          —          — —                     —        —
+  BTCUSD  2026-08-26T21:44  swing    LONG  repeat             —                          —          — —                     —        —
+  BTCUSD  2026-08-26T21:44  swing    LONG  repeat             —                          —          — —                     —        —
+  BTCUSD  2026-08-26T21:44  swing    LONG  expired            —                          —          — —                     —        —
+  BTCUSD  2026-08-26T21:44  intraday SHORT filled             2026-08-27T08:00   79,651.98  81,367.40 STOP_LOSS        -1.00R   -1.00R
+  BTCUSD  2026-08-27T03:58  swing    LONG  repeat             —                          —          — —                     —        —
+  BTCUSD  2026-08-27T03:58  intraday SHORT filled             2026-08-27T05:00   78,903.83  79,275.29 STOP_LOSS        -1.00R   -1.00R
+  BTCUSD  2026-09-07T06:58  swing    LONG  expired            —                          —          — —                     —        —
+  BTCUSD  2026-09-07T06:58  intraday SHORT expired            —                          —          — —                     —        —
+  BTCUSD  2026-09-14T05:44  swing    LONG  filled             2026-09-14T09:00   78,037.88  75,974.39 STOP_LOSS        -1.00R   -1.00R
+  BTCUSD  2026-09-14T05:44  intraday LONG  expired            —                          —          — —                     —        —
+  BTCUSD  2026-09-21T04:42  swing    LONG  expired            —                          —          — —                     —        —
+  BTCUSD  2026-09-28T04:44  swing    LONG  filled             2026-10-08T15:00   81,102.48  79,344.51 STOP_LOSS        -1.00R   -1.00R
+  BTCUSD  2026-09-28T04:44  intraday SHORT expired            —                          —          — —                     —        —
+  BTCUSD  2026-10-12T04:48  swing    LONG  filled             2026-10-12T13:00   82,440.07  80,202.15 STOP_LOSS        -1.00R   -1.00R
+  BTCUSD  2026-10-12T04:48  intraday SHORT filled             2026-10-12T05:00   84,042.23  84,236.71 STOP_LOSS        -0.49R   -0.49R
+  BTCUSD  2026-10-19T05:41  swing    LONG  filled             2026-10-19T14:00   81,687.74  80,480.76 STOP_LOSS        -1.00R   -1.00R
+  BTCUSD  2026-11-16T11:05  swing    SHORT filled             2026-11-16T14:00   65,025.85  57,675.36 TRAILING_STOP    +4.68R   +4.68R
+  BTCUSD  2026-11-30T06:42  swing    SHORT filled             2026-12-01T02:00   60,253.76  60,995.93 STOP_LOSS        -1.00R   -1.00R
+  SPXUSD  2026-08-27T08:03  swing    SHORT invalid_geometry   —                          —          — —                     —        —
+  SPXUSD  2026-08-27T08:03  intraday SHORT invalidated        —                          —          — —                     —        —
+  SPXUSD  2026-09-07T07:10  swing    SHORT expired            —                          —          — —                     —        —
+  SPXUSD  2026-09-07T07:10  intraday SHORT expired            —                          —          — —                     —        —
+  SPXUSD  2026-09-14T05:53  swing    SHORT invalidated        —                          —          — —                     —        —
+  SPXUSD  2026-09-14T05:53  intraday SHORT expired            —                          —          — —                     —        —
+  SPXUSD  2026-09-21T04:56  swing    SHORT filled             2026-09-21T13:30    7,692.83   7,768.42 STOP_LOSS        -0.86R   -0.86R
+  SPXUSD  2026-09-28T04:54  swing    SHORT filled             2026-10-02T13:30    7,737.57   7,793.86 STOP_LOSS        -1.00R   -1.00R
+  SPXUSD  2026-09-28T04:54  intraday SHORT expired            —                          —          — —                     —        —
+  SPXUSD  2026-10-12T05:00  swing    SHORT filled             2026-10-12T13:30    7,813.04   7,702.77 TRAILING_STOP    +3.16R   +3.16R
+  SPXUSD  2026-10-12T05:00  intraday SHORT filled             2026-10-12T13:30    7,813.04   7,676.15 ALL_TARGETS      +1.89R   +1.89R
+  SPXUSD  2026-10-19T05:50  swing    SHORT filled             2026-10-19T13:30    7,715.52   7,742.86 STOP_LOSS        -1.00R   -1.00R
+  SPXUSD  2026-11-16T13:47  swing    SHORT expired            —                          —          — —                     —        —
+  SPXUSD  2026-11-16T13:47  intraday SHORT expired            —                          —          — —                     —        —
+  SPXUSD  2026-11-30T06:55  swing    SHORT filled             2026-11-30T14:30    7,328.27   7,361.38 STOP_LOSS        -0.83R   -0.83R
+  SPXUSD  2026-11-30T06:55  intraday LONG  expired            —                          —          — —                     —        —
+  XAUUSD  2026-08-27T08:17  swing    SHORT expired            —                          —          — —                     —        —
+  XAUUSD  2026-08-27T08:17  intraday SHORT invalid_geometry   —                          —          — —                     —        —
+  XAUUSD  2026-09-07T07:19  swing    SHORT expired            —                          —          — —                     —        —
+  XAUUSD  2026-09-07T07:19  intraday SHORT filled             2026-09-08T04:00    4,485.40   4,431.68 TRAILING_STOP    +3.44R   +3.44R
+  XAUUSD  2026-09-14T06:03  swing    SHORT expired            —                          —          — —                     —        —
+  XAUUSD  2026-09-14T06:03  intraday SHORT expired            —                          —          — —                     —        —
+  XAUUSD  2026-09-21T05:05  swing    SHORT invalid_geometry   —                          —          — —                     —        —
+  XAUUSD  2026-09-21T05:05  intraday SHORT expired            —                          —          — —                     —        —
+  XAUUSD  2026-09-28T05:06  swing    SHORT expired            —                          —          — —                     —        —
+  XAUUSD  2026-10-12T05:09  swing    SHORT expired            —                          —          — —                     —        —
+  XAUUSD  2026-10-19T06:02  swing    SHORT expired            —                          —          — —                     —        —
+  XAUUSD  2026-11-16T13:59  swing    SHORT expired            —                          —          — —                     —        —
+  XAUUSD  2026-11-16T13:59  intraday LONG  filled             2026-11-16T18:00    3,848.69   3,848.69 TRAILING_STOP    +0.66R   +0.66R
+  XAUUSD  2026-11-30T07:08  swing    LONG  expired            —                          —          — —                     —        —
+  XAUUSD  2026-11-30T07:08  intraday SHORT expired            —                          —          — —                     —        —
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+  WHERE EVERY ROW WENT
+────────────────────────────────────────────────────────────────────────────────────────────────────
+  rows 58, expired 27, filled 21, repeat 5, invalid_geometry 3, invalidated 2
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+  AGGREGATE PERFORMANCE — BTCUSD
+────────────────────────────────────────────────────────────────────────────────────────────────────
+
+  Completed trades:  13
+  Won:               4 (30.8%) gross, 4 net
+  Mean R:            +1.24R gross, +1.24R net
+  Median R:          -1.00R gross, -1.00R net
+  Total R:           +16.09R gross, +16.09R net
+  Profit factor:     2.85 gross, 2.85 net
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+  AGGREGATE PERFORMANCE — SPXUSD
+────────────────────────────────────────────────────────────────────────────────────────────────────
+
+  Completed trades:  6
+  Won:               2 (33.3%) gross, 2 net
+  Mean R:            +0.23R gross, +0.23R net
+  Median R:          -0.84R gross, -0.84R net
+  Total R:           +1.36R gross, +1.36R net
+  Profit factor:     1.37 gross, 1.37 net
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+  AGGREGATE PERFORMANCE — XAUUSD
+────────────────────────────────────────────────────────────────────────────────────────────────────
+
+  Completed trades:  2
+  Won:               2 (100.0%) gross, 2 net
+  Mean R:            +2.05R gross, +2.05R net
+  Median R:          +2.05R gross, +2.05R net
+  Total R:           +4.10R gross, +4.10R net
+  Profit factor:     — gross, — net
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+  AGGREGATE PERFORMANCE — ALL MARKETS
+────────────────────────────────────────────────────────────────────────────────────────────────────
+
+  Completed trades:  21
+  Won:               8 (38.1%) gross, 8 net
+  Mean R:            +1.03R gross, +1.03R net
+  Median R:          -0.86R gross, -0.86R net
+  Total R:           +21.55R gross, +21.55R net
+  Profit factor:     2.74 gross, 2.74 net
+
+  By horizon (net R):
+    intraday                     8 trades    4 won  mean +0.48R  total +3.86R
+    swing                       13 trades    4 won  mean +1.36R  total +17.69R
+
+  By entry model (net R):
+    ew_count_at_market           3 trades    3 won  mean +2.21R  total +6.63R
+    ew_count_break_confirm       2 trades    1 won  mean -0.03R  total -0.07R
+    ew_count_fib_retrace        15 trades    4 won  mean +1.08R  total +16.21R
+    model_1_poi_mss_fvg          1 trades    0 won  mean -1.22R  total -1.22R
+
+  By context (net R):
+    counter_trend                4 trades    1 won  mean -0.46R  total -1.83R
+    trend_following             17 trades    7 won  mean +1.38R  total +23.38R
+
+  By lead alignment (net R):
+    aligned_with_lead           17 trades    7 won  mean +1.38R  total +23.38R
+    contradicts_lead             4 trades    1 won  mean -0.46R  total -1.83R
+
+  ASSESSMENT (net of costs): PROFITABLE — +21.55R over 21 trades
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+
+  📁 Results written to /Volumes/ATM_project/claude-scratch/elliott-public-repo/tools/waterfall/w3_fix5.json

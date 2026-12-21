@@ -1,0 +1,1069 @@
+{
+  "first_confirmed": {
+    "summary": {
+      "runs": 4,
+      "dates": 4,
+      "scored_runs": 4,
+      "scored_dates": 4,
+      "status": {
+        "VERDICT": 4,
+        "TIE": 0,
+        "NO_VERDICT": 0,
+        "PENDING": 0,
+        "UNSCOREABLE": 0
+      },
+      "mean": {
+        "model, as stated": {
+          "brier": 0.724,
+          "log": 1.225221107534284
+        },
+        "model, can-win only": {
+          "brier": 0.7062183804678737,
+          "log": 1.051574052945197
+        },
+        "fair game": {
+          "brier": 0.45913687828052985,
+          "log": 0.6712734177985901
+        },
+        "closest level": {
+          "brier": 0.775,
+          "log": 1.2628643221541276
+        },
+        "uniform": {
+          "brier": 0.6875,
+          "log": 1.170532806781055
+        }
+      },
+      "mass_cannot_win": 0.15499999999999997,
+      "tests": {
+        "model, as stated|fair game|brier": {
+          "mean_diff": 0.2648631217194701,
+          "dates": 4,
+          "dates_better": 1,
+          "dates_worse": 3,
+          "p_sign_test": 0.9375,
+          "p_better": 0.875,
+          "p_worse": 0.1875
+        },
+        "model, as stated|fair game|log": {
+          "mean_diff": 0.5539476897356941,
+          "dates": 4,
+          "dates_better": 1,
+          "dates_worse": 3,
+          "p_sign_test": 0.9375,
+          "p_better": 0.9375,
+          "p_worse": 0.125
+        },
+        "model, as stated|closest level|brier": {
+          "mean_diff": -0.05100000000000007,
+          "dates": 4,
+          "dates_better": 2,
+          "dates_worse": 2,
+          "p_sign_test": 0.6875,
+          "p_better": 0.3125,
+          "p_worse": 0.75
+        },
+        "model, as stated|closest level|log": {
+          "mean_diff": -0.03764321461984349,
+          "dates": 4,
+          "dates_better": 2,
+          "dates_worse": 2,
+          "p_sign_test": 0.6875,
+          "p_better": 0.5,
+          "p_worse": 0.625
+        },
+        "model, as stated|uniform|brier": {
+          "mean_diff": 0.036499999999999894,
+          "dates": 4,
+          "dates_better": 2,
+          "dates_worse": 2,
+          "p_sign_test": 0.6875,
+          "p_better": 0.5625,
+          "p_worse": 0.5
+        },
+        "model, as stated|uniform|log": {
+          "mean_diff": 0.05468830075322917,
+          "dates": 4,
+          "dates_better": 2,
+          "dates_worse": 2,
+          "p_sign_test": 0.6875,
+          "p_better": 0.5625,
+          "p_worse": 0.5
+        },
+        "model, can-win only|fair game|brier": {
+          "mean_diff": 0.24708150218734382,
+          "dates": 4,
+          "dates_better": 1,
+          "dates_worse": 3,
+          "p_sign_test": 0.9375,
+          "p_better": 0.8125,
+          "p_worse": 0.25
+        },
+        "model, can-win only|fair game|log": {
+          "mean_diff": 0.3803006351466068,
+          "dates": 4,
+          "dates_better": 1,
+          "dates_worse": 3,
+          "p_sign_test": 0.9375,
+          "p_better": 0.8125,
+          "p_worse": 0.25
+        },
+        "model, can-win only|closest level|brier": {
+          "mean_diff": -0.06878161953212635,
+          "dates": 4,
+          "dates_better": 2,
+          "dates_worse": 2,
+          "p_sign_test": 0.6875,
+          "p_better": 0.375,
+          "p_worse": 0.6875
+        },
+        "model, can-win only|closest level|log": {
+          "mean_diff": -0.21129026920893085,
+          "dates": 4,
+          "dates_better": 2,
+          "dates_worse": 2,
+          "p_sign_test": 0.6875,
+          "p_better": 0.25,
+          "p_worse": 0.8125
+        },
+        "model, can-win only|uniform|brier": {
+          "mean_diff": 0.01871838046787362,
+          "dates": 4,
+          "dates_better": 2,
+          "dates_worse": 2,
+          "p_sign_test": 0.6875,
+          "p_better": 0.5625,
+          "p_worse": 0.5
+        },
+        "model, can-win only|uniform|log": {
+          "mean_diff": -0.11895875383585816,
+          "dates": 4,
+          "dates_better": 2,
+          "dates_worse": 2,
+          "p_sign_test": 0.6875,
+          "p_better": 0.4375,
+          "p_worse": 0.625
+        }
+      },
+      "lead": {
+        "hits": 2.0,
+        "n": 4,
+        "k": 2,
+        "model, as stated": {
+          "expected": 2.38,
+          "p_at_least": 0.8169919999999999,
+          "p_two_sided": 1.0
+        },
+        "model, can-win only": {
+          "expected": 2.839936708860759,
+          "p_at_least": 0.9288972119852588,
+          "p_two_sided": 0.575879666720077
+        },
+        "fair game": {
+          "expected": 2.192737116037764,
+          "p_at_least": 0.8077546788111479,
+          "p_two_sided": 1.0
+        },
+        "closest level": {
+          "expected": 2.0,
+          "p_at_least": 0.6928000000000001,
+          "p_two_sided": 1.0
+        },
+        "uniform": {
+          "expected": 1.25,
+          "p_at_least": 0.37037037037037035,
+          "p_two_sided": 0.5925925925925927
+        }
+      },
+      "calibration": [
+        {
+          "bucket": "0-20%",
+          "n": 5,
+          "won": 2.0,
+          "stated": 0.138,
+          "fair": 0.2660072751933796,
+          "realised": 0.4
+        },
+        {
+          "bucket": "20-40%",
+          "n": 4,
+          "won": 0.0,
+          "stated": 0.23249999999999998,
+          "fair": 0.11930662699883464,
+          "realised": 0.0
+        },
+        {
+          "bucket": "40-60%",
+          "n": 1,
+          "won": 1.0,
+          "stated": 0.5,
+          "fair": 0.7824759701903332,
+          "realised": 1.0
+        },
+        {
+          "bucket": "60-80%",
+          "n": 3,
+          "won": 1.0,
+          "stated": 0.6266666666666666,
+          "fair": 0.47008704861581024,
+          "realised": 0.3333333333333333
+        }
+      ],
+      "fair_log_space_brier": 0.5082189672331497,
+      "verdict_days": [
+        4,
+        13,
+        35,
+        94
+      ]
+    },
+    "rows": [
+      {
+        "as_of": "2026-03-03",
+        "rule": "first_confirmed",
+        "run_id": "BTCUSD-BT-2026-03-03",
+        "arm": null,
+        "source": "reconstructed",
+        "status": "VERDICT",
+        "day": 94,
+        "spot": 68293.65,
+        "ids": [
+          "A",
+          "B",
+          "C"
+        ],
+        "bias": [
+          "BEARISH",
+          "BULLISH",
+          "BEARISH"
+        ],
+        "conf": [
+          60074.2,
+          97860.6,
+          49121.24
+        ],
+        "inval": [
+          126198.07,
+          60074.2,
+          126198.07
+        ],
+        "p_stated": [
+          50.0,
+          30.0,
+          20.0
+        ],
+        "p": [
+          0.5,
+          0.3,
+          0.2
+        ],
+        "p_win": [
+          0.625,
+          0.37499999999999994,
+          0.0
+        ],
+        "mass_cannot_win": 0.19999999999999996,
+        "lead": 0,
+        "closest": [
+          0
+        ],
+        "fair": [
+          0.7824759701903332,
+          0.21752402980966679,
+          0.0
+        ],
+        "fair_log": [
+          0.7372010170687836,
+          0.2627989829312165,
+          0.0
+        ],
+        "uniform": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "outcome": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "clim": [
+          0.4,
+          0.3,
+          0.3
+        ]
+      },
+      {
+        "as_of": "2026-04-01",
+        "rule": "first_confirmed",
+        "run_id": "BTCUSD-BT-2026-04-01",
+        "arm": null,
+        "source": "reconstructed",
+        "status": "VERDICT",
+        "day": 13,
+        "spot": 68078.55,
+        "ids": [
+          "A",
+          "B",
+          "C"
+        ],
+        "bias": [
+          "BEARISH",
+          "BEARISH",
+          "BULLISH"
+        ],
+        "conf": [
+          65532.57,
+          57681.34,
+          75988.4
+        ],
+        "inval": [
+          75988.4,
+          126198.07,
+          60074.2
+        ],
+        "p_stated": [
+          64.0,
+          21.0,
+          15.0
+        ],
+        "p": [
+          0.64,
+          0.21,
+          0.15
+        ],
+        "p_win": [
+          0.810126582278481,
+          0.0,
+          0.18987341772151897
+        ],
+        "mass_cannot_win": 0.20999999999999996,
+        "lead": 0,
+        "closest": [
+          0
+        ],
+        "fair": [
+          0.7565013968283719,
+          0.0,
+          0.2434986031716281
+        ],
+        "fair_log": [
+          0.7425249444671995,
+          0.0,
+          0.2574750555328005
+        ],
+        "uniform": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "outcome": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "clim": [
+          0.6,
+          0.2,
+          0.2
+        ]
+      },
+      {
+        "as_of": "2026-05-01",
+        "rule": "first_confirmed",
+        "run_id": "BTCUSD-BT-2026-05-01",
+        "arm": null,
+        "source": "reconstructed",
+        "status": "VERDICT",
+        "day": 35,
+        "spot": 78179.0,
+        "ids": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "bias": [
+          "BEARISH",
+          "BULLISH",
+          "BEARISH",
+          "NEUTRAL"
+        ],
+        "conf": [
+          60074.2,
+          100910.0,
+          49121.24,
+          126198.07
+        ],
+        "inval": [
+          126198.07,
+          60074.2,
+          126198.07,
+          60074.2
+        ],
+        "p_stated": [
+          62.0,
+          17.0,
+          16.0,
+          5.0
+        ],
+        "p": [
+          0.62,
+          0.17,
+          0.16,
+          0.05
+        ],
+        "p_win": [
+          0.7848101265822784,
+          0.21518987341772153,
+          0.0,
+          0.0
+        ],
+        "mass_cannot_win": 0.20999999999999996,
+        "lead": 0,
+        "closest": [
+          0
+        ],
+        "fair": [
+          0.5566439251832951,
+          0.44335607481670497,
+          0.0,
+          0.0
+        ],
+        "fair_log": [
+          0.49210193202506325,
+          0.5078980679749368,
+          0.0,
+          0.0
+        ],
+        "uniform": [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        "outcome": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "clim": [
+          0.4,
+          0.19999999999999998,
+          0.19999999999999998,
+          0.19999999999999998
+        ]
+      },
+      {
+        "as_of": "2026-06-01",
+        "rule": "first_confirmed",
+        "run_id": "BTCUSD-BT-2026-06-01",
+        "arm": null,
+        "source": "reconstructed",
+        "status": "VERDICT",
+        "day": 4,
+        "spot": 71319.77,
+        "ids": [
+          "A",
+          "B",
+          "C"
+        ],
+        "bias": [
+          "BULLISH",
+          "NEUTRAL",
+          "BEARISH"
+        ],
+        "conf": [
+          78100.56,
+          100000.0,
+          59108.92
+        ],
+        "inval": [
+          70599.51,
+          49121.24,
+          97860.6
+        ],
+        "p_stated": [
+          62.0,
+          22.0,
+          16.0
+        ],
+        "p": [
+          0.62,
+          0.22,
+          0.16
+        ],
+        "p_win": [
+          0.62,
+          0.22,
+          0.16
+        ],
+        "mass_cannot_win": 0.0,
+        "lead": 0,
+        "closest": [
+          0
+        ],
+        "fair": [
+          0.09711582383576375,
+          0.25970247818567177,
+          0.6431816979785647
+        ],
+        "fair_log": [
+          0.10150315796331572,
+          0.31027988795790407,
+          0.5882169540787802
+        ],
+        "uniform": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "outcome": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "clim": [
+          0.6,
+          0.2,
+          0.2
+        ]
+      }
+    ]
+  },
+  "shared_credit": {
+    "summary": {
+      "runs": 4,
+      "dates": 4,
+      "scored_runs": 4,
+      "scored_dates": 4,
+      "status": {
+        "VERDICT": 4,
+        "TIE": 0,
+        "NO_VERDICT": 0,
+        "PENDING": 0,
+        "UNSCOREABLE": 0
+      },
+      "mean": {
+        "model, as stated": {
+          "brier": 0.724,
+          "log": 1.225221107534284
+        },
+        "model, can-win only": {
+          "brier": 0.724,
+          "log": 1.225221107534284
+        },
+        "fair game": {
+          "brier": 0.5184186172120969,
+          "log": 0.8970179270259708
+        },
+        "closest level": {
+          "brier": 0.775,
+          "log": 1.2628643221541276
+        },
+        "uniform": {
+          "brier": 0.6875,
+          "log": 1.170532806781055
+        }
+      },
+      "mass_cannot_win": 0.0,
+      "tests": {
+        "model, as stated|fair game|brier": {
+          "mean_diff": 0.205581382787903,
+          "dates": 4,
+          "dates_better": 2,
+          "dates_worse": 2,
+          "p_sign_test": 0.6875,
+          "p_better": 0.75,
+          "p_worse": 0.3125
+        },
+        "model, as stated|fair game|log": {
+          "mean_diff": 0.3282031805083133,
+          "dates": 4,
+          "dates_better": 2,
+          "dates_worse": 2,
+          "p_sign_test": 0.6875,
+          "p_better": 0.75,
+          "p_worse": 0.3125
+        },
+        "model, as stated|closest level|brier": {
+          "mean_diff": -0.05100000000000007,
+          "dates": 4,
+          "dates_better": 2,
+          "dates_worse": 2,
+          "p_sign_test": 0.6875,
+          "p_better": 0.3125,
+          "p_worse": 0.75
+        },
+        "model, as stated|closest level|log": {
+          "mean_diff": -0.03764321461984349,
+          "dates": 4,
+          "dates_better": 2,
+          "dates_worse": 2,
+          "p_sign_test": 0.6875,
+          "p_better": 0.5,
+          "p_worse": 0.625
+        },
+        "model, as stated|uniform|brier": {
+          "mean_diff": 0.036499999999999894,
+          "dates": 4,
+          "dates_better": 2,
+          "dates_worse": 2,
+          "p_sign_test": 0.6875,
+          "p_better": 0.5625,
+          "p_worse": 0.5
+        },
+        "model, as stated|uniform|log": {
+          "mean_diff": 0.05468830075322917,
+          "dates": 4,
+          "dates_better": 2,
+          "dates_worse": 2,
+          "p_sign_test": 0.6875,
+          "p_better": 0.5625,
+          "p_worse": 0.5
+        },
+        "model, can-win only|fair game|brier": {
+          "mean_diff": 0.205581382787903,
+          "dates": 4,
+          "dates_better": 2,
+          "dates_worse": 2,
+          "p_sign_test": 0.6875,
+          "p_better": 0.75,
+          "p_worse": 0.3125
+        },
+        "model, can-win only|fair game|log": {
+          "mean_diff": 0.3282031805083133,
+          "dates": 4,
+          "dates_better": 2,
+          "dates_worse": 2,
+          "p_sign_test": 0.6875,
+          "p_better": 0.75,
+          "p_worse": 0.3125
+        },
+        "model, can-win only|closest level|brier": {
+          "mean_diff": -0.05100000000000007,
+          "dates": 4,
+          "dates_better": 2,
+          "dates_worse": 2,
+          "p_sign_test": 0.6875,
+          "p_better": 0.3125,
+          "p_worse": 0.75
+        },
+        "model, can-win only|closest level|log": {
+          "mean_diff": -0.03764321461984349,
+          "dates": 4,
+          "dates_better": 2,
+          "dates_worse": 2,
+          "p_sign_test": 0.6875,
+          "p_better": 0.5,
+          "p_worse": 0.625
+        },
+        "model, can-win only|uniform|brier": {
+          "mean_diff": 0.036499999999999894,
+          "dates": 4,
+          "dates_better": 2,
+          "dates_worse": 2,
+          "p_sign_test": 0.6875,
+          "p_better": 0.5625,
+          "p_worse": 0.5
+        },
+        "model, can-win only|uniform|log": {
+          "mean_diff": 0.05468830075322917,
+          "dates": 4,
+          "dates_better": 2,
+          "dates_worse": 2,
+          "p_sign_test": 0.6875,
+          "p_better": 0.5625,
+          "p_worse": 0.5
+        }
+      },
+      "lead": {
+        "hits": 2.0,
+        "n": 4,
+        "k": 2,
+        "model, as stated": {
+          "expected": 2.38,
+          "p_at_least": 0.8169919999999999,
+          "p_two_sided": 1.0
+        },
+        "model, can-win only": {
+          "expected": 2.38,
+          "p_at_least": 0.8169919999999999,
+          "p_two_sided": 1.0
+        },
+        "fair game": {
+          "expected": 1.2617004433164971,
+          "p_at_least": 0.37838918186839504,
+          "p_two_sided": 0.5767593541688558
+        },
+        "closest level": {
+          "expected": 2.0,
+          "p_at_least": 0.6928000000000001,
+          "p_two_sided": 1.0
+        },
+        "uniform": {
+          "expected": 1.25,
+          "p_at_least": 0.37037037037037035,
+          "p_two_sided": 0.5925925925925927
+        }
+      },
+      "calibration": [
+        {
+          "bucket": "0-20%",
+          "n": 5,
+          "won": 2.0,
+          "stated": 0.138,
+          "fair": 0.29542203767013975,
+          "realised": 0.4
+        },
+        {
+          "bucket": "20-40%",
+          "n": 4,
+          "won": 0.0,
+          "stated": 0.23249999999999998,
+          "fair": 0.3152973420832011,
+          "realised": 0.0
+        },
+        {
+          "bucket": "40-60%",
+          "n": 1,
+          "won": 1.0,
+          "stated": 0.5,
+          "fair": 0.48011587669872313,
+          "realised": 1.0
+        },
+        {
+          "bucket": "60-80%",
+          "n": 3,
+          "won": 1.0,
+          "stated": 0.6266666666666666,
+          "fair": 0.2605281888725913,
+          "realised": 0.3333333333333333
+        }
+      ],
+      "fair_log_space_brier": 0.5342993929792752,
+      "verdict_days": [
+        4,
+        13,
+        35,
+        94
+      ]
+    },
+    "rows": [
+      {
+        "as_of": "2026-03-03",
+        "rule": "shared_credit",
+        "run_id": "BTCUSD-BT-2026-03-03",
+        "arm": null,
+        "source": "reconstructed",
+        "status": "VERDICT",
+        "day": 94,
+        "spot": 68293.65,
+        "ids": [
+          "A",
+          "B",
+          "C"
+        ],
+        "bias": [
+          "BEARISH",
+          "BULLISH",
+          "BEARISH"
+        ],
+        "conf": [
+          60074.2,
+          97860.6,
+          49121.24
+        ],
+        "inval": [
+          126198.07,
+          60074.2,
+          126198.07
+        ],
+        "p_stated": [
+          50.0,
+          30.0,
+          20.0
+        ],
+        "p": [
+          0.5,
+          0.3,
+          0.2
+        ],
+        "p_win": [
+          0.5,
+          0.3,
+          0.2
+        ],
+        "mass_cannot_win": 0.0,
+        "lead": 0,
+        "closest": [
+          0
+        ],
+        "fair": [
+          0.48011587669872313,
+          0.15758506115988388,
+          0.3622990621413929
+        ],
+        "fair_log": [
+          0.4804473091507657,
+          0.20597548958069561,
+          0.3135772012685388
+        ],
+        "uniform": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "outcome": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "clim": [
+          0.4,
+          0.3,
+          0.3
+        ]
+      },
+      {
+        "as_of": "2026-04-01",
+        "rule": "shared_credit",
+        "run_id": "BTCUSD-BT-2026-04-01",
+        "arm": null,
+        "source": "reconstructed",
+        "status": "VERDICT",
+        "day": 13,
+        "spot": 68078.55,
+        "ids": [
+          "A",
+          "B",
+          "C"
+        ],
+        "bias": [
+          "BEARISH",
+          "BEARISH",
+          "BULLISH"
+        ],
+        "conf": [
+          65532.57,
+          57681.34,
+          75988.4
+        ],
+        "inval": [
+          75988.4,
+          126198.07,
+          60074.2
+        ],
+        "p_stated": [
+          64.0,
+          21.0,
+          15.0
+        ],
+        "p": [
+          0.64,
+          0.21,
+          0.15
+        ],
+        "p_win": [
+          0.64,
+          0.21,
+          0.15
+        ],
+        "mass_cannot_win": 0.0,
+        "lead": 0,
+        "closest": [
+          0
+        ],
+        "fair": [
+          0.3552394113100988,
+          0.3924361117475255,
+          0.25232447694237575
+        ],
+        "fair_log": [
+          0.3537307062383349,
+          0.36448636257587685,
+          0.28178293118578823
+        ],
+        "uniform": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "outcome": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "clim": [
+          0.6,
+          0.2,
+          0.2
+        ]
+      },
+      {
+        "as_of": "2026-05-01",
+        "rule": "shared_credit",
+        "run_id": "BTCUSD-BT-2026-05-01",
+        "arm": null,
+        "source": "reconstructed",
+        "status": "VERDICT",
+        "day": 35,
+        "spot": 78179.0,
+        "ids": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "bias": [
+          "BEARISH",
+          "BULLISH",
+          "BEARISH",
+          "NEUTRAL"
+        ],
+        "conf": [
+          60074.2,
+          100910.0,
+          49121.24,
+          126198.07
+        ],
+        "inval": [
+          126198.07,
+          60074.2,
+          126198.07,
+          60074.2
+        ],
+        "p_stated": [
+          62.0,
+          17.0,
+          16.0,
+          5.0
+        ],
+        "p": [
+          0.62,
+          0.17,
+          0.16,
+          0.05
+        ],
+        "p_win": [
+          0.62,
+          0.17,
+          0.16,
+          0.05
+        ],
+        "mass_cannot_win": 0.0,
+        "lead": 0,
+        "closest": [
+          0
+        ],
+        "fair": [
+          0.37840676461740885,
+          0.19743465269102978,
+          0.2872579445407696,
+          0.13690063815079184
+        ],
+        "fair_log": [
+          0.3549858075232761,
+          0.23388709271047195,
+          0.23368504596488165,
+          0.17744205380137032
+        ],
+        "uniform": [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        "outcome": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "clim": [
+          0.4,
+          0.19999999999999998,
+          0.19999999999999998,
+          0.19999999999999998
+        ]
+      },
+      {
+        "as_of": "2026-06-01",
+        "rule": "shared_credit",
+        "run_id": "BTCUSD-BT-2026-06-01",
+        "arm": null,
+        "source": "reconstructed",
+        "status": "VERDICT",
+        "day": 4,
+        "spot": 71319.77,
+        "ids": [
+          "A",
+          "B",
+          "C"
+        ],
+        "bias": [
+          "BULLISH",
+          "NEUTRAL",
+          "BEARISH"
+        ],
+        "conf": [
+          78100.56,
+          100000.0,
+          59108.92
+        ],
+        "inval": [
+          70599.51,
+          49121.24,
+          97860.6
+        ],
+        "p_stated": [
+          62.0,
+          22.0,
+          16.0
+        ],
+        "p": [
+          0.62,
+          0.22,
+          0.16
+        ],
+        "p_win": [
+          0.62,
+          0.22,
+          0.16
+        ],
+        "mass_cannot_win": 0.0,
+        "lead": 0,
+        "closest": [
+          0
+        ],
+        "fair": [
+          0.04793839069026638,
+          0.348869133284002,
+          0.6031924760257319
+        ],
+        "fair_log": [
+          0.04963428428838458,
+          0.4179911255328106,
+          0.5323745901788048
+        ],
+        "uniform": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "outcome": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "clim": [
+          0.6,
+          0.2,
+          0.2
+        ]
+      }
+    ]
+  },
+  "legacy_oracle_brier": 0.0
+}

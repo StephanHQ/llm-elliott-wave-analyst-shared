@@ -1,0 +1,4131 @@
+{
+ "made_with": {
+  "worktree": "/Volumes/ATM_project/claude-scratch/elliott-public-repo/wt/integration",
+  "commit": "1a1972c784813e2270bfbbd8ef27d1d1d6def312",
+  "tracked_files_changed": false,
+  "snapshot": "/Volumes/ATM_project/claude-scratch/elliott-public-repo/data_snapshot",
+  "snapshot_as_of_utc": "2026-12-17T11:14:11+00:00",
+  "snapshot_sha256": {
+   "BTCUSD": "afadb3dd38ee70dd46c0531cd75be85896ba9292e2b0bcb82c7390c7579beb89",
+   "SPXUSD": "747c93f02c6c486c35c65e8aae31cade81d31b2a9881a3d37480b533100e375a",
+   "XAUUSD": "9c28e5c6094bf14fa2bdc36526522c0a41cc4026cc6e61a9143cbf6899d54c94"
+  },
+  "draws": 100000,
+  "seed": 20261218
+ },
+ "live": {
+  "label": "as built: entry levels, break level",
+  "pullback_entry": "entry_levels",
+  "breakout_trigger": "break_level",
+  "accounting": {
+   "rows": 58,
+   "issued": 58,
+   "not_issued": 0,
+   "filled": 30,
+   "repeat": 5,
+   "expired": 19,
+   "invalid_geometry": 3,
+   "invalidated": 1
+  },
+  "groups": {
+   "all_issued": {
+    "rows": 58,
+    "trades": 30,
+    "open": 0,
+    "won": 15,
+    "win_rate_pct": 50.0,
+    "total_gross_r": 26.91,
+    "total_net_r": 25.03,
+    "costs_r": 1.88,
+    "mean_net_r": 0.83,
+    "median_net_r": -0.23,
+    "profit_factor": 2.72,
+    "avg_win_r": 2.64,
+    "avg_loss_r": -0.97,
+    "largest_win_r": 18.38,
+    "largest_loss_r": -1.29,
+    "total_net_without_largest_r": 6.65,
+    "median_hold_hours": 29.0
+   },
+   "pass_checks": {
+    "rows": 42,
+    "trades": 22,
+    "open": 0,
+    "won": 9,
+    "win_rate_pct": 40.9,
+    "total_gross_r": 23.79,
+    "total_net_r": 22.08,
+    "costs_r": 1.71,
+    "mean_net_r": 1.0,
+    "median_net_r": -0.71,
+    "profit_factor": 2.74,
+    "avg_win_r": 3.86,
+    "avg_loss_r": -0.98,
+    "largest_win_r": 18.38,
+    "largest_loss_r": -1.29,
+    "total_net_without_largest_r": 3.7,
+    "median_hold_hours": 33.5
+   },
+   "fail_checks_shadow": {
+    "rows": 16,
+    "trades": 8,
+    "open": 0,
+    "won": 6,
+    "win_rate_pct": 75.0,
+    "total_gross_r": 3.12,
+    "total_net_r": 2.95,
+    "costs_r": 0.17,
+    "mean_net_r": 0.37,
+    "median_net_r": 0.44,
+    "profit_factor": 2.58,
+    "avg_win_r": 0.8,
+    "avg_loss_r": -0.94,
+    "largest_win_r": 1.88,
+    "largest_loss_r": -1.05,
+    "total_net_without_largest_r": 1.07,
+    "median_hold_hours": 19.5
+   },
+   "market_BTCUSD": {
+    "rows": 27,
+    "trades": 15,
+    "open": 0,
+    "won": 6,
+    "win_rate_pct": 40.0,
+    "total_gross_r": 18.47,
+    "total_net_r": 16.7,
+    "costs_r": 1.77,
+    "mean_net_r": 1.11,
+    "median_net_r": -1.04,
+    "profit_factor": 2.75,
+    "avg_win_r": 4.37,
+    "avg_loss_r": -1.06,
+    "largest_win_r": 18.38,
+    "largest_loss_r": -1.29,
+    "total_net_without_largest_r": -1.68,
+    "median_hold_hours": 29.0
+   },
+   "market_BTCUSD_pass_checks": {
+    "rows": 24,
+    "trades": 12,
+    "open": 0,
+    "won": 4,
+    "win_rate_pct": 33.3,
+    "total_gross_r": 18.22,
+    "total_net_r": 16.59,
+    "costs_r": 1.63,
+    "mean_net_r": 1.38,
+    "median_net_r": -1.04,
+    "profit_factor": 2.96,
+    "avg_win_r": 6.27,
+    "avg_loss_r": -1.06,
+    "largest_win_r": 18.38,
+    "largest_loss_r": -1.29,
+    "total_net_without_largest_r": -1.79,
+    "median_hold_hours": 29.0
+   },
+   "market_SPXUSD": {
+    "rows": 16,
+    "trades": 8,
+    "open": 0,
+    "won": 2,
+    "win_rate_pct": 25.0,
+    "total_gross_r": 0.08,
+    "total_net_r": -0.01,
+    "costs_r": 0.09,
+    "mean_net_r": -0.0,
+    "median_net_r": -0.77,
+    "profit_factor": 1.0,
+    "avg_win_r": 2.51,
+    "avg_loss_r": -0.84,
+    "largest_win_r": 3.15,
+    "largest_loss_r": -1.02,
+    "total_net_without_largest_r": -3.16,
+    "median_hold_hours": 72.0
+   },
+   "market_SPXUSD_pass_checks": {
+    "rows": 11,
+    "trades": 6,
+    "open": 0,
+    "won": 1,
+    "win_rate_pct": 16.7,
+    "total_gross_r": -1.0,
+    "total_net_r": -1.07,
+    "costs_r": 0.07,
+    "mean_net_r": -0.18,
+    "median_net_r": -0.78,
+    "profit_factor": 0.75,
+    "avg_win_r": 3.15,
+    "avg_loss_r": -0.84,
+    "largest_win_r": 3.15,
+    "largest_loss_r": -1.02,
+    "total_net_without_largest_r": -4.22,
+    "median_hold_hours": 96.0
+   },
+   "market_XAUUSD": {
+    "rows": 15,
+    "trades": 7,
+    "open": 0,
+    "won": 7,
+    "win_rate_pct": 100.0,
+    "total_gross_r": 8.36,
+    "total_net_r": 8.34,
+    "costs_r": 0.02,
+    "mean_net_r": 1.19,
+    "median_net_r": 1.01,
+    "profit_factor": null,
+    "avg_win_r": 1.19,
+    "avg_loss_r": null,
+    "largest_win_r": 2.14,
+    "largest_loss_r": 0.16,
+    "total_net_without_largest_r": 6.2,
+    "median_hold_hours": 25.0
+   },
+   "market_XAUUSD_pass_checks": {
+    "rows": 7,
+    "trades": 4,
+    "open": 0,
+    "won": 4,
+    "win_rate_pct": 100.0,
+    "total_gross_r": 6.57,
+    "total_net_r": 6.56,
+    "costs_r": 0.01,
+    "mean_net_r": 1.64,
+    "median_net_r": 1.78,
+    "profit_factor": null,
+    "avg_win_r": 1.64,
+    "avg_loss_r": null,
+    "largest_win_r": 2.14,
+    "largest_loss_r": 0.85,
+    "total_net_without_largest_r": 4.42,
+    "median_hold_hours": 195.0
+   },
+   "horizon_intraday": {
+    "rows": 21,
+    "trades": 11,
+    "open": 0,
+    "won": 7,
+    "win_rate_pct": 63.6,
+    "total_gross_r": 3.51,
+    "total_net_r": 2.41,
+    "costs_r": 1.1,
+    "mean_net_r": 0.22,
+    "median_net_r": 0.27,
+    "profit_factor": 1.57,
+    "avg_win_r": 0.95,
+    "avg_loss_r": -1.06,
+    "largest_win_r": 1.88,
+    "largest_loss_r": -1.29,
+    "total_net_without_largest_r": 0.53,
+    "median_hold_hours": 14.0
+   },
+   "horizon_swing": {
+    "rows": 37,
+    "trades": 19,
+    "open": 0,
+    "won": 8,
+    "win_rate_pct": 42.1,
+    "total_gross_r": 23.4,
+    "total_net_r": 22.62,
+    "costs_r": 0.78,
+    "mean_net_r": 1.19,
+    "median_net_r": -0.73,
+    "profit_factor": 3.19,
+    "avg_win_r": 4.12,
+    "avg_loss_r": -0.94,
+    "largest_win_r": 18.38,
+    "largest_loss_r": -1.08,
+    "total_net_without_largest_r": 4.24,
+    "median_hold_hours": 72.0
+   },
+   "entry_breakout": {
+    "rows": 4,
+    "trades": 2,
+    "open": 0,
+    "won": 1,
+    "win_rate_pct": 50.0,
+    "total_gross_r": -0.07,
+    "total_net_r": -0.15,
+    "costs_r": 0.08,
+    "mean_net_r": -0.08,
+    "median_net_r": -0.08,
+    "profit_factor": 0.86,
+    "avg_win_r": 0.89,
+    "avg_loss_r": -1.04,
+    "largest_win_r": 0.89,
+    "largest_loss_r": -1.04,
+    "total_net_without_largest_r": -1.04,
+    "median_hold_hours": 47.5
+   },
+   "entry_market": {
+    "rows": 3,
+    "trades": 3,
+    "open": 0,
+    "won": 3,
+    "win_rate_pct": 100.0,
+    "total_gross_r": 6.54,
+    "total_net_r": 6.26,
+    "costs_r": 0.28,
+    "mean_net_r": 2.09,
+    "median_net_r": 1.88,
+    "profit_factor": null,
+    "avg_win_r": 2.09,
+    "avg_loss_r": null,
+    "largest_win_r": 3.15,
+    "largest_loss_r": 1.23,
+    "total_net_without_largest_r": 3.11,
+    "median_hold_hours": 72.0
+   },
+   "entry_pullback": {
+    "rows": 51,
+    "trades": 25,
+    "open": 0,
+    "won": 11,
+    "win_rate_pct": 44.0,
+    "total_gross_r": 20.44,
+    "total_net_r": 18.92,
+    "costs_r": 1.52,
+    "mean_net_r": 0.76,
+    "median_net_r": -0.7,
+    "profit_factor": 2.4,
+    "avg_win_r": 2.95,
+    "avg_loss_r": -0.97,
+    "largest_win_r": 18.38,
+    "largest_loss_r": -1.29,
+    "total_net_without_largest_r": 0.54,
+    "median_hold_hours": 25.0
+   }
+  },
+  "coin_flip": {
+   "all_issued": {
+    "signals": 58,
+    "market_days": 31,
+    "trades": 30,
+    "real_total_r": 25.03,
+    "all_twins_total_r": -18.85,
+    "per_signal": {
+     "coins": 40,
+     "mean_r": 3.09,
+     "p5_r": -15.19,
+     "p95_r": 21.37,
+     "share_at_or_above_real": 0.015433
+    },
+    "per_day": {
+     "coins": 29,
+     "mean_r": 3.09,
+     "p5_r": -17.03,
+     "p95_r": 23.21,
+     "share_at_or_above_real": 0.029884
+    }
+   },
+   "all_issued_without_largest": {
+    "signals": 57,
+    "market_days": 31,
+    "trades": 29,
+    "real_total_r": 6.65,
+    "all_twins_total_r": -17.54,
+    "per_signal": {
+     "coins": 39,
+     "mean_r": -5.445,
+     "p5_r": -16.17,
+     "p95_r": 5.28,
+     "share_at_or_above_real": 0.030866
+    },
+    "per_day": {
+     "coins": 29,
+     "mean_r": -5.445,
+     "p5_r": -17.05,
+     "p95_r": 6.16,
+     "share_at_or_above_real": 0.042748
+    },
+    "left_out": {
+     "ref": "BTCUSD-20260818T0834/BTCUSD_SWING_LONG_20260818_A",
+     "r_net": 18.38
+    }
+   },
+   "pass_checks": {
+    "signals": 42,
+    "market_days": 26,
+    "trades": 22,
+    "real_total_r": 22.08,
+    "all_twins_total_r": -13.12,
+    "per_signal": {
+     "coins": 28,
+     "mean_r": 4.48,
+     "p5_r": -13.25,
+     "p95_r": 22.21,
+     "share_at_or_above_real": 0.052039
+    },
+    "per_day": {
+     "coins": 21,
+     "mean_r": 4.48,
+     "p5_r": -14.49,
+     "p95_r": 23.45,
+     "share_at_or_above_real": 0.07353
+    }
+   },
+   "pass_checks_without_largest": {
+    "signals": 41,
+    "market_days": 26,
+    "trades": 21,
+    "real_total_r": 3.7,
+    "all_twins_total_r": -11.81,
+    "per_signal": {
+     "coins": 27,
+     "mean_r": -4.055,
+     "p5_r": -14.05,
+     "p95_r": 5.94,
+     "share_at_or_above_real": 0.104077
+    },
+    "per_day": {
+     "coins": 21,
+     "mean_r": -4.055,
+     "p5_r": -14.23,
+     "p95_r": 6.12,
+     "share_at_or_above_real": 0.108785
+    },
+    "left_out": {
+     "ref": "BTCUSD-20260818T0834/BTCUSD_SWING_LONG_20260818_A",
+     "r_net": 18.38
+    }
+   },
+   "market_BTCUSD": {
+    "signals": 27,
+    "market_days": 13,
+    "trades": 15,
+    "real_total_r": 16.7,
+    "all_twins_total_r": -5.56,
+    "per_signal": {
+     "coins": 17,
+     "mean_r": 5.57,
+     "p5_r": -10.77,
+     "p95_r": 21.91,
+     "share_at_or_above_real": 0.200554
+    },
+    "per_day": {
+     "coins": 11,
+     "mean_r": 5.57,
+     "p5_r": -11.72,
+     "p95_r": 22.86,
+     "share_at_or_above_real": 0.248535
+    }
+   },
+   "market_SPXUSD": {
+    "signals": 16,
+    "market_days": 9,
+    "trades": 8,
+    "real_total_r": -0.01,
+    "all_twins_total_r": -5.79,
+    "per_signal": {
+     "coins": 11,
+     "mean_r": -2.9,
+     "p5_r": -7.64,
+     "p95_r": 1.84,
+     "share_at_or_above_real": 0.175293
+    },
+    "per_day": {
+     "coins": 9,
+     "mean_r": -2.9,
+     "p5_r": -8.24,
+     "p95_r": 2.44,
+     "share_at_or_above_real": 0.332031
+    }
+   },
+   "market_XAUUSD": {
+    "signals": 15,
+    "market_days": 9,
+    "trades": 7,
+    "real_total_r": 8.34,
+    "all_twins_total_r": -7.5,
+    "per_signal": {
+     "coins": 12,
+     "mean_r": 0.42,
+     "p5_r": -4.9,
+     "p95_r": 5.74,
+     "share_at_or_above_real": 0.003662
+    },
+    "per_day": {
+     "coins": 9,
+     "mean_r": 0.42,
+     "p5_r": -5.37,
+     "p95_r": 6.21,
+     "share_at_or_above_real": 0.001953
+    }
+   }
+  },
+  "curve_all_issued": {
+   "trades": 30,
+   "final_r": 25.03,
+   "max_drawdown_r": 3.33,
+   "drawdown_from": "2026-09-09T05:00:00+00:00",
+   "drawdown_to": "2026-09-21T17:30:00+00:00",
+   "longest_losing_streak": {
+    "trades": 4,
+    "r": -3.33,
+    "from": "2026-09-15T14:00:00+00:00",
+    "to": "2026-09-21T17:30:00+00:00"
+   },
+   "by_exit_month": {
+    "2026-08": {
+     "trades": 7,
+     "net_r": 17.85
+    },
+    "2026-09": {
+     "trades": 10,
+     "net_r": 3.66
+    },
+    "2026-10": {
+     "trades": 8,
+     "net_r": -0.85
+    },
+    "2026-11": {
+     "trades": 3,
+     "net_r": 4.44
+    },
+    "2026-12": {
+     "trades": 2,
+     "net_r": -0.07
+    }
+   },
+   "points": [
+    {
+     "exit_utc": "2026-08-19T01:00:00+00:00",
+     "ref": "BTCUSD-20260818T1053/BTCUSD_INTRADAY_LONG_20260818_A",
+     "r_net": 1.23,
+     "total_r": 1.23
+    },
+    {
+     "exit_utc": "2026-08-19T16:00:00+00:00",
+     "ref": "BTCUSD-20260817T1817/BTCUSD_SWING_LONG_20260817_A",
+     "r_net": 0.9,
+     "total_r": 2.13
+    },
+    {
+     "exit_utc": "2026-08-19T16:00:00+00:00",
+     "ref": "BTCUSD-20260818T0834/BTCUSD_SWING_LONG_20260818_A",
+     "r_net": 18.38,
+     "total_r": 20.51
+    },
+    {
+     "exit_utc": "2026-08-23T05:00:00+00:00",
+     "ref": "BTCUSD-20260822T1509/BTCUSD_INTRADAY_LONG_20260822_A",
+     "r_net": -1.29,
+     "total_r": 19.22
+    },
+    {
+     "exit_utc": "2026-08-25T12:00:00+00:00",
+     "ref": "BTCUSD-20260822T1509/BTCUSD_SWING_LONG_20260822_A",
+     "r_net": 0.89,
+     "total_r": 20.11
+    },
+    {
+     "exit_utc": "2026-08-27T08:00:00+00:00",
+     "ref": "BTCUSD-20260827T0348/BTCUSD_INTRADAY_SHORT_20260827_A",
+     "r_net": -1.21,
+     "total_r": 18.9
+    },
+    {
+     "exit_utc": "2026-08-28T01:00:00+00:00",
+     "ref": "BTCUSD-20260826T2211/BTCUSD_INTRADAY_SHORT_20260827_A",
+     "r_net": -1.05,
+     "total_r": 17.85
+    },
+    {
+     "exit_utc": "2026-09-02T08:00:00+00:00",
+     "ref": "XAUUSD-20260827T0803/XAUUSD_swing_SHORT_20260827_A",
+     "r_net": 2.07,
+     "total_r": 19.92
+    },
+    {
+     "exit_utc": "2026-09-09T05:00:00+00:00",
+     "ref": "XAUUSD-20260907T0710/XAUUSD_intraday_SHORT_20260907_A",
+     "r_net": 1.5,
+     "total_r": 21.42
+    },
+    {
+     "exit_utc": "2026-09-15T14:00:00+00:00",
+     "ref": "BTCUSD-20260914T0530/BTCUSD_SWING_LONG_20260914_A",
+     "r_net": -1.04,
+     "total_r": 20.38
+    },
+    {
+     "exit_utc": "2026-09-21T13:30:00+00:00",
+     "ref": "SPXUSD-20260914T0544/SPXUSD_swing_SHORT_20260914_A",
+     "r_net": -0.82,
+     "total_r": 19.56
+    },
+    {
+     "exit_utc": "2026-09-21T17:30:00+00:00",
+     "ref": "SPXUSD-20260907T0658/SPXUSD_swing_SHORT_20260907_A",
+     "r_net": -0.63,
+     "total_r": 18.93
+    },
+    {
+     "exit_utc": "2026-09-21T17:30:00+00:00",
+     "ref": "SPXUSD-20260921T0442/SPXUSD_swing_SHORT_20260921_A",
+     "r_net": -0.84,
+     "total_r": 18.09
+    },
+    {
+     "exit_utc": "2026-09-21T23:00:00+00:00",
+     "ref": "XAUUSD-20260921T0456/XAUUSD_intraday_SHORT_20260921_A",
+     "r_net": 0.16,
+     "total_r": 18.25
+    },
+    {
+     "exit_utc": "2026-09-29T06:00:00+00:00",
+     "ref": "BTCUSD-20260928T0430/BTCUSD_INTRADAY_SHORT_20260928_A2",
+     "r_net": 0.27,
+     "total_r": 18.52
+    },
+    {
+     "exit_utc": "2026-09-29T13:00:00+00:00",
+     "ref": "XAUUSD-20260907T0710/XAUUSD_swing_SHORT_20260907_A",
+     "r_net": 2.14,
+     "total_r": 20.66
+    },
+    {
+     "exit_utc": "2026-09-29T18:00:00+00:00",
+     "ref": "XAUUSD-20260914T0553/XAUUSD_swing_SHORT_20260914_A",
+     "r_net": 0.85,
+     "total_r": 21.51
+    },
+    {
+     "exit_utc": "2026-10-05T18:30:00+00:00",
+     "ref": "SPXUSD-20260928T0444/SPXUSD_swing_SHORT_20260928_A",
+     "r_net": -1.0,
+     "total_r": 20.51
+    },
+    {
+     "exit_utc": "2026-10-12T07:00:00+00:00",
+     "ref": "BTCUSD-20261012T0430/BTCUSD_INTRADAY_SHORT_20261012_D",
+     "r_net": -0.7,
+     "total_r": 19.81
+    },
+    {
+     "exit_utc": "2026-10-15T02:00:00+00:00",
+     "ref": "BTCUSD-20261012T0430/BTCUSD_SWING_LONG_20261012_A",
+     "r_net": -1.04,
+     "total_r": 18.77
+    },
+    {
+     "exit_utc": "2026-10-15T13:30:00+00:00",
+     "ref": "SPXUSD-20261012T0448/SPXUSD_intraday_SHORT_20261012_A",
+     "r_net": 1.88,
+     "total_r": 20.65
+    },
+    {
+     "exit_utc": "2026-10-19T13:30:00+00:00",
+     "ref": "SPXUSD-20261012T0448/SPXUSD_swing_SHORT_20261012_A",
+     "r_net": 3.15,
+     "total_r": 23.8
+    },
+    {
+     "exit_utc": "2026-10-20T13:30:00+00:00",
+     "ref": "SPXUSD-20261019T0541/SPXUSD_swing_SHORT_20261019_A",
+     "r_net": -1.02,
+     "total_r": 22.78
+    },
+    {
+     "exit_utc": "2026-10-23T22:00:00+00:00",
+     "ref": "BTCUSD-20261019T0530/BTCUSD_SWING_LONG_20261019_A",
+     "r_net": -1.07,
+     "total_r": 21.71
+    },
+    {
+     "exit_utc": "2026-10-24T15:00:00+00:00",
+     "ref": "BTCUSD-20260928T0430/BTCUSD_SWING_LONG_20260928_A2",
+     "r_net": -1.05,
+     "total_r": 20.66
+    },
+    {
+     "exit_utc": "2026-11-17T13:00:00+00:00",
+     "ref": "XAUUSD-20261116T1348/XAUUSD_intraday_LONG_20261116_A",
+     "r_net": 0.61,
+     "total_r": 21.27
+    },
+    {
+     "exit_utc": "2026-11-21T06:00:00+00:00",
+     "ref": "BTCUSD-20261116T0644/BTCUSD_SWING_SHORT_20261116_A",
+     "r_net": 4.56,
+     "total_r": 25.83
+    },
+    {
+     "exit_utc": "2026-11-30T17:30:00+00:00",
+     "ref": "SPXUSD-20261130T0643/SPXUSD_swing_SHORT_20261130_A",
+     "r_net": -0.73,
+     "total_r": 25.1
+    },
+    {
+     "exit_utc": "2026-12-01T09:00:00+00:00",
+     "ref": "BTCUSD-20261130T0630/BTCUSD_SWING_SHORT_20261130_A",
+     "r_net": -1.08,
+     "total_r": 24.02
+    },
+    {
+     "exit_utc": "2026-12-02T08:00:00+00:00",
+     "ref": "XAUUSD-20261130T0655/XAUUSD_intraday_SHORT_20261130_A",
+     "r_net": 1.01,
+     "total_r": 25.03
+    }
+   ]
+  },
+  "curve_pass_checks": {
+   "trades": 22,
+   "final_r": 22.08,
+   "max_drawdown_r": 3.14,
+   "drawdown_from": "2026-10-19T13:30:00+00:00",
+   "drawdown_to": "2026-10-24T15:00:00+00:00",
+   "longest_losing_streak": {
+    "trades": 3,
+    "r": -3.14,
+    "from": "2026-10-20T13:30:00+00:00",
+    "to": "2026-10-24T15:00:00+00:00"
+   },
+   "by_exit_month": {
+    "2026-08": {
+     "trades": 5,
+     "net_r": 18.01
+    },
+    "2026-09": {
+     "trades": 7,
+     "net_r": 4.05
+    },
+    "2026-10": {
+     "trades": 7,
+     "net_r": -2.73
+    },
+    "2026-11": {
+     "trades": 2,
+     "net_r": 3.83
+    },
+    "2026-12": {
+     "trades": 1,
+     "net_r": -1.08
+    }
+   },
+   "points": [
+    {
+     "exit_utc": "2026-08-19T01:00:00+00:00",
+     "ref": "BTCUSD-20260818T1053/BTCUSD_INTRADAY_LONG_20260818_A",
+     "r_net": 1.23,
+     "total_r": 1.23
+    },
+    {
+     "exit_utc": "2026-08-19T16:00:00+00:00",
+     "ref": "BTCUSD-20260817T1817/BTCUSD_SWING_LONG_20260817_A",
+     "r_net": 0.9,
+     "total_r": 2.13
+    },
+    {
+     "exit_utc": "2026-08-19T16:00:00+00:00",
+     "ref": "BTCUSD-20260818T0834/BTCUSD_SWING_LONG_20260818_A",
+     "r_net": 18.38,
+     "total_r": 20.51
+    },
+    {
+     "exit_utc": "2026-08-23T05:00:00+00:00",
+     "ref": "BTCUSD-20260822T1509/BTCUSD_INTRADAY_LONG_20260822_A",
+     "r_net": -1.29,
+     "total_r": 19.22
+    },
+    {
+     "exit_utc": "2026-08-27T08:00:00+00:00",
+     "ref": "BTCUSD-20260827T0348/BTCUSD_INTRADAY_SHORT_20260827_A",
+     "r_net": -1.21,
+     "total_r": 18.01
+    },
+    {
+     "exit_utc": "2026-09-02T08:00:00+00:00",
+     "ref": "XAUUSD-20260827T0803/XAUUSD_swing_SHORT_20260827_A",
+     "r_net": 2.07,
+     "total_r": 20.08
+    },
+    {
+     "exit_utc": "2026-09-09T05:00:00+00:00",
+     "ref": "XAUUSD-20260907T0710/XAUUSD_intraday_SHORT_20260907_A",
+     "r_net": 1.5,
+     "total_r": 21.58
+    },
+    {
+     "exit_utc": "2026-09-15T14:00:00+00:00",
+     "ref": "BTCUSD-20260914T0530/BTCUSD_SWING_LONG_20260914_A",
+     "r_net": -1.04,
+     "total_r": 20.54
+    },
+    {
+     "exit_utc": "2026-09-21T17:30:00+00:00",
+     "ref": "SPXUSD-20260907T0658/SPXUSD_swing_SHORT_20260907_A",
+     "r_net": -0.63,
+     "total_r": 19.91
+    },
+    {
+     "exit_utc": "2026-09-21T17:30:00+00:00",
+     "ref": "SPXUSD-20260921T0442/SPXUSD_swing_SHORT_20260921_A",
+     "r_net": -0.84,
+     "total_r": 19.07
+    },
+    {
+     "exit_utc": "2026-09-29T13:00:00+00:00",
+     "ref": "XAUUSD-20260907T0710/XAUUSD_swing_SHORT_20260907_A",
+     "r_net": 2.14,
+     "total_r": 21.21
+    },
+    {
+     "exit_utc": "2026-09-29T18:00:00+00:00",
+     "ref": "XAUUSD-20260914T0553/XAUUSD_swing_SHORT_20260914_A",
+     "r_net": 0.85,
+     "total_r": 22.06
+    },
+    {
+     "exit_utc": "2026-10-05T18:30:00+00:00",
+     "ref": "SPXUSD-20260928T0444/SPXUSD_swing_SHORT_20260928_A",
+     "r_net": -1.0,
+     "total_r": 21.06
+    },
+    {
+     "exit_utc": "2026-10-12T07:00:00+00:00",
+     "ref": "BTCUSD-20261012T0430/BTCUSD_INTRADAY_SHORT_20261012_D",
+     "r_net": -0.7,
+     "total_r": 20.36
+    },
+    {
+     "exit_utc": "2026-10-15T02:00:00+00:00",
+     "ref": "BTCUSD-20261012T0430/BTCUSD_SWING_LONG_20261012_A",
+     "r_net": -1.04,
+     "total_r": 19.32
+    },
+    {
+     "exit_utc": "2026-10-19T13:30:00+00:00",
+     "ref": "SPXUSD-20261012T0448/SPXUSD_swing_SHORT_20261012_A",
+     "r_net": 3.15,
+     "total_r": 22.47
+    },
+    {
+     "exit_utc": "2026-10-20T13:30:00+00:00",
+     "ref": "SPXUSD-20261019T0541/SPXUSD_swing_SHORT_20261019_A",
+     "r_net": -1.02,
+     "total_r": 21.45
+    },
+    {
+     "exit_utc": "2026-10-23T22:00:00+00:00",
+     "ref": "BTCUSD-20261019T0530/BTCUSD_SWING_LONG_20261019_A",
+     "r_net": -1.07,
+     "total_r": 20.38
+    },
+    {
+     "exit_utc": "2026-10-24T15:00:00+00:00",
+     "ref": "BTCUSD-20260928T0430/BTCUSD_SWING_LONG_20260928_A2",
+     "r_net": -1.05,
+     "total_r": 19.33
+    },
+    {
+     "exit_utc": "2026-11-21T06:00:00+00:00",
+     "ref": "BTCUSD-20261116T0644/BTCUSD_SWING_SHORT_20261116_A",
+     "r_net": 4.56,
+     "total_r": 23.89
+    },
+    {
+     "exit_utc": "2026-11-30T17:30:00+00:00",
+     "ref": "SPXUSD-20261130T0643/SPXUSD_swing_SHORT_20261130_A",
+     "r_net": -0.73,
+     "total_r": 23.16
+    },
+    {
+     "exit_utc": "2026-12-01T09:00:00+00:00",
+     "ref": "BTCUSD-20261130T0630/BTCUSD_SWING_SHORT_20261130_A",
+     "r_net": -1.08,
+     "total_r": 22.08
+    }
+   ]
+  },
+  "open_trades": []
+ },
+ "sensitivity": {
+  "zone_middle": {
+   "label": "pullbacks: one order at the zone middle",
+   "pullback_entry": "zone_middle",
+   "breakout_trigger": "break_level",
+   "accounting": {
+    "rows": 58,
+    "issued": 58,
+    "not_issued": 0,
+    "expired": 27,
+    "filled": 21,
+    "repeat": 5,
+    "invalid_geometry": 3,
+    "invalidated": 2
+   },
+   "groups": {
+    "all_issued": {
+     "rows": 58,
+     "trades": 21,
+     "open": 0,
+     "won": 8,
+     "win_rate_pct": 38.1,
+     "total_gross_r": 21.68,
+     "total_net_r": 19.88,
+     "costs_r": 1.8,
+     "mean_net_r": 0.95,
+     "median_net_r": -0.87,
+     "profit_factor": 2.5,
+     "avg_win_r": 4.14,
+     "avg_loss_r": -1.02,
+     "largest_win_r": 17.32,
+     "largest_loss_r": -1.29,
+     "total_net_without_largest_r": 2.56,
+     "median_hold_hours": 25.0
+    },
+    "pass_checks": {
+     "rows": 42,
+     "trades": 17,
+     "open": 0,
+     "won": 5,
+     "win_rate_pct": 29.4,
+     "total_gross_r": 19.2,
+     "total_net_r": 17.52,
+     "costs_r": 1.68,
+     "mean_net_r": 1.03,
+     "median_net_r": -1.01,
+     "profit_factor": 2.43,
+     "avg_win_r": 5.95,
+     "avg_loss_r": -1.02,
+     "largest_win_r": 17.32,
+     "largest_loss_r": -1.29,
+     "total_net_without_largest_r": 0.2,
+     "median_hold_hours": 25.0
+    },
+    "fail_checks_shadow": {
+     "rows": 16,
+     "trades": 4,
+     "open": 0,
+     "won": 3,
+     "win_rate_pct": 75.0,
+     "total_gross_r": 2.48,
+     "total_net_r": 2.36,
+     "costs_r": 0.12,
+     "mean_net_r": 0.59,
+     "median_net_r": 0.77,
+     "profit_factor": 3.25,
+     "avg_win_r": 1.14,
+     "avg_loss_r": -1.05,
+     "largest_win_r": 1.88,
+     "largest_loss_r": -1.05,
+     "total_net_without_largest_r": 0.48,
+     "median_hold_hours": 42.5
+    },
+    "market_BTCUSD": {
+     "rows": 27,
+     "trades": 13,
+     "open": 0,
+     "won": 4,
+     "win_rate_pct": 30.8,
+     "total_gross_r": 16.22,
+     "total_net_r": 14.53,
+     "costs_r": 1.69,
+     "mean_net_r": 1.12,
+     "median_net_r": -1.04,
+     "profit_factor": 2.52,
+     "avg_win_r": 6.01,
+     "avg_loss_r": -1.06,
+     "largest_win_r": 17.32,
+     "largest_loss_r": -1.29,
+     "total_net_without_largest_r": -2.79,
+     "median_hold_hours": 27.0
+    },
+    "market_BTCUSD_pass_checks": {
+     "rows": 24,
+     "trades": 11,
+     "open": 0,
+     "won": 3,
+     "win_rate_pct": 27.3,
+     "total_gross_r": 16.29,
+     "total_net_r": 14.69,
+     "costs_r": 1.6,
+     "mean_net_r": 1.34,
+     "median_net_r": -1.04,
+     "profit_factor": 2.73,
+     "avg_win_r": 7.72,
+     "avg_loss_r": -1.06,
+     "largest_win_r": 17.32,
+     "largest_loss_r": -1.29,
+     "total_net_without_largest_r": -2.63,
+     "median_hold_hours": 27.0
+    },
+    "market_SPXUSD": {
+     "rows": 16,
+     "trades": 6,
+     "open": 0,
+     "won": 2,
+     "win_rate_pct": 33.3,
+     "total_gross_r": 1.36,
+     "total_net_r": 1.29,
+     "costs_r": 0.07,
+     "mean_net_r": 0.21,
+     "median_net_r": -0.85,
+     "profit_factor": 1.34,
+     "avg_win_r": 2.51,
+     "avg_loss_r": -0.94,
+     "largest_win_r": 3.15,
+     "largest_loss_r": -1.02,
+     "total_net_without_largest_r": -1.86,
+     "median_hold_hours": 48.0
+    },
+    "market_SPXUSD_pass_checks": {
+     "rows": 11,
+     "trades": 5,
+     "open": 0,
+     "won": 1,
+     "win_rate_pct": 20.0,
+     "total_gross_r": -0.53,
+     "total_net_r": -0.59,
+     "costs_r": 0.06,
+     "mean_net_r": -0.12,
+     "median_net_r": -0.87,
+     "profit_factor": 0.84,
+     "avg_win_r": 3.15,
+     "avg_loss_r": -0.94,
+     "largest_win_r": 3.15,
+     "largest_loss_r": -1.02,
+     "total_net_without_largest_r": -3.74,
+     "median_hold_hours": 24.0
+    },
+    "market_XAUUSD": {
+     "rows": 15,
+     "trades": 2,
+     "open": 0,
+     "won": 2,
+     "win_rate_pct": 100.0,
+     "total_gross_r": 4.1,
+     "total_net_r": 4.06,
+     "costs_r": 0.04,
+     "mean_net_r": 2.03,
+     "median_net_r": 2.03,
+     "profit_factor": null,
+     "avg_win_r": 2.03,
+     "avg_loss_r": null,
+     "largest_win_r": 3.42,
+     "largest_loss_r": 0.64,
+     "total_net_without_largest_r": 0.64,
+     "median_hold_hours": 22.0
+    },
+    "market_XAUUSD_pass_checks": {
+     "rows": 7,
+     "trades": 1,
+     "open": 0,
+     "won": 1,
+     "win_rate_pct": 100.0,
+     "total_gross_r": 3.44,
+     "total_net_r": 3.42,
+     "costs_r": 0.02,
+     "mean_net_r": 3.42,
+     "median_net_r": 3.42,
+     "profit_factor": null,
+     "avg_win_r": 3.42,
+     "avg_loss_r": null,
+     "largest_win_r": 3.42,
+     "largest_loss_r": 3.42,
+     "total_net_without_largest_r": 0.0,
+     "median_hold_hours": 25.0
+    },
+    "horizon_intraday": {
+     "rows": 21,
+     "trades": 8,
+     "open": 0,
+     "won": 4,
+     "win_rate_pct": 50.0,
+     "total_gross_r": 3.99,
+     "total_net_r": 2.92,
+     "costs_r": 1.07,
+     "mean_net_r": 0.36,
+     "median_net_r": -0.03,
+     "profit_factor": 1.69,
+     "avg_win_r": 1.79,
+     "avg_loss_r": -1.06,
+     "largest_win_r": 3.42,
+     "largest_loss_r": -1.29,
+     "total_net_without_largest_r": -0.5,
+     "median_hold_hours": 14.5
+    },
+    "horizon_swing": {
+     "rows": 37,
+     "trades": 13,
+     "open": 0,
+     "won": 4,
+     "win_rate_pct": 30.8,
+     "total_gross_r": 17.69,
+     "total_net_r": 16.96,
+     "costs_r": 0.73,
+     "mean_net_r": 1.3,
+     "median_net_r": -1.01,
+     "profit_factor": 2.88,
+     "avg_win_r": 6.5,
+     "avg_loss_r": -1.0,
+     "largest_win_r": 17.32,
+     "largest_loss_r": -1.08,
+     "total_net_without_largest_r": -0.36,
+     "median_hold_hours": 61.0
+    },
+    "entry_breakout": {
+     "rows": 4,
+     "trades": 2,
+     "open": 0,
+     "won": 1,
+     "win_rate_pct": 50.0,
+     "total_gross_r": -0.07,
+     "total_net_r": -0.15,
+     "costs_r": 0.08,
+     "mean_net_r": -0.08,
+     "median_net_r": -0.08,
+     "profit_factor": 0.86,
+     "avg_win_r": 0.89,
+     "avg_loss_r": -1.04,
+     "largest_win_r": 0.89,
+     "largest_loss_r": -1.04,
+     "total_net_without_largest_r": -1.04,
+     "median_hold_hours": 47.5
+    },
+    "entry_market": {
+     "rows": 3,
+     "trades": 3,
+     "open": 0,
+     "won": 3,
+     "win_rate_pct": 100.0,
+     "total_gross_r": 6.54,
+     "total_net_r": 6.26,
+     "costs_r": 0.28,
+     "mean_net_r": 2.09,
+     "median_net_r": 1.88,
+     "profit_factor": null,
+     "avg_win_r": 2.09,
+     "avg_loss_r": null,
+     "largest_win_r": 3.15,
+     "largest_loss_r": 1.23,
+     "total_net_without_largest_r": 3.11,
+     "median_hold_hours": 72.0
+    },
+    "entry_pullback": {
+     "rows": 51,
+     "trades": 16,
+     "open": 0,
+     "won": 4,
+     "win_rate_pct": 25.0,
+     "total_gross_r": 15.21,
+     "total_net_r": 13.77,
+     "costs_r": 1.44,
+     "mean_net_r": 0.86,
+     "median_net_r": -1.02,
+     "profit_factor": 2.13,
+     "avg_win_r": 6.5,
+     "avg_loss_r": -1.02,
+     "largest_win_r": 17.32,
+     "largest_loss_r": -1.29,
+     "total_net_without_largest_r": -3.55,
+     "median_hold_hours": 21.5
+    }
+   },
+   "coin_flip": {
+    "all_issued": {
+     "signals": 58,
+     "market_days": 31,
+     "trades": 21,
+     "real_total_r": 19.88,
+     "all_twins_total_r": -19.98,
+     "per_signal": {
+      "coins": 37,
+      "mean_r": -0.05,
+      "p5_r": -17.68,
+      "p95_r": 17.58,
+      "share_at_or_above_real": 0.024567
+     },
+     "per_day": {
+      "coins": 28,
+      "mean_r": -0.05,
+      "p5_r": -19.61,
+      "p95_r": 19.51,
+      "share_at_or_above_real": 0.045379
+     }
+    },
+    "all_issued_without_largest": {
+     "signals": 57,
+     "market_days": 31,
+     "trades": 20,
+     "real_total_r": 2.56,
+     "all_twins_total_r": -18.69,
+     "per_signal": {
+      "coins": 36,
+      "mean_r": -8.065,
+      "p5_r": -18.63,
+      "p95_r": 2.5,
+      "share_at_or_above_real": 0.049134
+     },
+     "per_day": {
+      "coins": 28,
+      "mean_r": -8.065,
+      "p5_r": -19.65,
+      "p95_r": 3.52,
+      "share_at_or_above_real": 0.066897
+     },
+     "left_out": {
+      "ref": "BTCUSD-20260818T0834/BTCUSD_SWING_LONG_20260818_A",
+      "r_net": 17.32
+     }
+    },
+    "pass_checks": {
+     "signals": 42,
+     "market_days": 26,
+     "trades": 17,
+     "real_total_r": 17.52,
+     "all_twins_total_r": -13.83,
+     "per_signal": {
+      "coins": 26,
+      "mean_r": 1.845,
+      "p5_r": -15.31,
+      "p95_r": 19.0,
+      "share_at_or_above_real": 0.075659
+     },
+     "per_day": {
+      "coins": 20,
+      "mean_r": 1.845,
+      "p5_r": -16.42,
+      "p95_r": 20.11,
+      "share_at_or_above_real": 0.100427
+     }
+    },
+    "pass_checks_without_largest": {
+     "signals": 41,
+     "market_days": 26,
+     "trades": 16,
+     "real_total_r": 0.2,
+     "all_twins_total_r": -12.54,
+     "per_signal": {
+      "coins": 25,
+      "mean_r": -6.17,
+      "p5_r": -16.11,
+      "p95_r": 3.77,
+      "share_at_or_above_real": 0.151318
+     },
+     "per_day": {
+      "coins": 20,
+      "mean_r": -6.17,
+      "p5_r": -16.11,
+      "p95_r": 3.77,
+      "share_at_or_above_real": 0.152019
+     },
+     "left_out": {
+      "ref": "BTCUSD-20260818T0834/BTCUSD_SWING_LONG_20260818_A",
+      "r_net": 17.32
+     }
+    },
+    "market_BTCUSD": {
+     "signals": 27,
+     "market_days": 13,
+     "trades": 13,
+     "real_total_r": 14.53,
+     "all_twins_total_r": -4.53,
+     "per_signal": {
+      "coins": 15,
+      "mean_r": 5.0,
+      "p5_r": -10.95,
+      "p95_r": 20.95,
+      "share_at_or_above_real": 0.24234
+     },
+     "per_day": {
+      "coins": 11,
+      "mean_r": 5.0,
+      "p5_r": -12.26,
+      "p95_r": 22.26,
+      "share_at_or_above_real": 0.288086
+     }
+    },
+    "market_SPXUSD": {
+     "signals": 16,
+     "market_days": 9,
+     "trades": 6,
+     "real_total_r": 1.29,
+     "all_twins_total_r": -7.31,
+     "per_signal": {
+      "coins": 10,
+      "mean_r": -3.01,
+      "p5_r": -7.49,
+      "p95_r": 1.47,
+      "share_at_or_above_real": 0.0625
+     },
+     "per_day": {
+      "coins": 8,
+      "mean_r": -3.01,
+      "p5_r": -7.92,
+      "p95_r": 1.9,
+      "share_at_or_above_real": 0.132812
+     }
+    },
+    "market_XAUUSD": {
+     "signals": 15,
+     "market_days": 9,
+     "trades": 2,
+     "real_total_r": 4.06,
+     "all_twins_total_r": -8.14,
+     "per_signal": {
+      "coins": 12,
+      "mean_r": -2.04,
+      "p5_r": -6.42,
+      "p95_r": 2.34,
+      "share_at_or_above_real": 0.005127
+     },
+     "per_day": {
+      "coins": 9,
+      "mean_r": -2.04,
+      "p5_r": -7.05,
+      "p95_r": 2.97,
+      "share_at_or_above_real": 0.003906
+     }
+    }
+   },
+   "rows_changed": [
+    {
+     "ref": "BTCUSD-20260817T1817/BTCUSD_SWING_LONG_20260817_A",
+     "entry_type": "pullback",
+     "as_built": [
+      "filled",
+      0.9
+     ],
+     "variant": [
+      "expired",
+      null
+     ]
+    },
+    {
+     "ref": "BTCUSD-20260818T0834/BTCUSD_SWING_LONG_20260818_A",
+     "entry_type": "pullback",
+     "as_built": [
+      "filled",
+      18.38
+     ],
+     "variant": [
+      "filled",
+      17.32
+     ]
+    },
+    {
+     "ref": "BTCUSD-20260928T0430/BTCUSD_INTRADAY_SHORT_20260928_A2",
+     "entry_type": "pullback",
+     "as_built": [
+      "filled",
+      0.27
+     ],
+     "variant": [
+      "expired",
+      null
+     ]
+    },
+    {
+     "ref": "BTCUSD-20261116T0644/BTCUSD_SWING_SHORT_20261116_A",
+     "entry_type": "pullback",
+     "as_built": [
+      "filled",
+      4.56
+     ],
+     "variant": [
+      "filled",
+      4.62
+     ]
+    },
+    {
+     "ref": "SPXUSD-20260907T0658/SPXUSD_swing_SHORT_20260907_A",
+     "entry_type": "pullback",
+     "as_built": [
+      "filled",
+      -0.63
+     ],
+     "variant": [
+      "expired",
+      null
+     ]
+    },
+    {
+     "ref": "SPXUSD-20260914T0544/SPXUSD_swing_SHORT_20260914_A",
+     "entry_type": "pullback",
+     "as_built": [
+      "filled",
+      -0.82
+     ],
+     "variant": [
+      "invalidated",
+      null
+     ]
+    },
+    {
+     "ref": "SPXUSD-20260921T0442/SPXUSD_swing_SHORT_20260921_A",
+     "entry_type": "pullback",
+     "as_built": [
+      "filled",
+      -0.84
+     ],
+     "variant": [
+      "filled",
+      -0.87
+     ]
+    },
+    {
+     "ref": "SPXUSD-20260928T0444/SPXUSD_swing_SHORT_20260928_A",
+     "entry_type": "pullback",
+     "as_built": [
+      "filled",
+      -1.0
+     ],
+     "variant": [
+      "filled",
+      -1.01
+     ]
+    },
+    {
+     "ref": "SPXUSD-20261130T0643/SPXUSD_swing_SHORT_20261130_A",
+     "entry_type": "pullback",
+     "as_built": [
+      "filled",
+      -0.73
+     ],
+     "variant": [
+      "filled",
+      -0.84
+     ]
+    },
+    {
+     "ref": "XAUUSD-20260827T0803/XAUUSD_swing_SHORT_20260827_A",
+     "entry_type": "pullback",
+     "as_built": [
+      "filled",
+      2.07
+     ],
+     "variant": [
+      "expired",
+      null
+     ]
+    },
+    {
+     "ref": "XAUUSD-20260907T0710/XAUUSD_swing_SHORT_20260907_A",
+     "entry_type": "pullback",
+     "as_built": [
+      "filled",
+      2.14
+     ],
+     "variant": [
+      "expired",
+      null
+     ]
+    },
+    {
+     "ref": "XAUUSD-20260907T0710/XAUUSD_intraday_SHORT_20260907_A",
+     "entry_type": "pullback",
+     "as_built": [
+      "filled",
+      1.5
+     ],
+     "variant": [
+      "filled",
+      3.42
+     ]
+    },
+    {
+     "ref": "XAUUSD-20260914T0553/XAUUSD_swing_SHORT_20260914_A",
+     "entry_type": "pullback",
+     "as_built": [
+      "filled",
+      0.85
+     ],
+     "variant": [
+      "expired",
+      null
+     ]
+    },
+    {
+     "ref": "XAUUSD-20260921T0456/XAUUSD_intraday_SHORT_20260921_A",
+     "entry_type": "pullback",
+     "as_built": [
+      "filled",
+      0.16
+     ],
+     "variant": [
+      "expired",
+      null
+     ]
+    },
+    {
+     "ref": "XAUUSD-20261116T1348/XAUUSD_intraday_LONG_20261116_A",
+     "entry_type": "pullback",
+     "as_built": [
+      "filled",
+      0.61
+     ],
+     "variant": [
+      "filled",
+      0.64
+     ]
+    },
+    {
+     "ref": "XAUUSD-20261130T0655/XAUUSD_intraday_SHORT_20261130_A",
+     "entry_type": "pullback",
+     "as_built": [
+      "filled",
+      1.01
+     ],
+     "variant": [
+      "expired",
+      null
+     ]
+    }
+   ],
+   "orders_moved": [
+    {
+     "ref": "BTCUSD-20260817T1817/BTCUSD_SWING_LONG_20260817_A",
+     "entry_type": "pullback",
+     "as_built": [
+      63725.08,
+      "filled"
+     ],
+     "variant": [
+      63764.805,
+      "expired"
+     ]
+    },
+    {
+     "ref": "BTCUSD-20260818T0834/BTCUSD_SWING_LONG_20260818_A",
+     "entry_type": "pullback",
+     "as_built": [
+      64092.0,
+      "filled"
+     ],
+     "variant": [
+      64103.93,
+      "filled"
+     ]
+    },
+    {
+     "ref": "BTCUSD-20260818T1053/BTCUSD_SWING_LONG_20260818_A",
+     "entry_type": "pullback",
+     "as_built": [
+      64091.9959,
+      "repeat"
+     ],
+     "variant": [
+      64103.935,
+      "repeat"
+     ]
+    },
+    {
+     "ref": "BTCUSD-20260826T2042/BTCUSD_SWING_LONG_20260826_A",
+     "entry_type": "pullback",
+     "as_built": [
+      71057.905,
+      "expired"
+     ],
+     "variant": [
+      71730.805,
+      "expired"
+     ]
+    },
+    {
+     "ref": "BTCUSD-20260826T2107/BTCUSD_SWING_LONG_20260826_A_v2",
+     "entry_type": "pullback",
+     "as_built": [
+      71057.905,
+      "expired"
+     ],
+     "variant": [
+      71730.805,
+      "expired"
+     ]
+    },
+    {
+     "ref": "BTCUSD-20260826T2137/BTCUSD_SWING_LONG_20260826_A_v3",
+     "entry_type": "pullback",
+     "as_built": [
+      71057.905,
+      "repeat"
+     ],
+     "variant": [
+      71730.805,
+      "repeat"
+     ]
+    },
+    {
+     "ref": "BTCUSD-20260826T2153/BTCUSD_SWING_LONG_20260827_A_v4",
+     "entry_type": "pullback",
+     "as_built": [
+      71057.905,
+      "repeat"
+     ],
+     "variant": [
+      71730.805,
+      "repeat"
+     ]
+    },
+    {
+     "ref": "BTCUSD-20260826T2204/BTCUSD_SWING_LONG_20260827_A",
+     "entry_type": "pullback",
+     "as_built": [
+      71057.905,
+      "repeat"
+     ],
+     "variant": [
+      71730.805,
+      "repeat"
+     ]
+    },
+    {
+     "ref": "BTCUSD-20260826T2211/BTCUSD_SWING_LONG_20260827_A",
+     "entry_type": "pullback",
+     "as_built": [
+      68803.465,
+      "expired"
+     ],
+     "variant": [
+      69496.65,
+      "expired"
+     ]
+    },
+    {
+     "ref": "BTCUSD-20260827T0348/BTCUSD_SWING_LONG_20260827_A",
+     "entry_type": "pullback",
+     "as_built": [
+      68803.465,
+      "repeat"
+     ],
+     "variant": [
+      69496.65,
+      "repeat"
+     ]
+    },
+    {
+     "ref": "BTCUSD-20260907T0600/BTCUSD_SWING_LONG_20260907_A",
+     "entry_type": "pullback",
+     "as_built": [
+      69281.815,
+      "expired"
+     ],
+     "variant": [
+      70004.98999999999,
+      "expired"
+     ]
+    },
+    {
+     "ref": "BTCUSD-20260914T0530/BTCUSD_INTRADAY_LONG_20260914_A",
+     "entry_type": "pullback",
+     "as_built": [
+      76989.214,
+      "expired"
+     ],
+     "variant": [
+      77006.57,
+      "expired"
+     ]
+    },
+    {
+     "ref": "BTCUSD-20260928T0430/BTCUSD_INTRADAY_SHORT_20260928_A2",
+     "entry_type": "pullback",
+     "as_built": [
+      84346.52,
+      "filled"
+     ],
+     "variant": [
+      84346.51999999999,
+      "expired"
+     ]
+    },
+    {
+     "ref": "BTCUSD-20261116T0644/BTCUSD_SWING_SHORT_20261116_A",
+     "entry_type": "pullback",
+     "as_built": [
+      65013.58,
+      "filled"
+     ],
+     "variant": [
+      65025.85,
+      "filled"
+     ]
+    },
+    {
+     "ref": "SPXUSD-20260907T0658/SPXUSD_swing_SHORT_20260907_A",
+     "entry_type": "pullback",
+     "as_built": [
+      7727.39,
+      "filled"
+     ],
+     "variant": [
+      7729.360000000001,
+      "expired"
+     ]
+    },
+    {
+     "ref": "SPXUSD-20260914T0544/SPXUSD_intraday_SHORT_20260914_A",
+     "entry_type": "pullback",
+     "as_built": [
+      7666.38,
+      "expired"
+     ],
+     "variant": [
+      7667.975,
+      "expired"
+     ]
+    },
+    {
+     "ref": "SPXUSD-20260928T0444/SPXUSD_swing_SHORT_20260928_A",
+     "entry_type": "pullback",
+     "as_built": [
+      7734.05,
+      "filled"
+     ],
+     "variant": [
+      7737.57,
+      "filled"
+     ]
+    },
+    {
+     "ref": "XAUUSD-20260827T0803/XAUUSD_swing_SHORT_20260827_A",
+     "entry_type": "pullback",
+     "as_built": [
+      4699.44,
+      "filled"
+     ],
+     "variant": [
+      4706.41,
+      "expired"
+     ]
+    },
+    {
+     "ref": "XAUUSD-20260907T0710/XAUUSD_swing_SHORT_20260907_A",
+     "entry_type": "pullback",
+     "as_built": [
+      4499.23,
+      "filled"
+     ],
+     "variant": [
+      4507.225,
+      "expired"
+     ]
+    },
+    {
+     "ref": "XAUUSD-20260907T0710/XAUUSD_intraday_SHORT_20260907_A",
+     "entry_type": "pullback",
+     "as_built": [
+      4483.55,
+      "filled"
+     ],
+     "variant": [
+      4485.4,
+      "filled"
+     ]
+    },
+    {
+     "ref": "XAUUSD-20260914T0553/XAUUSD_swing_SHORT_20260914_A",
+     "entry_type": "pullback",
+     "as_built": [
+      4442.26,
+      "filled"
+     ],
+     "variant": [
+      4449.95,
+      "expired"
+     ]
+    },
+    {
+     "ref": "XAUUSD-20260914T0553/XAUUSD_intraday_SHORT_20260914_A",
+     "entry_type": "pullback",
+     "as_built": [
+      4420.456,
+      "expired"
+     ],
+     "variant": [
+      4423.48,
+      "expired"
+     ]
+    },
+    {
+     "ref": "XAUUSD-20260921T0456/XAUUSD_intraday_SHORT_20260921_A",
+     "entry_type": "pullback",
+     "as_built": [
+      4414.1,
+      "filled"
+     ],
+     "variant": [
+      4417.0599999999995,
+      "expired"
+     ]
+    },
+    {
+     "ref": "XAUUSD-20260928T0454/XAUUSD_swing_SHORT_20260928_A",
+     "entry_type": "pullback",
+     "as_built": [
+      4285.731,
+      "expired"
+     ],
+     "variant": [
+      4281.9,
+      "expired"
+     ]
+    },
+    {
+     "ref": "XAUUSD-20261012T0500/XAUUSD_swing_SHORT_20261012_A",
+     "entry_type": "pullback",
+     "as_built": [
+      4411.3505000000005,
+      "expired"
+     ],
+     "variant": [
+      4423.1,
+      "expired"
+     ]
+    },
+    {
+     "ref": "XAUUSD-20261019T0550/XAUUSD_swing_SHORT_20261012_A",
+     "entry_type": "pullback",
+     "as_built": [
+      4376.102000000001,
+      "expired"
+     ],
+     "variant": [
+      4383.935,
+      "expired"
+     ]
+    },
+    {
+     "ref": "XAUUSD-20261116T1348/XAUUSD_intraday_LONG_20261116_A",
+     "entry_type": "pullback",
+     "as_built": [
+      3849.46,
+      "filled"
+     ],
+     "variant": [
+      3848.69,
+      "filled"
+     ]
+    },
+    {
+     "ref": "XAUUSD-20261130T0655/XAUUSD_intraday_SHORT_20261130_A",
+     "entry_type": "pullback",
+     "as_built": [
+      3705.41,
+      "filled"
+     ],
+     "variant": [
+      3705.415,
+      "expired"
+     ]
+    }
+   ]
+  },
+  "zone_edge": {
+   "label": "breakouts: stop order at the zone edge",
+   "pullback_entry": "entry_levels",
+   "breakout_trigger": "zone_edge",
+   "accounting": {
+    "rows": 58,
+    "issued": 58,
+    "not_issued": 0,
+    "filled": 30,
+    "repeat": 5,
+    "expired": 19,
+    "invalid_geometry": 3,
+    "invalidated": 1
+   },
+   "groups": {
+    "all_issued": {
+     "rows": 58,
+     "trades": 30,
+     "open": 0,
+     "won": 15,
+     "win_rate_pct": 50.0,
+     "total_gross_r": 26.91,
+     "total_net_r": 25.03,
+     "costs_r": 1.88,
+     "mean_net_r": 0.83,
+     "median_net_r": -0.23,
+     "profit_factor": 2.72,
+     "avg_win_r": 2.64,
+     "avg_loss_r": -0.97,
+     "largest_win_r": 18.38,
+     "largest_loss_r": -1.29,
+     "total_net_without_largest_r": 6.65,
+     "median_hold_hours": 29.0
+    },
+    "pass_checks": {
+     "rows": 42,
+     "trades": 22,
+     "open": 0,
+     "won": 9,
+     "win_rate_pct": 40.9,
+     "total_gross_r": 23.79,
+     "total_net_r": 22.08,
+     "costs_r": 1.71,
+     "mean_net_r": 1.0,
+     "median_net_r": -0.71,
+     "profit_factor": 2.74,
+     "avg_win_r": 3.86,
+     "avg_loss_r": -0.98,
+     "largest_win_r": 18.38,
+     "largest_loss_r": -1.29,
+     "total_net_without_largest_r": 3.7,
+     "median_hold_hours": 33.5
+    },
+    "fail_checks_shadow": {
+     "rows": 16,
+     "trades": 8,
+     "open": 0,
+     "won": 6,
+     "win_rate_pct": 75.0,
+     "total_gross_r": 3.12,
+     "total_net_r": 2.95,
+     "costs_r": 0.17,
+     "mean_net_r": 0.37,
+     "median_net_r": 0.44,
+     "profit_factor": 2.58,
+     "avg_win_r": 0.8,
+     "avg_loss_r": -0.94,
+     "largest_win_r": 1.88,
+     "largest_loss_r": -1.05,
+     "total_net_without_largest_r": 1.07,
+     "median_hold_hours": 19.5
+    },
+    "market_BTCUSD": {
+     "rows": 27,
+     "trades": 15,
+     "open": 0,
+     "won": 6,
+     "win_rate_pct": 40.0,
+     "total_gross_r": 18.47,
+     "total_net_r": 16.7,
+     "costs_r": 1.77,
+     "mean_net_r": 1.11,
+     "median_net_r": -1.04,
+     "profit_factor": 2.75,
+     "avg_win_r": 4.37,
+     "avg_loss_r": -1.06,
+     "largest_win_r": 18.38,
+     "largest_loss_r": -1.29,
+     "total_net_without_largest_r": -1.68,
+     "median_hold_hours": 29.0
+    },
+    "market_BTCUSD_pass_checks": {
+     "rows": 24,
+     "trades": 12,
+     "open": 0,
+     "won": 4,
+     "win_rate_pct": 33.3,
+     "total_gross_r": 18.22,
+     "total_net_r": 16.59,
+     "costs_r": 1.63,
+     "mean_net_r": 1.38,
+     "median_net_r": -1.04,
+     "profit_factor": 2.96,
+     "avg_win_r": 6.27,
+     "avg_loss_r": -1.06,
+     "largest_win_r": 18.38,
+     "largest_loss_r": -1.29,
+     "total_net_without_largest_r": -1.79,
+     "median_hold_hours": 29.0
+    },
+    "market_SPXUSD": {
+     "rows": 16,
+     "trades": 8,
+     "open": 0,
+     "won": 2,
+     "win_rate_pct": 25.0,
+     "total_gross_r": 0.08,
+     "total_net_r": -0.01,
+     "costs_r": 0.09,
+     "mean_net_r": -0.0,
+     "median_net_r": -0.77,
+     "profit_factor": 1.0,
+     "avg_win_r": 2.51,
+     "avg_loss_r": -0.84,
+     "largest_win_r": 3.15,
+     "largest_loss_r": -1.02,
+     "total_net_without_largest_r": -3.16,
+     "median_hold_hours": 72.0
+    },
+    "market_SPXUSD_pass_checks": {
+     "rows": 11,
+     "trades": 6,
+     "open": 0,
+     "won": 1,
+     "win_rate_pct": 16.7,
+     "total_gross_r": -1.0,
+     "total_net_r": -1.07,
+     "costs_r": 0.07,
+     "mean_net_r": -0.18,
+     "median_net_r": -0.78,
+     "profit_factor": 0.75,
+     "avg_win_r": 3.15,
+     "avg_loss_r": -0.84,
+     "largest_win_r": 3.15,
+     "largest_loss_r": -1.02,
+     "total_net_without_largest_r": -4.22,
+     "median_hold_hours": 96.0
+    },
+    "market_XAUUSD": {
+     "rows": 15,
+     "trades": 7,
+     "open": 0,
+     "won": 7,
+     "win_rate_pct": 100.0,
+     "total_gross_r": 8.36,
+     "total_net_r": 8.34,
+     "costs_r": 0.02,
+     "mean_net_r": 1.19,
+     "median_net_r": 1.01,
+     "profit_factor": null,
+     "avg_win_r": 1.19,
+     "avg_loss_r": null,
+     "largest_win_r": 2.14,
+     "largest_loss_r": 0.16,
+     "total_net_without_largest_r": 6.2,
+     "median_hold_hours": 25.0
+    },
+    "market_XAUUSD_pass_checks": {
+     "rows": 7,
+     "trades": 4,
+     "open": 0,
+     "won": 4,
+     "win_rate_pct": 100.0,
+     "total_gross_r": 6.57,
+     "total_net_r": 6.56,
+     "costs_r": 0.01,
+     "mean_net_r": 1.64,
+     "median_net_r": 1.78,
+     "profit_factor": null,
+     "avg_win_r": 1.64,
+     "avg_loss_r": null,
+     "largest_win_r": 2.14,
+     "largest_loss_r": 0.85,
+     "total_net_without_largest_r": 4.42,
+     "median_hold_hours": 195.0
+    },
+    "horizon_intraday": {
+     "rows": 21,
+     "trades": 11,
+     "open": 0,
+     "won": 7,
+     "win_rate_pct": 63.6,
+     "total_gross_r": 3.51,
+     "total_net_r": 2.41,
+     "costs_r": 1.1,
+     "mean_net_r": 0.22,
+     "median_net_r": 0.27,
+     "profit_factor": 1.57,
+     "avg_win_r": 0.95,
+     "avg_loss_r": -1.06,
+     "largest_win_r": 1.88,
+     "largest_loss_r": -1.29,
+     "total_net_without_largest_r": 0.53,
+     "median_hold_hours": 14.0
+    },
+    "horizon_swing": {
+     "rows": 37,
+     "trades": 19,
+     "open": 0,
+     "won": 8,
+     "win_rate_pct": 42.1,
+     "total_gross_r": 23.4,
+     "total_net_r": 22.62,
+     "costs_r": 0.78,
+     "mean_net_r": 1.19,
+     "median_net_r": -0.73,
+     "profit_factor": 3.19,
+     "avg_win_r": 4.12,
+     "avg_loss_r": -0.94,
+     "largest_win_r": 18.38,
+     "largest_loss_r": -1.08,
+     "total_net_without_largest_r": 4.24,
+     "median_hold_hours": 72.0
+    },
+    "entry_breakout": {
+     "rows": 4,
+     "trades": 2,
+     "open": 0,
+     "won": 1,
+     "win_rate_pct": 50.0,
+     "total_gross_r": -0.07,
+     "total_net_r": -0.15,
+     "costs_r": 0.08,
+     "mean_net_r": -0.08,
+     "median_net_r": -0.08,
+     "profit_factor": 0.86,
+     "avg_win_r": 0.89,
+     "avg_loss_r": -1.04,
+     "largest_win_r": 0.89,
+     "largest_loss_r": -1.04,
+     "total_net_without_largest_r": -1.04,
+     "median_hold_hours": 47.5
+    },
+    "entry_market": {
+     "rows": 3,
+     "trades": 3,
+     "open": 0,
+     "won": 3,
+     "win_rate_pct": 100.0,
+     "total_gross_r": 6.54,
+     "total_net_r": 6.26,
+     "costs_r": 0.28,
+     "mean_net_r": 2.09,
+     "median_net_r": 1.88,
+     "profit_factor": null,
+     "avg_win_r": 2.09,
+     "avg_loss_r": null,
+     "largest_win_r": 3.15,
+     "largest_loss_r": 1.23,
+     "total_net_without_largest_r": 3.11,
+     "median_hold_hours": 72.0
+    },
+    "entry_pullback": {
+     "rows": 51,
+     "trades": 25,
+     "open": 0,
+     "won": 11,
+     "win_rate_pct": 44.0,
+     "total_gross_r": 20.44,
+     "total_net_r": 18.92,
+     "costs_r": 1.52,
+     "mean_net_r": 0.76,
+     "median_net_r": -0.7,
+     "profit_factor": 2.4,
+     "avg_win_r": 2.95,
+     "avg_loss_r": -0.97,
+     "largest_win_r": 18.38,
+     "largest_loss_r": -1.29,
+     "total_net_without_largest_r": 0.54,
+     "median_hold_hours": 25.0
+    }
+   },
+   "coin_flip": {
+    "all_issued": {
+     "signals": 58,
+     "market_days": 31,
+     "trades": 30,
+     "real_total_r": 25.03,
+     "all_twins_total_r": -18.7,
+     "per_signal": {
+      "coins": 40,
+      "mean_r": 3.165,
+      "p5_r": -15.12,
+      "p95_r": 21.45,
+      "share_at_or_above_real": 0.01589
+     },
+     "per_day": {
+      "coins": 29,
+      "mean_r": 3.165,
+      "p5_r": -16.95,
+      "p95_r": 23.28,
+      "share_at_or_above_real": 0.030598
+     }
+    },
+    "all_issued_without_largest": {
+     "signals": 57,
+     "market_days": 31,
+     "trades": 29,
+     "real_total_r": 6.65,
+     "all_twins_total_r": -17.39,
+     "per_signal": {
+      "coins": 39,
+      "mean_r": -5.37,
+      "p5_r": -16.09,
+      "p95_r": 5.35,
+      "share_at_or_above_real": 0.031779
+     },
+     "per_day": {
+      "coins": 29,
+      "mean_r": -5.37,
+      "p5_r": -16.97,
+      "p95_r": 6.23,
+      "share_at_or_above_real": 0.043851
+     },
+     "left_out": {
+      "ref": "BTCUSD-20260818T0834/BTCUSD_SWING_LONG_20260818_A",
+      "r_net": 18.38
+     }
+    },
+    "pass_checks": {
+     "signals": 42,
+     "market_days": 26,
+     "trades": 22,
+     "real_total_r": 22.08,
+     "all_twins_total_r": -13.12,
+     "per_signal": {
+      "coins": 28,
+      "mean_r": 4.48,
+      "p5_r": -13.25,
+      "p95_r": 22.21,
+      "share_at_or_above_real": 0.052039
+     },
+     "per_day": {
+      "coins": 21,
+      "mean_r": 4.48,
+      "p5_r": -14.49,
+      "p95_r": 23.45,
+      "share_at_or_above_real": 0.07353
+     }
+    },
+    "pass_checks_without_largest": {
+     "signals": 41,
+     "market_days": 26,
+     "trades": 21,
+     "real_total_r": 3.7,
+     "all_twins_total_r": -11.81,
+     "per_signal": {
+      "coins": 27,
+      "mean_r": -4.055,
+      "p5_r": -14.05,
+      "p95_r": 5.94,
+      "share_at_or_above_real": 0.104077
+     },
+     "per_day": {
+      "coins": 21,
+      "mean_r": -4.055,
+      "p5_r": -14.23,
+      "p95_r": 6.12,
+      "share_at_or_above_real": 0.108785
+     },
+     "left_out": {
+      "ref": "BTCUSD-20260818T0834/BTCUSD_SWING_LONG_20260818_A",
+      "r_net": 18.38
+     }
+    },
+    "market_BTCUSD": {
+     "signals": 27,
+     "market_days": 13,
+     "trades": 15,
+     "real_total_r": 16.7,
+     "all_twins_total_r": -5.56,
+     "per_signal": {
+      "coins": 17,
+      "mean_r": 5.57,
+      "p5_r": -10.77,
+      "p95_r": 21.91,
+      "share_at_or_above_real": 0.200554
+     },
+     "per_day": {
+      "coins": 11,
+      "mean_r": 5.57,
+      "p5_r": -11.72,
+      "p95_r": 22.86,
+      "share_at_or_above_real": 0.248535
+     }
+    },
+    "market_SPXUSD": {
+     "signals": 16,
+     "market_days": 9,
+     "trades": 8,
+     "real_total_r": -0.01,
+     "all_twins_total_r": -5.64,
+     "per_signal": {
+      "coins": 11,
+      "mean_r": -2.825,
+      "p5_r": -7.57,
+      "p95_r": 1.92,
+      "share_at_or_above_real": 0.182129
+     },
+     "per_day": {
+      "coins": 9,
+      "mean_r": -2.825,
+      "p5_r": -8.18,
+      "p95_r": 2.53,
+      "share_at_or_above_real": 0.341797
+     }
+    },
+    "market_XAUUSD": {
+     "signals": 15,
+     "market_days": 9,
+     "trades": 7,
+     "real_total_r": 8.34,
+     "all_twins_total_r": -7.5,
+     "per_signal": {
+      "coins": 12,
+      "mean_r": 0.42,
+      "p5_r": -4.9,
+      "p95_r": 5.74,
+      "share_at_or_above_real": 0.003662
+     },
+     "per_day": {
+      "coins": 9,
+      "mean_r": 0.42,
+      "p5_r": -5.37,
+      "p95_r": 6.21,
+      "share_at_or_above_real": 0.001953
+     }
+    }
+   },
+   "rows_changed": [],
+   "orders_moved": [
+    {
+     "ref": "BTCUSD-20260822T1509/BTCUSD_SWING_LONG_20260822_A",
+     "entry_type": "breakout",
+     "as_built": [
+      77321.91,
+      "filled"
+     ],
+     "variant": [
+      77322.0,
+      "filled"
+     ]
+    },
+    {
+     "ref": "SPXUSD-20260827T0752/SPXUSD_intraday_SHORT_20260827_A",
+     "entry_type": "breakout",
+     "as_built": [
+      7638.17,
+      "invalidated"
+     ],
+     "variant": [
+      7657.41,
+      "invalidated"
+     ]
+    },
+    {
+     "ref": "SPXUSD-20260907T0658/SPXUSD_intraday_SHORT_20260907_A",
+     "entry_type": "breakout",
+     "as_built": [
+      7706.99,
+      "expired"
+     ],
+     "variant": [
+      7715.31,
+      "expired"
+     ]
+    }
+   ]
+  },
+  "both": {
+   "label": "both changes",
+   "pullback_entry": "zone_middle",
+   "breakout_trigger": "zone_edge",
+   "accounting": {
+    "rows": 58,
+    "issued": 58,
+    "not_issued": 0,
+    "expired": 27,
+    "filled": 21,
+    "repeat": 5,
+    "invalid_geometry": 3,
+    "invalidated": 2
+   },
+   "groups": {
+    "all_issued": {
+     "rows": 58,
+     "trades": 21,
+     "open": 0,
+     "won": 8,
+     "win_rate_pct": 38.1,
+     "total_gross_r": 21.68,
+     "total_net_r": 19.88,
+     "costs_r": 1.8,
+     "mean_net_r": 0.95,
+     "median_net_r": -0.87,
+     "profit_factor": 2.5,
+     "avg_win_r": 4.14,
+     "avg_loss_r": -1.02,
+     "largest_win_r": 17.32,
+     "largest_loss_r": -1.29,
+     "total_net_without_largest_r": 2.56,
+     "median_hold_hours": 25.0
+    },
+    "pass_checks": {
+     "rows": 42,
+     "trades": 17,
+     "open": 0,
+     "won": 5,
+     "win_rate_pct": 29.4,
+     "total_gross_r": 19.2,
+     "total_net_r": 17.52,
+     "costs_r": 1.68,
+     "mean_net_r": 1.03,
+     "median_net_r": -1.01,
+     "profit_factor": 2.43,
+     "avg_win_r": 5.95,
+     "avg_loss_r": -1.02,
+     "largest_win_r": 17.32,
+     "largest_loss_r": -1.29,
+     "total_net_without_largest_r": 0.2,
+     "median_hold_hours": 25.0
+    },
+    "fail_checks_shadow": {
+     "rows": 16,
+     "trades": 4,
+     "open": 0,
+     "won": 3,
+     "win_rate_pct": 75.0,
+     "total_gross_r": 2.48,
+     "total_net_r": 2.36,
+     "costs_r": 0.12,
+     "mean_net_r": 0.59,
+     "median_net_r": 0.77,
+     "profit_factor": 3.25,
+     "avg_win_r": 1.14,
+     "avg_loss_r": -1.05,
+     "largest_win_r": 1.88,
+     "largest_loss_r": -1.05,
+     "total_net_without_largest_r": 0.48,
+     "median_hold_hours": 42.5
+    },
+    "market_BTCUSD": {
+     "rows": 27,
+     "trades": 13,
+     "open": 0,
+     "won": 4,
+     "win_rate_pct": 30.8,
+     "total_gross_r": 16.22,
+     "total_net_r": 14.53,
+     "costs_r": 1.69,
+     "mean_net_r": 1.12,
+     "median_net_r": -1.04,
+     "profit_factor": 2.52,
+     "avg_win_r": 6.01,
+     "avg_loss_r": -1.06,
+     "largest_win_r": 17.32,
+     "largest_loss_r": -1.29,
+     "total_net_without_largest_r": -2.79,
+     "median_hold_hours": 27.0
+    },
+    "market_BTCUSD_pass_checks": {
+     "rows": 24,
+     "trades": 11,
+     "open": 0,
+     "won": 3,
+     "win_rate_pct": 27.3,
+     "total_gross_r": 16.29,
+     "total_net_r": 14.69,
+     "costs_r": 1.6,
+     "mean_net_r": 1.34,
+     "median_net_r": -1.04,
+     "profit_factor": 2.73,
+     "avg_win_r": 7.72,
+     "avg_loss_r": -1.06,
+     "largest_win_r": 17.32,
+     "largest_loss_r": -1.29,
+     "total_net_without_largest_r": -2.63,
+     "median_hold_hours": 27.0
+    },
+    "market_SPXUSD": {
+     "rows": 16,
+     "trades": 6,
+     "open": 0,
+     "won": 2,
+     "win_rate_pct": 33.3,
+     "total_gross_r": 1.36,
+     "total_net_r": 1.29,
+     "costs_r": 0.07,
+     "mean_net_r": 0.21,
+     "median_net_r": -0.85,
+     "profit_factor": 1.34,
+     "avg_win_r": 2.51,
+     "avg_loss_r": -0.94,
+     "largest_win_r": 3.15,
+     "largest_loss_r": -1.02,
+     "total_net_without_largest_r": -1.86,
+     "median_hold_hours": 48.0
+    },
+    "market_SPXUSD_pass_checks": {
+     "rows": 11,
+     "trades": 5,
+     "open": 0,
+     "won": 1,
+     "win_rate_pct": 20.0,
+     "total_gross_r": -0.53,
+     "total_net_r": -0.59,
+     "costs_r": 0.06,
+     "mean_net_r": -0.12,
+     "median_net_r": -0.87,
+     "profit_factor": 0.84,
+     "avg_win_r": 3.15,
+     "avg_loss_r": -0.94,
+     "largest_win_r": 3.15,
+     "largest_loss_r": -1.02,
+     "total_net_without_largest_r": -3.74,
+     "median_hold_hours": 24.0
+    },
+    "market_XAUUSD": {
+     "rows": 15,
+     "trades": 2,
+     "open": 0,
+     "won": 2,
+     "win_rate_pct": 100.0,
+     "total_gross_r": 4.1,
+     "total_net_r": 4.06,
+     "costs_r": 0.04,
+     "mean_net_r": 2.03,
+     "median_net_r": 2.03,
+     "profit_factor": null,
+     "avg_win_r": 2.03,
+     "avg_loss_r": null,
+     "largest_win_r": 3.42,
+     "largest_loss_r": 0.64,
+     "total_net_without_largest_r": 0.64,
+     "median_hold_hours": 22.0
+    },
+    "market_XAUUSD_pass_checks": {
+     "rows": 7,
+     "trades": 1,
+     "open": 0,
+     "won": 1,
+     "win_rate_pct": 100.0,
+     "total_gross_r": 3.44,
+     "total_net_r": 3.42,
+     "costs_r": 0.02,
+     "mean_net_r": 3.42,
+     "median_net_r": 3.42,
+     "profit_factor": null,
+     "avg_win_r": 3.42,
+     "avg_loss_r": null,
+     "largest_win_r": 3.42,
+     "largest_loss_r": 3.42,
+     "total_net_without_largest_r": 0.0,
+     "median_hold_hours": 25.0
+    },
+    "horizon_intraday": {
+     "rows": 21,
+     "trades": 8,
+     "open": 0,
+     "won": 4,
+     "win_rate_pct": 50.0,
+     "total_gross_r": 3.99,
+     "total_net_r": 2.92,
+     "costs_r": 1.07,
+     "mean_net_r": 0.36,
+     "median_net_r": -0.03,
+     "profit_factor": 1.69,
+     "avg_win_r": 1.79,
+     "avg_loss_r": -1.06,
+     "largest_win_r": 3.42,
+     "largest_loss_r": -1.29,
+     "total_net_without_largest_r": -0.5,
+     "median_hold_hours": 14.5
+    },
+    "horizon_swing": {
+     "rows": 37,
+     "trades": 13,
+     "open": 0,
+     "won": 4,
+     "win_rate_pct": 30.8,
+     "total_gross_r": 17.69,
+     "total_net_r": 16.96,
+     "costs_r": 0.73,
+     "mean_net_r": 1.3,
+     "median_net_r": -1.01,
+     "profit_factor": 2.88,
+     "avg_win_r": 6.5,
+     "avg_loss_r": -1.0,
+     "largest_win_r": 17.32,
+     "largest_loss_r": -1.08,
+     "total_net_without_largest_r": -0.36,
+     "median_hold_hours": 61.0
+    },
+    "entry_breakout": {
+     "rows": 4,
+     "trades": 2,
+     "open": 0,
+     "won": 1,
+     "win_rate_pct": 50.0,
+     "total_gross_r": -0.07,
+     "total_net_r": -0.15,
+     "costs_r": 0.08,
+     "mean_net_r": -0.08,
+     "median_net_r": -0.08,
+     "profit_factor": 0.86,
+     "avg_win_r": 0.89,
+     "avg_loss_r": -1.04,
+     "largest_win_r": 0.89,
+     "largest_loss_r": -1.04,
+     "total_net_without_largest_r": -1.04,
+     "median_hold_hours": 47.5
+    },
+    "entry_market": {
+     "rows": 3,
+     "trades": 3,
+     "open": 0,
+     "won": 3,
+     "win_rate_pct": 100.0,
+     "total_gross_r": 6.54,
+     "total_net_r": 6.26,
+     "costs_r": 0.28,
+     "mean_net_r": 2.09,
+     "median_net_r": 1.88,
+     "profit_factor": null,
+     "avg_win_r": 2.09,
+     "avg_loss_r": null,
+     "largest_win_r": 3.15,
+     "largest_loss_r": 1.23,
+     "total_net_without_largest_r": 3.11,
+     "median_hold_hours": 72.0
+    },
+    "entry_pullback": {
+     "rows": 51,
+     "trades": 16,
+     "open": 0,
+     "won": 4,
+     "win_rate_pct": 25.0,
+     "total_gross_r": 15.21,
+     "total_net_r": 13.77,
+     "costs_r": 1.44,
+     "mean_net_r": 0.86,
+     "median_net_r": -1.02,
+     "profit_factor": 2.13,
+     "avg_win_r": 6.5,
+     "avg_loss_r": -1.02,
+     "largest_win_r": 17.32,
+     "largest_loss_r": -1.29,
+     "total_net_without_largest_r": -3.55,
+     "median_hold_hours": 21.5
+    }
+   },
+   "coin_flip": {
+    "all_issued": {
+     "signals": 58,
+     "market_days": 31,
+     "trades": 21,
+     "real_total_r": 19.88,
+     "all_twins_total_r": -19.83,
+     "per_signal": {
+      "coins": 37,
+      "mean_r": 0.025,
+      "p5_r": -17.61,
+      "p95_r": 17.66,
+      "share_at_or_above_real": 0.025219
+     },
+     "per_day": {
+      "coins": 28,
+      "mean_r": 0.025,
+      "p5_r": -19.54,
+      "p95_r": 19.59,
+      "share_at_or_above_real": 0.046324
+     }
+    },
+    "all_issued_without_largest": {
+     "signals": 57,
+     "market_days": 31,
+     "trades": 20,
+     "real_total_r": 2.56,
+     "all_twins_total_r": -18.54,
+     "per_signal": {
+      "coins": 36,
+      "mean_r": -7.99,
+      "p5_r": -18.56,
+      "p95_r": 2.58,
+      "share_at_or_above_real": 0.050439
+     },
+     "per_day": {
+      "coins": 28,
+      "mean_r": -7.99,
+      "p5_r": -19.57,
+      "p95_r": 3.59,
+      "share_at_or_above_real": 0.068388
+     },
+     "left_out": {
+      "ref": "BTCUSD-20260818T0834/BTCUSD_SWING_LONG_20260818_A",
+      "r_net": 17.32
+     }
+    },
+    "pass_checks": {
+     "signals": 42,
+     "market_days": 26,
+     "trades": 17,
+     "real_total_r": 17.52,
+     "all_twins_total_r": -13.83,
+     "per_signal": {
+      "coins": 26,
+      "mean_r": 1.845,
+      "p5_r": -15.31,
+      "p95_r": 19.0,
+      "share_at_or_above_real": 0.075659
+     },
+     "per_day": {
+      "coins": 20,
+      "mean_r": 1.845,
+      "p5_r": -16.42,
+      "p95_r": 20.11,
+      "share_at_or_above_real": 0.100427
+     }
+    },
+    "pass_checks_without_largest": {
+     "signals": 41,
+     "market_days": 26,
+     "trades": 16,
+     "real_total_r": 0.2,
+     "all_twins_total_r": -12.54,
+     "per_signal": {
+      "coins": 25,
+      "mean_r": -6.17,
+      "p5_r": -16.11,
+      "p95_r": 3.77,
+      "share_at_or_above_real": 0.151318
+     },
+     "per_day": {
+      "coins": 20,
+      "mean_r": -6.17,
+      "p5_r": -16.11,
+      "p95_r": 3.77,
+      "share_at_or_above_real": 0.152019
+     },
+     "left_out": {
+      "ref": "BTCUSD-20260818T0834/BTCUSD_SWING_LONG_20260818_A",
+      "r_net": 17.32
+     }
+    },
+    "market_BTCUSD": {
+     "signals": 27,
+     "market_days": 13,
+     "trades": 13,
+     "real_total_r": 14.53,
+     "all_twins_total_r": -4.53,
+     "per_signal": {
+      "coins": 15,
+      "mean_r": 5.0,
+      "p5_r": -10.95,
+      "p95_r": 20.95,
+      "share_at_or_above_real": 0.24234
+     },
+     "per_day": {
+      "coins": 11,
+      "mean_r": 5.0,
+      "p5_r": -12.26,
+      "p95_r": 22.26,
+      "share_at_or_above_real": 0.288086
+     }
+    },
+    "market_SPXUSD": {
+     "signals": 16,
+     "market_days": 9,
+     "trades": 6,
+     "real_total_r": 1.29,
+     "all_twins_total_r": -7.16,
+     "per_signal": {
+      "coins": 10,
+      "mean_r": -2.935,
+      "p5_r": -7.42,
+      "p95_r": 1.55,
+      "share_at_or_above_real": 0.066406
+     },
+     "per_day": {
+      "coins": 8,
+      "mean_r": -2.935,
+      "p5_r": -7.92,
+      "p95_r": 2.05,
+      "share_at_or_above_real": 0.136719
+     }
+    },
+    "market_XAUUSD": {
+     "signals": 15,
+     "market_days": 9,
+     "trades": 2,
+     "real_total_r": 4.06,
+     "all_twins_total_r": -8.14,
+     "per_signal": {
+      "coins": 12,
+      "mean_r": -2.04,
+      "p5_r": -6.42,
+      "p95_r": 2.34,
+      "share_at_or_above_real": 0.005127
+     },
+     "per_day": {
+      "coins": 9,
+      "mean_r": -2.04,
+      "p5_r": -7.05,
+      "p95_r": 2.97,
+      "share_at_or_above_real": 0.003906
+     }
+    }
+   },
+   "rows_changed": [
+    {
+     "ref": "BTCUSD-20260817T1817/BTCUSD_SWING_LONG_20260817_A",
+     "entry_type": "pullback",
+     "as_built": [
+      "filled",
+      0.9
+     ],
+     "variant": [
+      "expired",
+      null
+     ]
+    },
+    {
+     "ref": "BTCUSD-20260818T0834/BTCUSD_SWING_LONG_20260818_A",
+     "entry_type": "pullback",
+     "as_built": [
+      "filled",
+      18.38
+     ],
+     "variant": [
+      "filled",
+      17.32
+     ]
+    },
+    {
+     "ref": "BTCUSD-20260928T0430/BTCUSD_INTRADAY_SHORT_20260928_A2",
+     "entry_type": "pullback",
+     "as_built": [
+      "filled",
+      0.27
+     ],
+     "variant": [
+      "expired",
+      null
+     ]
+    },
+    {
+     "ref": "BTCUSD-20261116T0644/BTCUSD_SWING_SHORT_20261116_A",
+     "entry_type": "pullback",
+     "as_built": [
+      "filled",
+      4.56
+     ],
+     "variant": [
+      "filled",
+      4.62
+     ]
+    },
+    {
+     "ref": "SPXUSD-20260907T0658/SPXUSD_swing_SHORT_20260907_A",
+     "entry_type": "pullback",
+     "as_built": [
+      "filled",
+      -0.63
+     ],
+     "variant": [
+      "expired",
+      null
+     ]
+    },
+    {
+     "ref": "SPXUSD-20260914T0544/SPXUSD_swing_SHORT_20260914_A",
+     "entry_type": "pullback",
+     "as_built": [
+      "filled",
+      -0.82
+     ],
+     "variant": [
+      "invalidated",
+      null
+     ]
+    },
+    {
+     "ref": "SPXUSD-20260921T0442/SPXUSD_swing_SHORT_20260921_A",
+     "entry_type": "pullback",
+     "as_built": [
+      "filled",
+      -0.84
+     ],
+     "variant": [
+      "filled",
+      -0.87
+     ]
+    },
+    {
+     "ref": "SPXUSD-20260928T0444/SPXUSD_swing_SHORT_20260928_A",
+     "entry_type": "pullback",
+     "as_built": [
+      "filled",
+      -1.0
+     ],
+     "variant": [
+      "filled",
+      -1.01
+     ]
+    },
+    {
+     "ref": "SPXUSD-20261130T0643/SPXUSD_swing_SHORT_20261130_A",
+     "entry_type": "pullback",
+     "as_built": [
+      "filled",
+      -0.73
+     ],
+     "variant": [
+      "filled",
+      -0.84
+     ]
+    },
+    {
+     "ref": "XAUUSD-20260827T0803/XAUUSD_swing_SHORT_20260827_A",
+     "entry_type": "pullback",
+     "as_built": [
+      "filled",
+      2.07
+     ],
+     "variant": [
+      "expired",
+      null
+     ]
+    },
+    {
+     "ref": "XAUUSD-20260907T0710/XAUUSD_swing_SHORT_20260907_A",
+     "entry_type": "pullback",
+     "as_built": [
+      "filled",
+      2.14
+     ],
+     "variant": [
+      "expired",
+      null
+     ]
+    },
+    {
+     "ref": "XAUUSD-20260907T0710/XAUUSD_intraday_SHORT_20260907_A",
+     "entry_type": "pullback",
+     "as_built": [
+      "filled",
+      1.5
+     ],
+     "variant": [
+      "filled",
+      3.42
+     ]
+    },
+    {
+     "ref": "XAUUSD-20260914T0553/XAUUSD_swing_SHORT_20260914_A",
+     "entry_type": "pullback",
+     "as_built": [
+      "filled",
+      0.85
+     ],
+     "variant": [
+      "expired",
+      null
+     ]
+    },
+    {
+     "ref": "XAUUSD-20260921T0456/XAUUSD_intraday_SHORT_20260921_A",
+     "entry_type": "pullback",
+     "as_built": [
+      "filled",
+      0.16
+     ],
+     "variant": [
+      "expired",
+      null
+     ]
+    },
+    {
+     "ref": "XAUUSD-20261116T1348/XAUUSD_intraday_LONG_20261116_A",
+     "entry_type": "pullback",
+     "as_built": [
+      "filled",
+      0.61
+     ],
+     "variant": [
+      "filled",
+      0.64
+     ]
+    },
+    {
+     "ref": "XAUUSD-20261130T0655/XAUUSD_intraday_SHORT_20261130_A",
+     "entry_type": "pullback",
+     "as_built": [
+      "filled",
+      1.01
+     ],
+     "variant": [
+      "expired",
+      null
+     ]
+    }
+   ],
+   "orders_moved": [
+    {
+     "ref": "BTCUSD-20260817T1817/BTCUSD_SWING_LONG_20260817_A",
+     "entry_type": "pullback",
+     "as_built": [
+      63725.08,
+      "filled"
+     ],
+     "variant": [
+      63764.805,
+      "expired"
+     ]
+    },
+    {
+     "ref": "BTCUSD-20260818T0834/BTCUSD_SWING_LONG_20260818_A",
+     "entry_type": "pullback",
+     "as_built": [
+      64092.0,
+      "filled"
+     ],
+     "variant": [
+      64103.93,
+      "filled"
+     ]
+    },
+    {
+     "ref": "BTCUSD-20260818T1053/BTCUSD_SWING_LONG_20260818_A",
+     "entry_type": "pullback",
+     "as_built": [
+      64091.9959,
+      "repeat"
+     ],
+     "variant": [
+      64103.935,
+      "repeat"
+     ]
+    },
+    {
+     "ref": "BTCUSD-20260822T1509/BTCUSD_SWING_LONG_20260822_A",
+     "entry_type": "breakout",
+     "as_built": [
+      77321.91,
+      "filled"
+     ],
+     "variant": [
+      77322.0,
+      "filled"
+     ]
+    },
+    {
+     "ref": "BTCUSD-20260826T2042/BTCUSD_SWING_LONG_20260826_A",
+     "entry_type": "pullback",
+     "as_built": [
+      71057.905,
+      "expired"
+     ],
+     "variant": [
+      71730.805,
+      "expired"
+     ]
+    },
+    {
+     "ref": "BTCUSD-20260826T2107/BTCUSD_SWING_LONG_20260826_A_v2",
+     "entry_type": "pullback",
+     "as_built": [
+      71057.905,
+      "expired"
+     ],
+     "variant": [
+      71730.805,
+      "expired"
+     ]
+    },
+    {
+     "ref": "BTCUSD-20260826T2137/BTCUSD_SWING_LONG_20260826_A_v3",
+     "entry_type": "pullback",
+     "as_built": [
+      71057.905,
+      "repeat"
+     ],
+     "variant": [
+      71730.805,
+      "repeat"
+     ]
+    },
+    {
+     "ref": "BTCUSD-20260826T2153/BTCUSD_SWING_LONG_20260827_A_v4",
+     "entry_type": "pullback",
+     "as_built": [
+      71057.905,
+      "repeat"
+     ],
+     "variant": [
+      71730.805,
+      "repeat"
+     ]
+    },
+    {
+     "ref": "BTCUSD-20260826T2204/BTCUSD_SWING_LONG_20260827_A",
+     "entry_type": "pullback",
+     "as_built": [
+      71057.905,
+      "repeat"
+     ],
+     "variant": [
+      71730.805,
+      "repeat"
+     ]
+    },
+    {
+     "ref": "BTCUSD-20260826T2211/BTCUSD_SWING_LONG_20260827_A",
+     "entry_type": "pullback",
+     "as_built": [
+      68803.465,
+      "expired"
+     ],
+     "variant": [
+      69496.65,
+      "expired"
+     ]
+    },
+    {
+     "ref": "BTCUSD-20260827T0348/BTCUSD_SWING_LONG_20260827_A",
+     "entry_type": "pullback",
+     "as_built": [
+      68803.465,
+      "repeat"
+     ],
+     "variant": [
+      69496.65,
+      "repeat"
+     ]
+    },
+    {
+     "ref": "BTCUSD-20260907T0600/BTCUSD_SWING_LONG_20260907_A",
+     "entry_type": "pullback",
+     "as_built": [
+      69281.815,
+      "expired"
+     ],
+     "variant": [
+      70004.98999999999,
+      "expired"
+     ]
+    },
+    {
+     "ref": "BTCUSD-20260914T0530/BTCUSD_INTRADAY_LONG_20260914_A",
+     "entry_type": "pullback",
+     "as_built": [
+      76989.214,
+      "expired"
+     ],
+     "variant": [
+      77006.57,
+      "expired"
+     ]
+    },
+    {
+     "ref": "BTCUSD-20260928T0430/BTCUSD_INTRADAY_SHORT_20260928_A2",
+     "entry_type": "pullback",
+     "as_built": [
+      84346.52,
+      "filled"
+     ],
+     "variant": [
+      84346.51999999999,
+      "expired"
+     ]
+    },
+    {
+     "ref": "BTCUSD-20261116T0644/BTCUSD_SWING_SHORT_20261116_A",
+     "entry_type": "pullback",
+     "as_built": [
+      65013.58,
+      "filled"
+     ],
+     "variant": [
+      65025.85,
+      "filled"
+     ]
+    },
+    {
+     "ref": "SPXUSD-20260827T0752/SPXUSD_intraday_SHORT_20260827_A",
+     "entry_type": "breakout",
+     "as_built": [
+      7638.17,
+      "invalidated"
+     ],
+     "variant": [
+      7657.41,
+      "invalidated"
+     ]
+    },
+    {
+     "ref": "SPXUSD-20260907T0658/SPXUSD_swing_SHORT_20260907_A",
+     "entry_type": "pullback",
+     "as_built": [
+      7727.39,
+      "filled"
+     ],
+     "variant": [
+      7729.360000000001,
+      "expired"
+     ]
+    },
+    {
+     "ref": "SPXUSD-20260907T0658/SPXUSD_intraday_SHORT_20260907_A",
+     "entry_type": "breakout",
+     "as_built": [
+      7706.99,
+      "expired"
+     ],
+     "variant": [
+      7715.31,
+      "expired"
+     ]
+    },
+    {
+     "ref": "SPXUSD-20260914T0544/SPXUSD_intraday_SHORT_20260914_A",
+     "entry_type": "pullback",
+     "as_built": [
+      7666.38,
+      "expired"
+     ],
+     "variant": [
+      7667.975,
+      "expired"
+     ]
+    },
+    {
+     "ref": "SPXUSD-20260928T0444/SPXUSD_swing_SHORT_20260928_A",
+     "entry_type": "pullback",
+     "as_built": [
+      7734.05,
+      "filled"
+     ],
+     "variant": [
+      7737.57,
+      "filled"
+     ]
+    },
+    {
+     "ref": "XAUUSD-20260827T0803/XAUUSD_swing_SHORT_20260827_A",
+     "entry_type": "pullback",
+     "as_built": [
+      4699.44,
+      "filled"
+     ],
+     "variant": [
+      4706.41,
+      "expired"
+     ]
+    },
+    {
+     "ref": "XAUUSD-20260907T0710/XAUUSD_swing_SHORT_20260907_A",
+     "entry_type": "pullback",
+     "as_built": [
+      4499.23,
+      "filled"
+     ],
+     "variant": [
+      4507.225,
+      "expired"
+     ]
+    },
+    {
+     "ref": "XAUUSD-20260907T0710/XAUUSD_intraday_SHORT_20260907_A",
+     "entry_type": "pullback",
+     "as_built": [
+      4483.55,
+      "filled"
+     ],
+     "variant": [
+      4485.4,
+      "filled"
+     ]
+    },
+    {
+     "ref": "XAUUSD-20260914T0553/XAUUSD_swing_SHORT_20260914_A",
+     "entry_type": "pullback",
+     "as_built": [
+      4442.26,
+      "filled"
+     ],
+     "variant": [
+      4449.95,
+      "expired"
+     ]
+    },
+    {
+     "ref": "XAUUSD-20260914T0553/XAUUSD_intraday_SHORT_20260914_A",
+     "entry_type": "pullback",
+     "as_built": [
+      4420.456,
+      "expired"
+     ],
+     "variant": [
+      4423.48,
+      "expired"
+     ]
+    },
+    {
+     "ref": "XAUUSD-20260921T0456/XAUUSD_intraday_SHORT_20260921_A",
+     "entry_type": "pullback",
+     "as_built": [
+      4414.1,
+      "filled"
+     ],
+     "variant": [
+      4417.0599999999995,
+      "expired"
+     ]
+    },
+    {
+     "ref": "XAUUSD-20260928T0454/XAUUSD_swing_SHORT_20260928_A",
+     "entry_type": "pullback",
+     "as_built": [
+      4285.731,
+      "expired"
+     ],
+     "variant": [
+      4281.9,
+      "expired"
+     ]
+    },
+    {
+     "ref": "XAUUSD-20261012T0500/XAUUSD_swing_SHORT_20261012_A",
+     "entry_type": "pullback",
+     "as_built": [
+      4411.3505000000005,
+      "expired"
+     ],
+     "variant": [
+      4423.1,
+      "expired"
+     ]
+    },
+    {
+     "ref": "XAUUSD-20261019T0550/XAUUSD_swing_SHORT_20261012_A",
+     "entry_type": "pullback",
+     "as_built": [
+      4376.102000000001,
+      "expired"
+     ],
+     "variant": [
+      4383.935,
+      "expired"
+     ]
+    },
+    {
+     "ref": "XAUUSD-20261116T1348/XAUUSD_intraday_LONG_20261116_A",
+     "entry_type": "pullback",
+     "as_built": [
+      3849.46,
+      "filled"
+     ],
+     "variant": [
+      3848.69,
+      "filled"
+     ]
+    },
+    {
+     "ref": "XAUUSD-20261130T0655/XAUUSD_intraday_SHORT_20261130_A",
+     "entry_type": "pullback",
+     "as_built": [
+      3705.41,
+      "filled"
+     ],
+     "variant": [
+      3705.415,
+      "expired"
+     ]
+    }
+   ]
+  }
+ },
+ "withdrawn_trade": {
+  "ref": "BTCUSD-20260817T1817/BTCUSD_SWING_LONG_20260817_A",
+  "withdrawn_at_utc": "2026-08-18T10:01Z",
+  "price_then": 64134.7,
+  "filled_fraction": 0.25,
+  "fill_price": 64029.64,
+  "planned_risk": 1176.08,
+  "as_scored_r_net": 0.9,
+  "cost_r": 0.01,
+  "if_closed_then_r_net": 0.01
+ },
+ "as_of_monthly": {
+  "accounting": {
+   "rows": 17,
+   "issued": 17,
+   "not_issued": 0,
+   "filled": 9,
+   "expired": 3,
+   "open": 2,
+   "invalidated": 1,
+   "invalid_geometry": 2
+  },
+  "groups": {
+   "all_issued": {
+    "rows": 17,
+    "trades": 9,
+    "open": 2,
+    "won": 2,
+    "win_rate_pct": 22.2,
+    "total_gross_r": 0.78,
+    "total_net_r": 0.43,
+    "costs_r": 0.35,
+    "mean_net_r": 0.05,
+    "median_net_r": -1.01,
+    "profit_factor": 1.06,
+    "avg_win_r": 3.86,
+    "avg_loss_r": -1.04,
+    "largest_win_r": 5.08,
+    "largest_loss_r": -1.12,
+    "total_net_without_largest_r": -4.65,
+    "median_hold_hours": 40.0
+   },
+   "pass_checks": {
+    "rows": 10,
+    "trades": 6,
+    "open": 1,
+    "won": 2,
+    "win_rate_pct": 33.3,
+    "total_gross_r": 3.82,
+    "total_net_r": 3.56,
+    "costs_r": 0.26,
+    "mean_net_r": 0.59,
+    "median_net_r": -0.98,
+    "profit_factor": 1.86,
+    "avg_win_r": 3.86,
+    "avg_loss_r": -1.04,
+    "largest_win_r": 5.08,
+    "largest_loss_r": -1.12,
+    "total_net_without_largest_r": -1.52,
+    "median_hold_hours": 44.0
+   },
+   "fail_checks_shadow": {
+    "rows": 7,
+    "trades": 3,
+    "open": 1,
+    "won": 0,
+    "win_rate_pct": 0.0,
+    "total_gross_r": -3.04,
+    "total_net_r": -3.13,
+    "costs_r": 0.09,
+    "mean_net_r": -1.04,
+    "median_net_r": -1.05,
+    "profit_factor": 0.0,
+    "avg_win_r": null,
+    "avg_loss_r": -1.04,
+    "largest_win_r": -1.01,
+    "largest_loss_r": -1.07,
+    "total_net_without_largest_r": -2.12,
+    "median_hold_hours": 9.0
+   },
+   "market_BTCUSD": {
+    "rows": 4,
+    "trades": 4,
+    "open": 0,
+    "won": 1,
+    "win_rate_pct": 25.0,
+    "total_gross_r": 2.12,
+    "total_net_r": 1.82,
+    "costs_r": 0.3,
+    "mean_net_r": 0.45,
+    "median_net_r": -1.07,
+    "profit_factor": 1.56,
+    "avg_win_r": 5.08,
+    "avg_loss_r": -1.09,
+    "largest_win_r": 5.08,
+    "largest_loss_r": -1.12,
+    "total_net_without_largest_r": -3.26,
+    "median_hold_hours": 23.5
+   },
+   "market_BTCUSD_pass_checks": {
+    "rows": 3,
+    "trades": 3,
+    "open": 0,
+    "won": 1,
+    "win_rate_pct": 33.3,
+    "total_gross_r": 3.12,
+    "total_net_r": 2.89,
+    "costs_r": 0.23,
+    "mean_net_r": 0.96,
+    "median_net_r": -1.07,
+    "profit_factor": 2.32,
+    "avg_win_r": 5.08,
+    "avg_loss_r": -1.1,
+    "largest_win_r": 5.08,
+    "largest_loss_r": -1.12,
+    "total_net_without_largest_r": -2.19,
+    "median_hold_hours": 24.0
+   },
+   "market_SPXUSD": {
+    "rows": 7,
+    "trades": 3,
+    "open": 1,
+    "won": 1,
+    "win_rate_pct": 33.3,
+    "total_gross_r": 0.66,
+    "total_net_r": 0.63,
+    "costs_r": 0.03,
+    "mean_net_r": 0.21,
+    "median_net_r": -0.96,
+    "profit_factor": 1.31,
+    "avg_win_r": 2.64,
+    "avg_loss_r": -1.0,
+    "largest_win_r": 2.64,
+    "largest_loss_r": -1.05,
+    "total_net_without_largest_r": -2.01,
+    "median_hold_hours": 48.0
+   },
+   "market_SPXUSD_pass_checks": {
+    "rows": 4,
+    "trades": 2,
+    "open": 0,
+    "won": 1,
+    "win_rate_pct": 50.0,
+    "total_gross_r": 1.7,
+    "total_net_r": 1.68,
+    "costs_r": 0.02,
+    "mean_net_r": 0.84,
+    "median_net_r": 0.84,
+    "profit_factor": 2.75,
+    "avg_win_r": 2.64,
+    "avg_loss_r": -0.96,
+    "largest_win_r": 2.64,
+    "largest_loss_r": -0.96,
+    "total_net_without_largest_r": -0.96,
+    "median_hold_hours": 119.5
+   },
+   "market_XAUUSD": {
+    "rows": 6,
+    "trades": 2,
+    "open": 1,
+    "won": 0,
+    "win_rate_pct": 0.0,
+    "total_gross_r": -2.0,
+    "total_net_r": -2.02,
+    "costs_r": 0.02,
+    "mean_net_r": -1.01,
+    "median_net_r": -1.01,
+    "profit_factor": 0.0,
+    "avg_win_r": null,
+    "avg_loss_r": -1.01,
+    "largest_win_r": -1.01,
+    "largest_loss_r": -1.01,
+    "total_net_without_largest_r": -1.01,
+    "median_hold_hours": 24.5
+   },
+   "market_XAUUSD_pass_checks": {
+    "rows": 3,
+    "trades": 1,
+    "open": 1,
+    "won": 0,
+    "win_rate_pct": 0.0,
+    "total_gross_r": -1.0,
+    "total_net_r": -1.01,
+    "costs_r": 0.01,
+    "mean_net_r": -1.01,
+    "median_net_r": -1.01,
+    "profit_factor": 0.0,
+    "avg_win_r": null,
+    "avg_loss_r": -1.01,
+    "largest_win_r": -1.01,
+    "largest_loss_r": -1.01,
+    "total_net_without_largest_r": 0.0,
+    "median_hold_hours": 40.0
+   },
+   "horizon_intraday": {
+    "rows": 8,
+    "trades": 3,
+    "open": 0,
+    "won": 0,
+    "win_rate_pct": 0.0,
+    "total_gross_r": -3.04,
+    "total_net_r": -3.13,
+    "costs_r": 0.09,
+    "mean_net_r": -1.04,
+    "median_net_r": -1.05,
+    "profit_factor": 0.0,
+    "avg_win_r": null,
+    "avg_loss_r": -1.04,
+    "largest_win_r": -1.01,
+    "largest_loss_r": -1.07,
+    "total_net_without_largest_r": -2.12,
+    "median_hold_hours": 9.0
+   },
+   "horizon_swing": {
+    "rows": 9,
+    "trades": 6,
+    "open": 2,
+    "won": 2,
+    "win_rate_pct": 33.3,
+    "total_gross_r": 3.82,
+    "total_net_r": 3.56,
+    "costs_r": 0.26,
+    "mean_net_r": 0.59,
+    "median_net_r": -0.98,
+    "profit_factor": 1.86,
+    "avg_win_r": 3.86,
+    "avg_loss_r": -1.04,
+    "largest_win_r": 5.08,
+    "largest_loss_r": -1.12,
+    "total_net_without_largest_r": -1.52,
+    "median_hold_hours": 44.0
+   },
+   "entry_breakout": {
+    "rows": 3,
+    "trades": 2,
+    "open": 0,
+    "won": 0,
+    "win_rate_pct": 0.0,
+    "total_gross_r": -2.04,
+    "total_net_r": -2.12,
+    "costs_r": 0.08,
+    "mean_net_r": -1.06,
+    "median_net_r": -1.06,
+    "profit_factor": 0.0,
+    "avg_win_r": null,
+    "avg_loss_r": -1.06,
+    "largest_win_r": -1.05,
+    "largest_loss_r": -1.07,
+    "total_net_without_largest_r": -1.07,
+    "median_hold_hours": 28.5
+   },
+   "entry_pullback": {
+    "rows": 14,
+    "trades": 7,
+    "open": 2,
+    "won": 2,
+    "win_rate_pct": 28.6,
+    "total_gross_r": 2.82,
+    "total_net_r": 2.55,
+    "costs_r": 0.27,
+    "mean_net_r": 0.36,
+    "median_net_r": -1.01,
+    "profit_factor": 1.49,
+    "avg_win_r": 3.86,
+    "avg_loss_r": -1.03,
+    "largest_win_r": 5.08,
+    "largest_loss_r": -1.12,
+    "total_net_without_largest_r": -2.53,
+    "median_hold_hours": 40.0
+   }
+  },
+  "coin_flip_all_issued": {
+   "signals": 17,
+   "market_days": 10,
+   "trades": 9,
+   "real_total_r": 0.43,
+   "all_twins_total_r": -6.7,
+   "per_signal": {
+    "coins": 11,
+    "mean_r": -3.135,
+    "p5_r": -9.28,
+    "p95_r": 3.01,
+    "share_at_or_above_real": 0.219727
+   },
+   "per_day": {
+    "coins": 8,
+    "mean_r": -3.135,
+    "p5_r": -9.21,
+    "p95_r": 2.94,
+    "share_at_or_above_real": 0.222656
+   }
+  },
+  "rows": [
+   {
+    "ref": "BTCUSD#1",
+    "signal_time_utc": "2026-10-01T01:25:57.513255+00:00",
+    "signal_time_source": "run saved, before the as-of day's daily bar closed",
+    "horizon": "swing",
+    "direction": "SHORT",
+    "issued": true,
+    "passes_checks": true,
+    "status": "filled",
+    "r_net": -1.07
+   },
+   {
+    "ref": "BTCUSD#2",
+    "signal_time_utc": "2026-10-01T01:25:57.513255+00:00",
+    "signal_time_source": "run saved, before the as-of day's daily bar closed",
+    "horizon": "intraday",
+    "direction": "SHORT",
+    "issued": true,
+    "passes_checks": false,
+    "status": "filled",
+    "r_net": -1.07
+   },
+   {
+    "ref": "BTCUSD#3",
+    "signal_time_utc": "2026-11-01T03:20:36.319926+00:00",
+    "signal_time_source": "run saved, before the as-of day's daily bar closed",
+    "horizon": "swing",
+    "direction": "SHORT",
+    "issued": true,
+    "passes_checks": true,
+    "status": "filled",
+    "r_net": -1.12
+   },
+   {
+    "ref": "BTCUSD#4",
+    "signal_time_utc": "2026-12-01T09:15:47.568434+00:00",
+    "signal_time_source": "run saved, before the as-of day's daily bar closed",
+    "horizon": "swing",
+    "direction": "SHORT",
+    "issued": true,
+    "passes_checks": true,
+    "status": "filled",
+    "r_net": 5.08
+   },
+   {
+    "ref": "SPXUSD#1",
+    "signal_time_utc": "2026-09-01T07:25:10.962790+00:00",
+    "signal_time_source": "run saved, before the as-of day's daily bar closed",
+    "horizon": "swing",
+    "direction": "SHORT",
+    "issued": true,
+    "passes_checks": true,
+    "status": "filled",
+    "r_net": 2.64
+   },
+   {
+    "ref": "SPXUSD#2",
+    "signal_time_utc": "2026-09-01T07:25:10.962790+00:00",
+    "signal_time_source": "run saved, before the as-of day's daily bar closed",
+    "horizon": "intraday",
+    "direction": "SHORT",
+    "issued": true,
+    "passes_checks": false,
+    "status": "filled",
+    "r_net": -1.05
+   },
+   {
+    "ref": "SPXUSD#3",
+    "signal_time_utc": "2026-10-01T01:38:36.240069+00:00",
+    "signal_time_source": "run saved, before the as-of day's daily bar closed",
+    "horizon": "intraday",
+    "direction": "SHORT",
+    "issued": true,
+    "passes_checks": true,
+    "status": "expired",
+    "r_net": null
+   },
+   {
+    "ref": "SPXUSD#4",
+    "signal_time_utc": "2026-11-01T03:33:20.606917+00:00",
+    "signal_time_source": "run saved, before the as-of day's daily bar closed",
+    "horizon": "swing",
+    "direction": "SHORT",
+    "issued": true,
+    "passes_checks": true,
+    "status": "filled",
+    "r_net": -0.96
+   },
+   {
+    "ref": "SPXUSD#5",
+    "signal_time_utc": "2026-11-01T03:33:20.606917+00:00",
+    "signal_time_source": "run saved, before the as-of day's daily bar closed",
+    "horizon": "intraday",
+    "direction": "LONG",
+    "issued": true,
+    "passes_checks": true,
+    "status": "expired",
+    "r_net": null
+   },
+   {
+    "ref": "SPXUSD#6",
+    "signal_time_utc": "2026-12-01T09:28:31.236317+00:00",
+    "signal_time_source": "run saved, before the as-of day's daily bar closed",
+    "horizon": "swing",
+    "direction": "SHORT",
+    "issued": true,
+    "passes_checks": false,
+    "status": "open",
+    "r_net": null
+   },
+   {
+    "ref": "SPXUSD#7",
+    "signal_time_utc": "2026-12-01T09:28:31.236317+00:00",
+    "signal_time_source": "run saved, before the as-of day's daily bar closed",
+    "horizon": "intraday",
+    "direction": "SHORT",
+    "issued": true,
+    "passes_checks": false,
+    "status": "invalidated",
+    "r_net": null
+   },
+   {
+    "ref": "XAUUSD#1",
+    "signal_time_utc": "2026-10-01T01:50:57.826080+00:00",
+    "signal_time_source": "run saved, before the as-of day's daily bar closed",
+    "horizon": "swing",
+    "direction": "SHORT",
+    "issued": true,
+    "passes_checks": false,
+    "status": "invalid_geometry",
+    "r_net": null
+   },
+   {
+    "ref": "XAUUSD#2",
+    "signal_time_utc": "2026-10-01T01:50:57.826080+00:00",
+    "signal_time_source": "run saved, before the as-of day's daily bar closed",
+    "horizon": "intraday",
+    "direction": "SHORT",
+    "issued": true,
+    "passes_checks": false,
+    "status": "invalid_geometry",
+    "r_net": null
+   },
+   {
+    "ref": "XAUUSD#3",
+    "signal_time_utc": "2026-11-01T03:43:23.998562+00:00",
+    "signal_time_source": "run saved, before the as-of day's daily bar closed",
+    "horizon": "swing",
+    "direction": "SHORT",
+    "issued": true,
+    "passes_checks": true,
+    "status": "filled",
+    "r_net": -1.01
+   },
+   {
+    "ref": "XAUUSD#4",
+    "signal_time_utc": "2026-11-01T03:43:23.998562+00:00",
+    "signal_time_source": "run saved, before the as-of day's daily bar closed",
+    "horizon": "intraday",
+    "direction": "LONG",
+    "issued": true,
+    "passes_checks": true,
+    "status": "expired",
+    "r_net": null
+   },
+   {
+    "ref": "XAUUSD#5",
+    "signal_time_utc": "2026-12-01T09:39:20.613771+00:00",
+    "signal_time_source": "run saved, before the as-of day's daily bar closed",
+    "horizon": "swing",
+    "direction": "SHORT",
+    "issued": true,
+    "passes_checks": true,
+    "status": "open",
+    "r_net": null
+   },
+   {
+    "ref": "XAUUSD#6",
+    "signal_time_utc": "2026-12-01T09:39:20.613771+00:00",
+    "signal_time_source": "run saved, before the as-of day's daily bar closed",
+    "horizon": "intraday",
+    "direction": "LONG",
+    "issued": true,
+    "passes_checks": false,
+    "status": "filled",
+    "r_net": -1.01
+   }
+  ]
+ },
+ "test1": {
+  "runs": 14,
+  "dates": 14,
+  "status": {
+   "VERDICT": 14,
+   "TIE": 0,
+   "NO_VERDICT": 0,
+   "PENDING": 0,
+   "UNSCOREABLE": 0
+  },
+  "mean": {
+   "model, as stated": {
+    "brier": 0.46455714285714284,
+    "log": 0.8037311863602985
+   },
+   "model, can-win only": {
+    "brier": 0.44220245469727093,
+    "log": 0.6654822634216427
+   },
+   "fair game": {
+    "brier": 0.3096938532788434,
+    "log": 0.4799781769895152
+   },
+   "closest level": {
+    "brier": 0.5049206349206349,
+    "log": 0.9521898919696569
+   },
+   "uniform": {
+    "brier": 0.7023809523809524,
+    "log": 1.2219046054331586
+   }
+  },
+  "mass_cannot_win": 0.1257142857142857,
+  "tests": {
+   "model, as stated|fair game|brier": {
+    "mean_diff": 0.15486328957829945,
+    "dates": 14,
+    "dates_better": 3,
+    "dates_worse": 11,
+    "p_sign_test": 0.9935302734375,
+    "p_better": 0.9381103515625,
+    "p_worse": 0.06195068359375
+   },
+   "model, as stated|fair game|log": {
+    "mean_diff": 0.32375300937078316,
+    "dates": 14,
+    "dates_better": 3,
+    "dates_worse": 11,
+    "p_sign_test": 0.9935302734375,
+    "p_better": 0.99456787109375,
+    "p_worse": 0.0054931640625
+   },
+   "model, as stated|closest level|brier": {
+    "mean_diff": -0.04036349206349205,
+    "dates": 14,
+    "dates_better": 6,
+    "dates_worse": 8,
+    "p_sign_test": 0.78802490234375,
+    "p_better": 0.38690185546875,
+    "p_worse": 0.6131591796875
+   },
+   "model, as stated|closest level|log": {
+    "mean_diff": -0.1484587056093584,
+    "dates": 14,
+    "dates_better": 6,
+    "dates_worse": 8,
+    "p_sign_test": 0.78802490234375,
+    "p_better": 0.24969482421875,
+    "p_worse": 0.7503662109375
+   },
+   "model, as stated|uniform|brier": {
+    "mean_diff": -0.23782380952380958,
+    "dates": 14,
+    "dates_better": 10,
+    "dates_worse": 4,
+    "p_sign_test": 0.08978271484375,
+    "p_better": 0.01177978515625,
+    "p_worse": 0.98828125
+   },
+   "model, as stated|uniform|log": {
+    "mean_diff": -0.41817341907286026,
+    "dates": 14,
+    "dates_better": 11,
+    "dates_worse": 2,
+    "p_sign_test": 0.01123046875,
+    "p_better": 0.0029296875,
+    "p_worse": 0.9971923828125
+   }
+  },
+  "lead": {
+   "hits": 9.0,
+   "n": 14,
+   "k": 9,
+   "model, as stated": {
+    "expected": 8.36,
+    "p_at_least": 0.47646464378599074,
+    "p_two_sided": 0.7901899364905838
+   },
+   "model, can-win only": {
+    "expected": 9.600066152345002,
+    "p_at_least": 0.7461760386897841,
+    "p_two_sided": 0.7721197601314862
+   },
+   "fair game": {
+    "expected": 8.699378736458543,
+    "p_at_least": 0.5554955097228637,
+    "p_two_sided": 0.9999999999999998
+   },
+   "closest level": {
+    "expected": 7.944444444444444,
+    "p_at_least": 0.3763652308848332,
+    "p_two_sided": 0.7610943917052359
+   },
+   "uniform": {
+    "expected": 4.166666666666666,
+    "p_at_least": 0.007579969171524921,
+    "p_two_sided": 0.007579969171524921
+   }
+  },
+  "median_verdict_days": 6.5,
+  "shared_credit_mean": {
+   "model, as stated": {
+    "brier": 0.2924142857142857,
+    "log": 1.2794295984164548
+   },
+   "model, can-win only": {
+    "brier": 0.2905479947403024,
+    "log": 1.261682358466562
+   },
+   "fair game": {
+    "brier": 0.1704324902231942,
+    "log": 1.1110033098999152
+   },
+   "closest level": {
+    "brier": 0.21726778365667254,
+    "log": 1.2103933804066198
+   },
+   "uniform": {
+    "brier": 0.22619047619047622,
+    "log": 1.2219046054331586
+   }
+  },
+  "shared_credit_tests": {
+   "model, as stated|fair game|brier": {
+    "mean_diff": 0.12198179549109153,
+    "dates": 14,
+    "dates_better": 5,
+    "dates_worse": 9,
+    "p_sign_test": 0.91021728515625,
+    "p_better": 0.95477294921875,
+    "p_worse": 0.0452880859375
+   },
+   "model, as stated|closest level|brier": {
+    "mean_diff": 0.07514650205761318,
+    "dates": 14,
+    "dates_better": 4,
+    "dates_worse": 10,
+    "p_sign_test": 0.9713134765625,
+    "p_better": 0.92364501953125,
+    "p_worse": 0.076416015625
+   },
+   "model, as stated|uniform|brier": {
+    "mean_diff": 0.06622380952380952,
+    "dates": 14,
+    "dates_better": 7,
+    "dates_worse": 7,
+    "p_sign_test": 0.604736328125,
+    "p_better": 0.8602294921875,
+    "p_worse": 0.139892578125
+   }
+  }
+ },
+ "blind": {
+  "runs": 12,
+  "dates": 4,
+  "status": {
+   "VERDICT": 12,
+   "TIE": 0,
+   "NO_VERDICT": 0,
+   "PENDING": 0,
+   "UNSCOREABLE": 0
+  },
+  "mean": {
+   "model, as stated": {
+    "brier": 0.7673,
+    "log": 1.3103755142644358
+   },
+   "model, can-win only": {
+    "brier": 0.7624829780197797,
+    "log": 1.1161281530715885
+   },
+   "fair game": {
+    "brier": 0.6023759022720515,
+    "log": 0.9399666364123981
+   },
+   "closest level": {
+    "brier": 0.7509722222222223,
+    "log": 1.307019255694038
+   },
+   "uniform": {
+    "brier": 0.7152777777777778,
+    "log": 1.2664268309316487
+   }
+  },
+  "mass_cannot_win": 0.16833333333333333,
+  "tests": {
+   "model, as stated|fair game|brier": {
+    "mean_diff": 0.22063604296442516,
+    "dates": 4,
+    "dates_better": 0,
+    "dates_worse": 4,
+    "p_sign_test": 1.0,
+    "p_better": 1.0,
+    "p_worse": 0.0625
+   },
+   "model, as stated|fair game|log": {
+    "mean_diff": 0.4334679632881142,
+    "dates": 4,
+    "dates_better": 0,
+    "dates_worse": 4,
+    "p_sign_test": 1.0,
+    "p_better": 1.0,
+    "p_worse": 0.0625
+   },
+   "model, as stated|closest level|brier": {
+    "mean_diff": -0.01777500000000004,
+    "dates": 4,
+    "dates_better": 1,
+    "dates_worse": 3,
+    "p_sign_test": 0.9375,
+    "p_better": 0.5,
+    "p_worse": 0.5625
+   },
+   "model, as stated|closest level|log": {
+    "mean_diff": -0.03852752696851314,
+    "dates": 4,
+    "dates_better": 2,
+    "dates_worse": 2,
+    "p_sign_test": 0.6875,
+    "p_better": 0.4375,
+    "p_worse": 0.625
+   },
+   "model, as stated|uniform|brier": {
+    "mean_diff": 0.035037499999999944,
+    "dates": 4,
+    "dates_better": 2,
+    "dates_worse": 2,
+    "p_sign_test": 0.6875,
+    "p_better": 0.5625,
+    "p_worse": 0.5
+   },
+   "model, as stated|uniform|log": {
+    "mean_diff": 0.027877050659751615,
+    "dates": 4,
+    "dates_better": 2,
+    "dates_worse": 2,
+    "p_sign_test": 0.6875,
+    "p_better": 0.5625,
+    "p_worse": 0.5
+   }
+  },
+  "lead": {
+   "hits": 5.0,
+   "n": 12,
+   "k": 5,
+   "model, as stated": {
+    "expected": 6.98,
+    "p_at_least": 0.9277108686494734,
+    "p_two_sided": 0.25371798984063376
+   },
+   "model, can-win only": {
+    "expected": 8.522588050653978,
+    "p_at_least": 0.9942848256403705,
+    "p_two_sided": 0.041308087129198076
+   },
+   "fair game": {
+    "expected": 6.27289685259155,
+    "p_at_least": 0.8770124722005841,
+    "p_two_sided": 0.5152974913068078
+   },
+   "closest level": {
+    "expected": 4.6,
+    "p_at_least": 0.5160932098765433,
+    "p_two_sided": 1.0
+   },
+   "uniform": {
+    "expected": 3.4166666666666665,
+    "p_at_least": 0.23626030815972227,
+    "p_two_sided": 0.3387993706597223
+   }
+  },
+  "median_verdict_days": 21.5,
+  "shared_credit_mean": {
+   "model, as stated": {
+    "brier": 0.6681333333333334,
+    "log": 1.3511363338297542
+   },
+   "model, can-win only": {
+    "brier": 0.6681333333333334,
+    "log": 1.3511363338297542
+   },
+   "fair game": {
+    "brier": 0.3706543573960083,
+    "log": 0.9187412725894356
+   },
+   "closest level": {
+    "brier": 0.6269965277777778,
+    "log": 1.3401148370666152
+   },
+   "uniform": {
+    "brier": 0.576388888888889,
+    "log": 1.2664268309316487
+   }
+  },
+  "shared_credit_tests": {
+   "model, as stated|fair game|brier": {
+    "mean_diff": 0.3130502549095379,
+    "dates": 4,
+    "dates_better": 0,
+    "dates_worse": 4,
+    "p_sign_test": 1.0,
+    "p_better": 1.0,
+    "p_worse": 0.0625
+   },
+   "model, as stated|closest level|brier": {
+    "mean_diff": 0.03581874999999999,
+    "dates": 4,
+    "dates_better": 2,
+    "dates_worse": 2,
+    "p_sign_test": 0.6875,
+    "p_better": 0.6875,
+    "p_worse": 0.375
+   },
+   "model, as stated|uniform|brier": {
+    "mean_diff": 0.09232916666666663,
+    "dates": 4,
+    "dates_better": 2,
+    "dates_worse": 2,
+    "p_sign_test": 0.6875,
+    "p_better": 0.8125,
+    "p_worse": 0.25
+   }
+  }
+ },
+ "problems": []
+}

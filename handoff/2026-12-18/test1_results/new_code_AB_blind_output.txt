@@ -1,0 +1,164 @@
+⏳ 4 run(s) for BTCUSD, earliest 2026-03-03 — bars from snapshot /Volumes/ATM_project/claude-scratch/elliott-public-repo/data_snapshot/test1/BTCUSD_1d.parquet
+  ✓ 904 daily bars (2024-06-26 → 2026-12-16)
+
+  LEGACY SCORING (each count against its own two levels) — kept for comparison.
+  Its Brier and calibration treat alternatives that exclude each other as
+  independent bets; the EXCLUSIVE SCORING at the end is the fair test.
+
+════════════════════════════════════════════════════════════════════════════════════════════════
+  SCENARIO OUTCOMES — 14 scenario(s) from 4 run(s) across 4 as-of date(s)
+════════════════════════════════════════════════════════════════════════════════════════════════
+  CONFIRMED: 6   INVALIDATED: 4   UNRESOLVED: 4
+  ⚠ 1 scenario(s) put BOTH levels on the same side of spot (7%) — no race to win: the nearer level is reached first by construction, whichever way the count was going.
+    1 of them resolved, 1 in the nearer level's favour. Dropped from the symmetric-races subset below.
+
+as_of       id    prob bias      →conf   →inv  asym baseline    outcome     days
+  ────────────────────────────────────────────────────────────────────────────────────────────
+2026-03-03  A      62% BEARISH    5.7%  12.0%   2.1 CONFIRMED   CONFIRMED      1 ✓
+2026-03-03  B      20% BULLISH   43.3%  28.1%   1.5 INVALIDATED UNRESOLVED     — 
+2026-03-03  C      18% BEARISH   12.0%  84.8%   7.0 CONFIRMED   CONFIRMED     94 ✓
+2026-04-01  A      60% BEARISH   11.8%  43.8%   3.7 CONFIRMED   CONFIRMED     65 ✓
+2026-04-01  C      20% BEARISH   19.2%  46.9%   2.4 CONFIRMED   UNRESOLVED     — 
+2026-04-01  B      11% NEUTRAL   46.9%  27.9%   1.7 INVALIDATED UNRESOLVED     — 
+2026-04-01  D       9% BULLISH   10.0%  11.8%   1.2 CONFIRMED   CONFIRMED     13 ✓
+2026-05-01  A      58% BEARISH   16.2%   1.7%   9.7 INVALIDATED INVALIDATED    3 ✓
+2026-05-01  C      25% BEARISH   23.2%   1.7%  13.8 INVALIDATED INVALIDATED    3 ✓
+2026-05-01  B      12% BEARISH   23.2%  37.2%   1.6 CONFIRMED   CONFIRMED     35 ✓
+2026-05-01  D       5% BULLISH   25.2%  23.2%   1.1 INVALIDATED INVALIDATED   35 ✓
+2026-06-01  A      55% BULLISH   16.1%  17.1%   1.1 CONFIRMED   INVALIDATED    4 ✗
+2026-06-01  B      27% BEARISH   18.6%  37.2%   2.0 CONFIRMED   CONFIRMED     30 ✓
+2026-06-01  C      18% BULLISH   77.0%  31.1%   2.5 INVALIDATED UNRESOLVED     — 
+
+────────────────────────────────────────────────────────────────────────────────────────────────
+  LEAD SCENARIO — when the run commits to a primary count, does it play out?
+
+  confirmed        2/4  (50%)
+  mean stated      59%   → overconfident by 9 pts
+  geometry alone   would have called 3/4 of these confirmations
+    2026-03-03  A  62% BEARISH  → CONFIRMED   in   1d  ✓
+    2026-04-01  A  60% BEARISH  → CONFIRMED   in  65d  ✓
+    2026-05-01  A  58% BEARISH  → INVALIDATED in   3d  ✗
+    2026-06-01  A  55% BULLISH  → INVALIDATED in   4d  ✗
+
+────────────────────────────────────────────────────────────────────────────────────────────────
+  CALIBRATION — does a stated probability mean anything?
+
+  stated          n  confirmed  realised   deviation
+  0-20%           4          3       75%   +65 pts vs bucket midpoint
+  20-40%          2          1       50%   +20 pts vs bucket midpoint
+  40-60%          2          0        0%   -50 pts vs bucket midpoint
+  60-80%          2          2      100%   +30 pts vs bucket midpoint
+
+────────────────────────────────────────────────────────────────────────────────────────────────
+  BRIER SCORES — probabilistic, lower is better
+
+  model (stated probability)      0.382
+  geometry (distance split)       0.114
+  climatology (always 60%)        0.240
+  skill vs geometry              -2.339   (WORSE than the reference)
+  skill vs climatology           -0.590   (WORSE than the reference)
+
+  n=10 independent event(s), base rate 60% confirmed.
+  ⚠ n=10 is far below what any of these numbers need. Directional only.
+
+────────────────────────────────────────────────────────────────────────────────────────────────
+  SYMMETRIC RACES ONLY (asymmetry <= 1.5x, opposite sides of spot) — 3/10 scenario(s)
+
+  baseline 2/3 (67%)    model 1/3 (33%)
+  ⚠ n=3 is too small to conclude anything. Treat as directional only.
+
+  Median days to resolution: 30  (range 1–94)
+
+════════════════════════════════════════════════════════════════════════════════════════════════
+  TARGET RACES — did price reach the projection before the count broke?
+════════════════════════════════════════════════════════════════════════════════════════════════
+  INVALIDATED: 21   TARGET_HIT: 7   UNRESOLVED: 23
+
+  targets reached first     7/28  (25%)
+  driftless random walk     7.5/28  (27%)   ← gambler's ruin on the same two barriers
+  edge                      -1.6 percentage points   (z = -0.23, not significant)
+
+  The null is exact, not fitted: for a driftless walk the chance of touching a
+  barrier at distance a before one at distance b is b/(a+b). A count carrying real
+  information should beat it; matching it means the projection added nothing the
+  two distances did not already imply.
+
+  By the count's own confidence:
+  stated          n  reached   actual  rand-walk    edge      z
+  0-20%           9        4      44%        34%  +10.4  +0.75
+  20-40%          5        0       0%         3%   -2.7  -0.38
+  40-60%          6        0       0%        22%  -22.0  -1.66
+  60-101%         8        3      38%        37%   +0.7  +0.05
+
+  By projection distance:
+  <=10% away      3        2      67%        59%   +7.5  +0.27
+  > 10% away     25        5      20%        23%   -2.7  -0.37
+
+  ⚠ n=28 — directional only.
+
+════════════════════════════════════════════════════════════════════════════════════════════════
+  EXCLUSIVE SCORING — the counts race each other; the first one the market confirms
+  wins (a count is out once its invalidation trades before its confirmation)
+════════════════════════════════════════════════════════════════════════════════════════════════
+  4 run(s) on 4 date(s): 4 with one winner, 0 split, 0 without a winner in 180d, 0 still open, 0 unscoreable
+
+  as_of             arm  K  winner     day  main count   fair  Brier: model  fair  unif   log: model  fair
+  ──────────────────────────────────────────────────────────────────────────────────────────────
+  2026-03-03             3  A 62%        1  A 62% ✓       68%         0.217 0.208 0.667         0.48  0.39
+  2026-04-01             4  D 9%        13  A 60% ✗       46%         1.240 0.424 0.750         2.41  0.62
+  2026-05-01             4  B 12%       35  A 58% ✗        9%         1.176 0.538 0.750         2.12  0.82
+  2026-06-01             3  B 27%       30  A 55% ✗       52%         0.868 0.545 0.667         1.31  0.75
+
+  SCORES over 4 run(s) on 4 date(s) — lower is better
+  forecaster               Brier     log
+  model, as stated         0.875   1.579
+  model, can-win only      0.947   1.358
+  fair game                0.429   0.643
+  closest level            0.802   1.364
+  uniform                  0.708   1.242
+  ('can-win only' rescales the model's numbers to the counts that can still be
+   confirmed first; on average 19.0% of its stated probability sat on counts that cannot.
+   Fair game on log prices instead of prices: Brier 0.463.)
+
+  PAIRED TESTS, one difference per date. Brier first, log score in brackets.
+  p = exact one-sided sign-flip test (randomisation over dates).
+                        vs               model better on     p(model better)   p(baseline better)
+  model, as stated      fair game             0 of 4          1.000 [1.000]      0.062 [0.062]
+  model, as stated      closest level         2 of 4          0.625 [0.625]      0.438 [0.438]
+  model, as stated      uniform               1 of 4          0.812 [0.875]      0.250 [0.188]
+  model, can-win only   fair game             1 of 4          0.938 [0.938]      0.125 [0.125]
+  model, can-win only   closest level         2 of 4          0.625 [0.500]      0.438 [0.562]
+  model, can-win only   uniform               1 of 4          0.812 [0.688]      0.250 [0.375]
+
+  MAIN COUNT FIRST — was the count rated highest the one the market confirmed first?
+    confirmed first          1 of 4  (25%)
+    model, as stated         expects  2.4 ( 59%)   P(>= 1) = 0.971   two-sided p = 0.31
+    model, can-win only      expects  3.0 ( 74%)   P(>= 1) = 0.997   two-sided p = 0.05
+    fair game                expects  1.7 ( 44%)   P(>= 1) = 0.924   two-sided p = 0.59
+    closest level            expects  1.8 ( 45%)   P(>= 1) = 0.923   two-sided p = 0.60
+    uniform                  expects  1.2 ( 29%)   P(>= 1) = 0.750   two-sided p = 1.00
+    (exact Poisson-binomial: each date its own chance; for the model's two readings
+     the two-sided p asks whether its numbers are right, for a baseline whether
+     the main count beat it.)
+
+  CALIBRATION — every count, by its stated probability
+  stated      n   won  realised  mean stated  fair game
+  0-20%       6     2       33%          12%        30%
+  20-40%      4     1       25%          23%        12%
+  40-60%      2     0        0%          56%        31%
+  60-80%      2     1       50%          61%        57%
+
+  The winner was known after 1-35 days (median 30).
+
+  ROBUSTNESS — shared credit: the point split among every count that won its own race
+  (4 run(s) on 4 date(s) scored, 0 still open)
+    model, as stated      Brier 0.608   log 1.496
+    model, can-win only   Brier 0.608   log 1.496
+    fair game             Brier 0.192   log 0.801   model (as stated) better on 0 of 4 dates, p = 1.000 (baseline better: 0.062)
+    closest level         Brier 0.506   log 1.317   model (as stated) better on 1 of 4 dates, p = 0.875 (baseline better: 0.188)
+    uniform               Brier 0.458   log 1.242   model (as stated) better on 2 of 4 dates, p = 0.812 (baseline better: 0.250)
+
+  THE LEGACY BRIER'S HANDICAP: the best legacy Brier any forecaster whose numbers
+  add up to 100% could reach on these runs, even knowing every outcome in advance,
+  is 0.100; the legacy constant ('always 60%') scored 0.240.
+  📁 Exclusive scoring written to /Volumes/ATM_project/claude-scratch/elliott-public-repo/test1_results/AB_blind_exclusive.json

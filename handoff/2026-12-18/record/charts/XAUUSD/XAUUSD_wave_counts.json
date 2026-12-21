@@ -1,0 +1,1016 @@
+{
+  "symbol": "XAUUSD",
+  "tf_order": [
+    "3M",
+    "1M",
+    "1W",
+    "1D",
+    "4H",
+    "30m"
+  ],
+  "scenarios": {
+    "A": {
+      "label": "Supercycle (II) Zigzag \u2014 30m Shows (iv) Wave a as a Three to 3731.3, Flat b Toward 3625\u20133560, c to 3832\u20133878",
+      "direction_bias": "BEARISH",
+      "wave_counts": [
+        {
+          "timeframe": "3M",
+          "degree": "Supercycle",
+          "probability_pct": 55,
+          "pivots": [
+            {
+              "label": "0",
+              "price": 5586.2,
+              "date": "2026-03-31"
+            },
+            {
+              "label": "A",
+              "price": 3955.4,
+              "date": "2026-06-30"
+            },
+            {
+              "label": "B",
+              "price": 4755.0,
+              "date": "2026-09-30"
+            },
+            {
+              "label": "C",
+              "price": 3683.9,
+              "date": "2026-12-31"
+            }
+          ],
+          "pattern_type": "Zigzag (5-3-5)",
+          "wave_position_detail": "Supercycle (I) ran 1615.1 (2022-12-31) \u2192 5586.2 (2026-03-31). Supercycle (II) is unfolding as a 5-3-5 zigzag. A = 5586.2\u21923955.4 (2026-06-30), 1630.8 points. B = 3955.4\u21924755.0 (2026-09-30), a 0.49 retrace. C has run from 4755.0 to 3683.9 so far (1071.1 points, 0.657\u00d7A), with the 4259.0 Q4 internal lower high marking its wave 2. C is roughly 75\u201380% complete toward the 3600\u20133473 cluster.",
+          "wave_completion_pct": 78,
+          "fibonacci_targets": [
+            "C=0.618A: 4755.0\u22120.618\u00d71630.8 = 3747.2 (exceeded)",
+            "0.5 retrace of (I): 5586.2\u22120.5\u00d73971.1 = 3600.6",
+            "C=0.786A: 4755.0\u22121281.8 = 3473.2 (confluent with the 3485.6 pivot)",
+            "C=A: 4755.0\u22121630.8 = 3124.2 (extension risk)"
+          ],
+          "ew_rule_violations": "none",
+          "wave_continuation": {
+            "basis_wave_start_price": 5586.2,
+            "basis_wave_end_price": 3955.4,
+            "projection_origin_price": 4755.0,
+            "extending_probability_pct": 75,
+            "targets": [
+              {
+                "price": 3747.17,
+                "ext_ratio": "0.618",
+                "stated_price": 3747.2
+              },
+              {
+                "price": 3473.19,
+                "ext_ratio": "0.786",
+                "stated_price": 3473.2
+              },
+              {
+                "price": 3124.2,
+                "ext_ratio": "1.0",
+                "stated_price": null
+              }
+            ],
+            "invalidation_price": 4259.0
+          }
+        },
+        {
+          "timeframe": "1M",
+          "degree": "Supercycle",
+          "probability_pct": 55,
+          "pivots": [
+            {
+              "label": "0",
+              "price": 5586.2,
+              "date": "2026-03-31"
+            },
+            {
+              "label": "A",
+              "price": 3955.4,
+              "date": "2026-06-30"
+            },
+            {
+              "label": "B",
+              "price": 4755.0,
+              "date": "2026-09-30"
+            },
+            {
+              "label": "C",
+              "price": 3683.9,
+              "date": "2026-12-31"
+            }
+          ],
+          "pattern_type": "Zigzag (5-3-5)",
+          "wave_position_detail": "Supercycle (I) ran from 1615.1 (2022-12) to 5586.2 (the 2026-01 blow-off month, a 6.08M-volume shooting star). Supercycle (II) is a 5-3-5 zigzag. A runs 5586.2\u21923955.4 (Q2 2026), 1630.8 points. B runs 3955.4\u21924755.0 (Q3 2026), a 0.49 retrace. C runs from 4755.0 through the 4259.0 internal lower high to 3683.9 now: 1071.1 points so far, or 0.657\u00d7A. The monthly view adds no new subdivision; C is in its third-wave thrust and about 78% complete.",
+          "wave_completion_pct": 78,
+          "fibonacci_targets": [
+            "C=0.618A: 4755.0\u22121007.8=3747.2 (exceeded)",
+            "0.5 of (I): 5586.2\u22121985.6=3600.6",
+            "C=0.786A: 4755.0\u22121281.8=3473.2",
+            "C=A: 4755.0\u22121630.8=3124.2 (extension risk)"
+          ],
+          "ew_rule_violations": "none",
+          "wave_continuation": {
+            "basis_wave_start_price": 5586.2,
+            "basis_wave_end_price": 3955.4,
+            "projection_origin_price": 4755.0,
+            "extending_probability_pct": 75,
+            "targets": [
+              {
+                "price": 3473.19,
+                "ext_ratio": "0.786",
+                "stated_price": 3473.2
+              },
+              {
+                "price": 3124.2,
+                "ext_ratio": "1.0",
+                "stated_price": null
+              }
+            ],
+            "invalidation_price": 4259.0
+          }
+        },
+        {
+          "timeframe": "1W",
+          "degree": "Primary",
+          "probability_pct": 45,
+          "pivots": [
+            {
+              "label": "0",
+              "price": 5586.2,
+              "date": "2026-03-31"
+            },
+            {
+              "label": "A",
+              "price": 3955.4,
+              "date": "2026-06-29"
+            },
+            {
+              "label": "B",
+              "price": 4755.0,
+              "date": "2026-08-24"
+            },
+            {
+              "label": "i",
+              "price": 4329.2,
+              "date": "2026-08-31"
+            },
+            {
+              "label": "ii",
+              "price": 4488.8,
+              "date": "2026-09-07"
+            },
+            {
+              "label": "iii",
+              "price": 3425.2,
+              "date": "2026-11-23"
+            },
+            {
+              "label": "iv",
+              "price": 3731.3,
+              "date": "2026-11-30"
+            }
+          ],
+          "pattern_type": "Zigzag (5-3-5)",
+          "wave_position_detail": "Supercycle (II) zigzag. A = 5586.2\u21923955.4 (2026-06-29), B = 4755.0 (2026-08-24). The weekly chart subdivides C (4755.0\u2192now) at Primary degree. (i) = 4329.2 (2026-08-31), 425.8 points. (ii) = 4488.8 (2026-09-07), a 0.37 retrace. (iii) = 4488.8\u21923425.2 (2026-11-23), 1063.6 points = 2.50\u00d7(i), with peak volume of 1,108,843 on 2026-11-16. (iv) is in progress from 3425.2, at 3731.3 high so far, with a ceiling at the 3879.3 pivot / 0.382 retrace of (iii) at 3831.5. (v) remains. C currently = 1329.8 = 0.815\u00d7A. The 3473.2 (0.786A) and 3600.6 targets were already exceeded intraweek.",
+          "wave_completion_pct": 82,
+          "fibonacci_targets": [
+            "(iii) = 2.50\u00d7(i): 4488.8\u22121063.6 = 3425.2 (actual low)",
+            "(iv) at 0.382 of (iii): 3425.2+406.3 = 3831.5; at 0.236: 3676.2 (already reached)",
+            "(v) = (i) from (iv) high 3731.3: 3731.3\u2212425.8 = 3305.5",
+            "C = A: 4755.0\u22121630.8 = 3124.2",
+            "(v) = 1.618\u00d7(i) from 3731.3: 3731.3\u2212688.9 = 3042.4 (outer limit)"
+          ],
+          "ew_rule_violations": "none. (iii) at 1063.6 is the longest wave. (iv) must not exceed the (i) low at 4329.2.",
+          "wave_continuation": {
+            "basis_wave_start_price": 4755.0,
+            "basis_wave_end_price": 4329.2,
+            "projection_origin_price": 3731.3,
+            "extending_probability_pct": 60,
+            "targets": [
+              {
+                "price": 3305.5,
+                "ext_ratio": "1.0",
+                "stated_price": null
+              },
+              {
+                "price": 3042.36,
+                "ext_ratio": "1.618",
+                "stated_price": 3042.4
+              }
+            ],
+            "invalidation_price": 3879.3
+          }
+        },
+        {
+          "timeframe": "1D",
+          "degree": "Intermediate",
+          "probability_pct": 43,
+          "pivots": [
+            {
+              "label": "0",
+              "price": 5586.2,
+              "date": "2026-03-31"
+            },
+            {
+              "label": "A",
+              "price": 3955.4,
+              "date": "2026-06-29"
+            },
+            {
+              "label": "B",
+              "price": 4755.0,
+              "date": "2026-08-24"
+            },
+            {
+              "label": "(i)",
+              "price": 4329.2,
+              "date": "2026-08-31"
+            },
+            {
+              "label": "(ii)",
+              "price": 4488.8,
+              "date": "2026-09-08"
+            },
+            {
+              "label": "i",
+              "price": 4273.3,
+              "date": "2026-09-16"
+            },
+            {
+              "label": "ii",
+              "price": 4439.8,
+              "date": "2026-09-18"
+            },
+            {
+              "label": "iii",
+              "price": 3502.9,
+              "date": "2026-11-20"
+            },
+            {
+              "label": "iv",
+              "price": 3691.0,
+              "date": "2026-11-23"
+            },
+            {
+              "label": "v",
+              "price": 3425.2,
+              "date": "2026-11-25"
+            },
+            {
+              "label": "(iv)",
+              "price": 3731.3,
+              "date": "2026-11-30"
+            }
+          ],
+          "pattern_type": "Zigzag (5-3-5)",
+          "wave_position_detail": "Supercycle (II) zigzag: A = 3955.4 (2026-06-29), B = 4755.0 (2026-08-24). The daily chart subdivides Primary (iii) of C (4488.8 on 2026-09-08 down to 3425.2 on 2026-11-25) at Intermediate degree. Wave i = 4273.3 (2026-09-16), 215.5 pts. Wave ii = 4439.8 (2026-09-18), a 0.77 retrace on the lightest volume of the swing. Wave iii = 3502.9 (2026-11-20), 936.9 pts (4.35\u00d7i), ending on the window's climax volume of 336,479. Wave iv = 3691.0 (2026-11-23), well clear of the i low at 4273.3. Wave v = 3425.2 (2026-11-25), 265.8 pts (1.23\u00d7i), on only 124,601 volume. That divergence completes (iii). Primary (iv) is now underway from 3425.2 and has reached 3731.3 (2026-11-30), with targets at the 0.382 retrace of (iii) at 3831.5 and the 0.618 retrace of the final leg at 3877.9. (iv) should form a three (zigzag or flat), followed by (v).",
+          "wave_completion_pct": 83,
+          "fibonacci_targets": [
+            "iii = 4.35\u00d7i: 4439.8\u2212936.9 = 3502.9",
+            "(iv) at 0.382 of (iii): 3425.2+0.382\u00d71063.6 = 3831.5; at 0.5: 3957.0",
+            "(iv) cluster: 3831.5\u20133877.9, plus the 3879.3 pivot",
+            "(v) = (i) 425.8 from a 3850 (iv) top: about 3424 (truncation risk); from 3731.3: 3305.5",
+            "C = A: 4755.0\u22121630.8 = 3124.2"
+          ],
+          "ew_rule_violations": "none. Within (iii), wave iii (936.9) is the longest, and iv (3691.0) does not overlap i (4273.3). Primary (iv) must stay below the (i) low at 4329.2, and a daily close above 4157.7 would make (iv) implausibly large.",
+          "wave_continuation": {
+            "basis_wave_start_price": 3425.2,
+            "basis_wave_end_price": 4488.8,
+            "projection_origin_price": 3425.2,
+            "extending_probability_pct": 70,
+            "targets": [
+              {
+                "price": 3831.5,
+                "ext_ratio": "0.382",
+                "stated_price": null
+              },
+              {
+                "price": 3957.0,
+                "ext_ratio": "0.5",
+                "stated_price": null
+              }
+            ],
+            "invalidation_price": 4157.7
+          }
+        },
+        {
+          "timeframe": "4H",
+          "degree": "Minor",
+          "probability_pct": 44,
+          "pivots": [
+            {
+              "label": "0",
+              "price": 5586.2,
+              "date": "2026-03-31"
+            },
+            {
+              "label": "A",
+              "price": 3955.4,
+              "date": "2026-06-29"
+            },
+            {
+              "label": "B",
+              "price": 4755.0,
+              "date": "2026-08-24"
+            },
+            {
+              "label": "(i)",
+              "price": 4329.2,
+              "date": "2026-08-31"
+            },
+            {
+              "label": "(ii)",
+              "price": 4488.8,
+              "date": "2026-09-08"
+            },
+            {
+              "label": "(iii)",
+              "price": 3453.8,
+              "date": "2026-11-25 07:00"
+            },
+            {
+              "label": "a",
+              "price": 3731.3,
+              "date": "2026-11-29 19:00"
+            },
+            {
+              "label": "b",
+              "price": 3672.6,
+              "date": "2026-11-29 23:00"
+            }
+          ],
+          "pattern_type": "Zigzag (5-3-5)",
+          "wave_position_detail": "The higher-degree structure is unchanged. Supercycle (II) is a zigzag: A = 3955.4 (2026-06-29) and B = 4755.0 (2026-08-24). In C, (i) = 4329.2 and (ii) = 4488.8. (iii) ends at the late-November low: 3453.8 in this 4H feed (2026-11-25 07:00), or 3425.2 per the 1W/1D steps.\n\nThe 4H chart subdivides Primary (iv) from that low. Wave a ran 3453.8\u21923731.3 (2026-11-29 19:00), 277.5 points, in a gappy, overlapping, low-volume advance. Wave b began with the 2026-11-29 19:00 rejection and has reached 3672.6 (2026-11-29 23:00).\n\nA normal b retraces 0.382\u20130.618 of a, giving 3625.3\u20133559.8. That band holds the 3626.7\u20133645.2 FVG and the 3571.6\u20133585.2 block. Wave c should then equal a, projecting to about 3870, which coincides with the daily 3831.5\u20133877.9 (iv) ceiling. After that, (v) should take out the low.",
+          "wave_completion_pct": 40,
+          "fibonacci_targets": [
+            "b at 0.382 of a: 3731.3\u22120.382\u00d7277.5 = 3625.3; at 0.5: 3592.6; at 0.618: 3559.8",
+            "c = a from a 3592.6 b: 3592.6+277.5 = 3870.1 (inside the daily 3831.5\u20133877.9 cluster)",
+            "c = 0.618a from 3625.3: 3625.3+171.5 = 3796.8 (minimum, below the 3759.5 supply top)",
+            "(v) = (i) 425.8 from a 3870 (iv) top: 3444.2; C = A: 3124.2"
+          ],
+          "ew_rule_violations": "none. Wave b must hold above the a origin at 3453.8, and (iv) must stay below the (i) low at 4329.2. Concern: the 3453.8 vs 3425.2 low discrepancy between feeds."
+        },
+        {
+          "timeframe": "30m",
+          "degree": "Minute",
+          "probability_pct": 45,
+          "pivots": [
+            {
+              "label": "0",
+              "price": 5586.2,
+              "date": "2026-03-31"
+            },
+            {
+              "label": "A",
+              "price": 3955.4,
+              "date": "2026-06-29"
+            },
+            {
+              "label": "B",
+              "price": 4755.0,
+              "date": "2026-08-24"
+            },
+            {
+              "label": "(i)",
+              "price": 4329.2,
+              "date": "2026-08-31"
+            },
+            {
+              "label": "(ii)",
+              "price": 4488.8,
+              "date": "2026-09-08"
+            },
+            {
+              "label": "(iii)",
+              "price": 3453.8,
+              "date": "2026-11-25 10:00"
+            },
+            {
+              "label": "(a)",
+              "price": 3619.8,
+              "date": "2026-11-25 18:00"
+            },
+            {
+              "label": "(b)",
+              "price": 3578.8,
+              "date": "2026-11-25 20:00"
+            },
+            {
+              "label": "a",
+              "price": 3731.3,
+              "date": "2026-11-29 20:00"
+            },
+            {
+              "label": "b",
+              "price": 3672.6,
+              "date": "2026-11-30 00:30"
+            }
+          ],
+          "pattern_type": "Flat (3-3-5) as Primary (iv) inside a Zigzag (5-3-5) C",
+          "wave_position_detail": "The higher-degree structure is unchanged. Supercycle (II) is a zigzag: A = 3955.4 (2026-06-29), B = 4755.0 (2026-08-24), and within C, (i) = 4329.2 and (ii) = 4488.8. (iii) ends at 3453.8 on the 2026-11-25 10:00 30m bar, which carried 18,492 volume, the window's maximum (3425.2 per 1W/1D).\n\nPrimary (iv) wave a (3453.8\u21923731.3) is subdivided here at Minute degree:\n- (a) = 3453.8\u21923619.8 (2026-11-25 18:00), 166.0 points.\n- (b) = 3578.8 (2026-11-25 20:00), a 0.25 retrace.\n- (c) = 3731.3 (2026-11-29 20:00), 152.5 points = 0.92\u00d7(a).\n\nWave a is therefore a three, which makes (iv) a probable flat (3-3-5). Minor b began at 3731.3. It is a three so far (3685.7, then 3703.5, then 3672.6 on 2026-11-30 00:30) and is expected to deepen to 3625.3\u20133559.8. A flat b could even approach 0.786\u20130.9 of a (3513\u20133482). After b, a five-wave c toward 3832\u20133878 is due, and then (v) takes out the low.",
+          "wave_completion_pct": 45,
+          "fibonacci_targets": [
+            "(c)=0.92\u00d7(a): 3578.8+152.5=3731.3 vs (a) 166.0",
+            "b at 0.382 of a: 3731.3\u22120.382\u00d7277.5=3625.3 (at the 3626.7\u20133651.9 gap base); at 0.5: 3592.6; at 0.618: 3559.8",
+            "Flat b at 0.786: 3513.2 (near the 3496.8\u20133523.4 FVG)",
+            "c=a from a 3592.6 b: 3592.6+277.5=3870.1 (daily 3831.5\u20133877.9 cluster)",
+            "(v)=(i) 425.8 from a 3870 top: 3444.2; C=A: 3124.2"
+          ],
+          "ew_rule_violations": "none. Wave b must hold the a origin at 3453.8; in an expanded flat b could exceed 3731.3, which would not invalidate. (iv) must stay below the (i) low at 4329.2. The 3453.8 vs 3425.2 feed discrepancy persists.",
+          "wave_continuation": {
+            "basis_wave_start_price": 3731.3,
+            "basis_wave_end_price": 3453.8,
+            "projection_origin_price": 3731.3,
+            "extending_probability_pct": 70,
+            "targets": [
+              {
+                "price": 3625.3,
+                "ext_ratio": "0.382",
+                "stated_price": null
+              },
+              {
+                "price": 3592.55,
+                "ext_ratio": "0.5",
+                "stated_price": 3592.6
+              },
+              {
+                "price": 3559.81,
+                "ext_ratio": "0.618",
+                "stated_price": 3559.8
+              }
+            ],
+            "invalidation_price": 3703.5
+          }
+        }
+      ]
+    },
+    "B": {
+      "label": "Degree Challenge: Cycle IV Inside Supercycle (I) \u2014 INVALIDATED by 3425.2 Print Below 3485.6",
+      "direction_bias": "BULLISH",
+      "wave_counts": [
+        {
+          "timeframe": "3M",
+          "degree": "Cycle",
+          "probability_pct": 25,
+          "pivots": [
+            {
+              "label": "0",
+              "price": 1615.1,
+              "date": "2022-12-31"
+            },
+            {
+              "label": "I",
+              "price": 3485.6,
+              "date": "2025-06-30"
+            },
+            {
+              "label": "II",
+              "price": 3263.9,
+              "date": "2025-09-30"
+            },
+            {
+              "label": "III",
+              "price": 5586.2,
+              "date": "2026-03-31"
+            },
+            {
+              "label": "IV",
+              "price": 3683.9,
+              "date": "2026-12-31"
+            }
+          ],
+          "pattern_type": "Zigzag (5-3-5)",
+          "wave_position_detail": "Cycle I = 1615.1 (2022-12-31) \u2192 3485.6 (2025-06-30), 1870.5 points. Cycle II = 3263.9 (2025-09-30), a shallow 0.12 retrace. Cycle III = 3263.9\u21925586.2 (2026-03-31), 2322.3 points (1.24\u00d7I). Cycle IV is the 5586.2\u21923955.4\u21924755.0\u2192C-in-progress zigzag, at 3683.9 now. It is 0.82 of the way to its 3485.6 overlap floor.",
+          "wave_completion_pct": 85,
+          "fibonacci_targets": [
+            "IV at 0.382 of III: 5586.2\u22120.382\u00d72322.3 = 4699.1 (exceeded \u2014 deep IV)",
+            "IV at 0.618 of III: 5586.2\u22121435.2 = 4151.0 (exceeded)",
+            "IV terminal cluster: 3600.6 (0.5 of 1615\u21925586) to 3534.1, with a hard floor at 3485.6",
+            "Cycle V = 0.618\u00d7(1615.1\u21925586.2) from IV: e.g. 3600.6+2454.1 = 6054.7"
+          ],
+          "ew_rule_violations": "none so far. Cycle IV is now unusually deep (0.85 of III) and would break the rule if it trades below 3485.6 (Cycle I top). That is the hard invalidation."
+        },
+        {
+          "timeframe": "1W",
+          "degree": "Cycle",
+          "probability_pct": 0,
+          "pivots": [
+            {
+              "label": "0",
+              "price": 1615.1,
+              "date": "2022-12-31"
+            },
+            {
+              "label": "I",
+              "price": 3485.6,
+              "date": "2025-06-30"
+            },
+            {
+              "label": "II",
+              "price": 3263.9,
+              "date": "2025-09-30"
+            },
+            {
+              "label": "III",
+              "price": 5586.2,
+              "date": "2026-03-31"
+            },
+            {
+              "label": "IV",
+              "price": 3425.2,
+              "date": "2026-11-23"
+            }
+          ],
+          "pattern_type": "Zigzag (5-3-5)",
+          "wave_position_detail": "Cycle I = 1615.1\u21923485.6 (2025-06-30). Cycle II = 3263.9 (2025-09-30). Cycle III = 5586.2 (2026-03-31). The proposed Cycle IV traded to 3425.2 in the week of 2026-11-23. That is 60.4 points into Cycle I territory, which violates the overlap rule for a non-diagonal impulse.",
+          "wave_completion_pct": 0,
+          "fibonacci_targets": [
+            "Moot \u2014 rule violated",
+            "IV depth reached 3425.2 = 0.93 of III (2161.0 / 2322.3)"
+          ],
+          "ew_rule_violations": "Wave IV overlaps wave I. The 3425.2 low (2026-11-23) is below the 3485.6 Cycle I high. The count is impossible unless Cycle I-III is relabeled as a leading diagonal, and a 3-year advance with a 1.24\u00d7 extended third does not support a diagonal."
+        }
+      ]
+    },
+    "C": {
+      "label": "Supercycle (II) Double Zigzag W-X-Y \u2014 30m (iv)-Type Bounce Is a Three to 3731.3, b Then c Before Y Toward 3132.1\u20133124.2",
+      "direction_bias": "BEARISH",
+      "wave_counts": [
+        {
+          "timeframe": "3M",
+          "degree": "Supercycle",
+          "probability_pct": 20,
+          "pivots": [
+            {
+              "label": "0",
+              "price": 5586.2,
+              "date": "2026-03-31"
+            },
+            {
+              "label": "W",
+              "price": 3955.4,
+              "date": "2026-06-30"
+            },
+            {
+              "label": "X",
+              "price": 4755.0,
+              "date": "2026-09-30"
+            },
+            {
+              "label": "Y",
+              "price": 3683.9,
+              "date": "2026-12-31"
+            }
+          ],
+          "pattern_type": "WXY (Double Zigzag)",
+          "wave_position_detail": "W = 5586.2\u21923955.4 (2026-06-30), a three-wave zigzag on the lower timeframes. X = 3955.4\u21924755.0 (2026-09-30). Y is in progress from 4755.0 and is now at 3683.9, 66% of W's length. Y=W projects to 3124.2, giving about 65% completion.",
+          "wave_completion_pct": 65,
+          "fibonacci_targets": [
+            "Y=0.786W: 4755.0\u22121281.8 = 3473.2",
+            "Y=W: 4755.0\u22121630.8 = 3124.2",
+            "0.618 retrace of (I): 3132.1 \u2014 confluent",
+            "Y=1.272W (extreme): 4755.0\u22122074.4 = 2680.6"
+          ],
+          "ew_rule_violations": "none"
+        },
+        {
+          "timeframe": "1W",
+          "degree": "Cycle",
+          "probability_pct": 30,
+          "pivots": [
+            {
+              "label": "0",
+              "price": 5586.2,
+              "date": "2026-03-31"
+            },
+            {
+              "label": "a",
+              "price": 4100.0,
+              "date": "2026-03-23"
+            },
+            {
+              "label": "b",
+              "price": 4917.7,
+              "date": "2026-04-13"
+            },
+            {
+              "label": "W",
+              "price": 3955.4,
+              "date": "2026-06-29"
+            },
+            {
+              "label": "X",
+              "price": 4755.0,
+              "date": "2026-08-24"
+            },
+            {
+              "label": "Y",
+              "price": 3425.2,
+              "date": "2026-11-23"
+            }
+          ],
+          "pattern_type": "WXY (Double Zigzag)",
+          "wave_position_detail": "The weekly chart subdivides W at Cycle degree: a = 5586.2\u21924100.0 (2026-03-23, 1,175,377 vol), 1486.2 points. b = 4917.7 (2026-04-13), a 0.55 retrace. c = 3955.4 (2026-06-29), 962.3 points = 0.648a. W is a zigzag. X = 4755.0 (2026-08-24), a 0.49 retrace of W. Y from 4755.0: a five-wave a-leg is developing, with (iii) at 3425.2 and a bounce in progress. Y = 1329.8 so far = 0.815W. Y = W equality is 3124.2.",
+          "wave_completion_pct": 80,
+          "fibonacci_targets": [
+            "Y=0.786W: 4755.0\u22121281.8 = 3473.2 (exceeded)",
+            "Y=W: 4755.0\u22121630.8 = 3124.2",
+            "0.618 retrace of (I) 1615.1\u21925586.2: 3132.1 (8-pt confluence)",
+            "Y=1.272W: 4755.0\u22122074.4 = 2680.6 (extreme)"
+          ],
+          "ew_rule_violations": "none",
+          "wave_continuation": {
+            "basis_wave_start_price": 5586.2,
+            "basis_wave_end_price": 3955.4,
+            "projection_origin_price": 4755.0,
+            "extending_probability_pct": 65,
+            "targets": [
+              {
+                "price": 3124.2,
+                "ext_ratio": "1.0",
+                "stated_price": null
+              },
+              {
+                "price": 2680.62,
+                "ext_ratio": "1.272",
+                "stated_price": 2680.6
+              }
+            ],
+            "invalidation_price": 3879.3
+          }
+        },
+        {
+          "timeframe": "30m",
+          "degree": "Minute",
+          "probability_pct": 30,
+          "pivots": [
+            {
+              "label": "0",
+              "price": 5586.2,
+              "date": "2026-03-31"
+            },
+            {
+              "label": "W",
+              "price": 3955.4,
+              "date": "2026-06-29"
+            },
+            {
+              "label": "X",
+              "price": 4755.0,
+              "date": "2026-08-24"
+            },
+            {
+              "label": "(iii)",
+              "price": 3453.8,
+              "date": "2026-11-25 10:00"
+            },
+            {
+              "label": "(a)",
+              "price": 3619.8,
+              "date": "2026-11-25 18:00"
+            },
+            {
+              "label": "(b)",
+              "price": 3578.8,
+              "date": "2026-11-25 20:00"
+            },
+            {
+              "label": "a",
+              "price": 3731.3,
+              "date": "2026-11-29 20:00"
+            },
+            {
+              "label": "b",
+              "price": 3672.6,
+              "date": "2026-11-30 00:30"
+            }
+          ],
+          "pattern_type": "WXY (Double Zigzag); current (iv) a Flat (3-3-5)",
+          "wave_position_detail": "The higher-degree structure is unchanged. W = 3955.4 (2026-06-29) is a zigzag, and X = 4755.0 (2026-08-24). The Y leg's (iii) of c ends at 3453.8 on the 2026-11-25 10:00 30m bar (3425.2 per HTF).\n\nThe interim (iv) bounce is subdivided here at Minute degree, with the same sub-count as A:\n- (a) = 3619.8 (2026-11-25 18:00).\n- (b) = 3578.8 (2026-11-25 20:00).\n- (c) = 3731.3 (2026-11-29 20:00), completing Minor a.\n- Minor b is in progress, at 3672.6 so far (2026-11-30 00:30).\n\nAfter b (3625\u20133560) and c (about 3830\u20133878), (v) of Y resumes toward Y=W at 3124.2 and the 0.618 Supercycle retrace at 3132.1.",
+          "wave_completion_pct": 80,
+          "fibonacci_targets": [
+            "(c)=0.92\u00d7(a) within wave a: 3731.3",
+            "b at 0.382\u20130.618 of 277.5: 3625.3\u20133559.8",
+            "Y=W: 4755.0\u22121630.8=3124.2; 0.618 of (I): 3132.1",
+            "Y=1.272W: 2680.6 (extreme)"
+          ],
+          "ew_rule_violations": "none. (iv) of Y must stay below the (i) low at 4329.2. Feed discrepancy 3453.8 vs 3425.2.",
+          "wave_continuation": {
+            "basis_wave_start_price": 5586.2,
+            "basis_wave_end_price": 3955.4,
+            "projection_origin_price": 4755.0,
+            "extending_probability_pct": 65,
+            "targets": [
+              {
+                "price": 3124.2,
+                "ext_ratio": "1.0",
+                "stated_price": null
+              },
+              {
+                "price": 2680.62,
+                "ext_ratio": "1.272",
+                "stated_price": 2680.6
+              }
+            ],
+            "invalidation_price": 3879.3
+          }
+        }
+      ]
+    },
+    "D": {
+      "label": "Degree Challenge: Cycle A Done at 3453.8 Climax \u2014 30m Wave 3 Subdivides, Wave 4 Testing 3667\u20133642, Wave 5 to 3804\u20133885",
+      "direction_bias": "BULLISH",
+      "wave_counts": [
+        {
+          "timeframe": "1W",
+          "degree": "Cycle",
+          "probability_pct": 25,
+          "pivots": [
+            {
+              "label": "0",
+              "price": 5586.2,
+              "date": "2026-03-31"
+            },
+            {
+              "label": "W",
+              "price": 3955.4,
+              "date": "2026-06-29"
+            },
+            {
+              "label": "X",
+              "price": 4755.0,
+              "date": "2026-08-24"
+            },
+            {
+              "label": "Y",
+              "price": 3425.2,
+              "date": "2026-11-23"
+            },
+            {
+              "label": "B",
+              "price": 3731.3,
+              "date": "2026-11-30"
+            }
+          ],
+          "pattern_type": "WXY (Double Zigzag) as Cycle A of a Flat/Triangle",
+          "wave_position_detail": "Supercycle (II) is a larger flat or triangle, of which only Cycle A is complete. Cycle A = 5586.2\u21923425.2 (2026-11-23), 2161.0 points, built as a double zigzag: W = 3955.4 (2026-06-29), X = 4755.0 (2026-08-24), Y = 3425.2. Y's c-leg completed five waves: (i) 4329.2, (ii) 4488.8, (iii) 3879.3, (iv) 4155.8, (v) 3425.2. Cycle B is beginning from 3425.2 and is now at 3731.3.",
+          "wave_completion_pct": 5,
+          "fibonacci_targets": [
+            "Cycle A ends at 0.544 retrace of (I) 1615.1\u21925586.2 (2161.0/3971.1)",
+            "B at 0.382 of A: 3425.2+825.5 = 4250.7 (confluent with the 4233.7\u20134278.3 FVG / 4259.0)",
+            "B at 0.5 of A: 3425.2+1080.5 = 4505.7",
+            "B at 0.618 of A: 3425.2+1335.5 = 4760.7 (confluent with the 4755.0 X high)"
+          ],
+          "ew_rule_violations": "none. (iii) = 609.5 is not the shortest ((i) 425.8, (v) 730.6). (iv) at 4155.8 stays below the (i) low at 4329.2."
+        },
+        {
+          "timeframe": "1D",
+          "degree": "Intermediate",
+          "probability_pct": 27,
+          "pivots": [
+            {
+              "label": "0",
+              "price": 5586.2,
+              "date": "2026-03-31"
+            },
+            {
+              "label": "W",
+              "price": 3955.4,
+              "date": "2026-06-29"
+            },
+            {
+              "label": "X",
+              "price": 4755.0,
+              "date": "2026-08-24"
+            },
+            {
+              "label": "(i)",
+              "price": 4329.2,
+              "date": "2026-08-31"
+            },
+            {
+              "label": "(ii)",
+              "price": 4488.8,
+              "date": "2026-09-08"
+            },
+            {
+              "label": "(iii)",
+              "price": 3879.3,
+              "date": "2026-10-30"
+            },
+            {
+              "label": "(iv)",
+              "price": 4157.7,
+              "date": "2026-11-09"
+            },
+            {
+              "label": "i",
+              "price": 3856.7,
+              "date": "2026-11-12"
+            },
+            {
+              "label": "ii",
+              "price": 3904.3,
+              "date": "2026-11-16"
+            },
+            {
+              "label": "iii",
+              "price": 3502.9,
+              "date": "2026-11-20"
+            },
+            {
+              "label": "iv",
+              "price": 3691.0,
+              "date": "2026-11-23"
+            },
+            {
+              "label": "v",
+              "price": 3425.2,
+              "date": "2026-11-25"
+            },
+            {
+              "label": "B",
+              "price": 3731.3,
+              "date": "2026-11-30"
+            }
+          ],
+          "pattern_type": "WXY (Double Zigzag) as Cycle A of a Flat/Triangle",
+          "wave_position_detail": "Cycle A of Supercycle (II) is a double zigzag ending in a c-leg of five Primary waves: (i) 4329.2 (2026-08-31), (ii) 4488.8 (2026-09-08), (iii) 3879.3 (2026-10-30), (iv) 4157.7 (2026-11-09) and (v) 3425.2 (2026-11-25). The daily chart subdivides (v) (4157.7 to 3425.2, 732.5 pts) at Intermediate degree. Wave i = 3856.7 (2026-11-12), 301.0 pts. Wave ii = 3904.3 (2026-11-16). Wave iii = 3502.9 (2026-11-20), 401.4 pts, ending on the climax volume of 336,479. Wave iv = 3691.0 (2026-11-23). Wave v = 3425.2 (2026-11-25), a 265.8-pt new low on 124,601 volume, a Wyckoff selling climax followed by a spring. Cycle B began at 3425.2. Its first daily leg has reached 3731.3 (2026-11-30), breaking the 3691.0 swing high and leaving the 3588.9\u20133672.6 bullish FVG behind.",
+          "wave_completion_pct": 100,
+          "fibonacci_targets": [
+            "(v) = 1.2\u00d7(iii): 4157.7\u2212732.5 = 3425.2 vs (iii) 609.5",
+            "Within (v): iii = 1.33\u00d7i (401.4/301.0); v = 0.88\u00d7i",
+            "Cycle B at 0.382 of A (5586.2\u21923425.2): 4250.7, at the 4218.1\u20134289.2 FVG",
+            "Cycle B at 0.5: 4505.7; at 0.618: 4760.7",
+            "First B-leg check: 0.618 of (v) at 3877.9, then the 4157.7 CHoCH"
+          ],
+          "ew_rule_violations": "none. Within (v), wave iii (401.4) is not the shortest (i 301.0, v 265.8), and iv (3691.0) stays below the i low at 3856.7. At Primary degree, (iii) 609.5 is not the shortest of (i) 425.8 and (v) 732.5."
+        },
+        {
+          "timeframe": "4H",
+          "degree": "Minor",
+          "probability_pct": 26,
+          "pivots": [
+            {
+              "label": "0",
+              "price": 5586.2,
+              "date": "2026-03-31"
+            },
+            {
+              "label": "W",
+              "price": 3955.4,
+              "date": "2026-06-29"
+            },
+            {
+              "label": "X",
+              "price": 4755.0,
+              "date": "2026-08-24"
+            },
+            {
+              "label": "A",
+              "price": 3453.8,
+              "date": "2026-11-25 07:00"
+            },
+            {
+              "label": "1",
+              "price": 3585.2,
+              "date": "2026-11-25 11:00"
+            },
+            {
+              "label": "2",
+              "price": 3571.6,
+              "date": "2026-11-25 15:00"
+            },
+            {
+              "label": "3",
+              "price": 3731.3,
+              "date": "2026-11-29 19:00"
+            },
+            {
+              "label": "4",
+              "price": 3672.6,
+              "date": "2026-11-29 23:00"
+            }
+          ],
+          "pattern_type": "Impulse (first leg of Cycle B, within a Flat/Triangle Supercycle (II))",
+          "wave_position_detail": "Cycle A of Supercycle (II) is a double zigzag: W = 3955.4 (2026-06-29), X = 4755.0 (2026-08-24), and Y/(v) ending at the late-November low. That low is 3453.8 in this 4H feed (2026-11-25 07:00, 96,900 volume, a selling climax) and 3425.2 per HTF.\n\nCycle B's first leg is subdivided on 4H at Minor degree:\n- 1 = 3585.2 (2026-11-25 11:00 engulfing bar, 76,164 volume), 131.4 points.\n- 2 = 3571.6 (2026-11-25 15:00), a shallow 0.10 retrace.\n- 3 = 3731.3 (2026-11-29 19:00), 159.7 points = 1.22\u00d7wave 1, breaking the 3691.0 swing high (minor BOS).\n- 4 = 3672.6 so far (2026-11-29 23:00), testing the 3672.6\u20133691.6 demand.\n\nWave 5 is still due. It would complete the first impulsive leg of B, likely toward the 3759.5 supply and the daily 3831.5\u20133877.9 zone, with 4157.7 as the B-confirming CHoCH.",
+          "wave_completion_pct": 80,
+          "fibonacci_targets": [
+            "5 = 1 from 3672.6: 3672.6+131.4 = 3804.0",
+            "5 = 1.618\u00d71: 3672.6+212.6 = 3885.2 (at the daily 3877.9/3879.3 cluster)",
+            "Wave 4 support at 0.382 of wave 3: 3731.3\u221261.0 = 3670.3 (nearly tagged at 3672.6)",
+            "Cycle B at 0.382 of A (5586.2\u21923425.2): 4250.7; at 0.618: 4760.7"
+          ],
+          "ew_rule_violations": "none so far. Wave 3 (159.7) is longer than wave 1 (131.4), and wave 4 (3672.6) is well above the wave-1 high at 3585.2. Concern: wave 3 is only modestly extended and ran on thin holiday volume, which is atypical third-wave personality.",
+          "wave_continuation": {
+            "basis_wave_start_price": 3453.8,
+            "basis_wave_end_price": 3585.2,
+            "projection_origin_price": 3672.6,
+            "extending_probability_pct": 60,
+            "targets": [
+              {
+                "price": 3804.0,
+                "ext_ratio": "1.0",
+                "stated_price": null
+              },
+              {
+                "price": 3885.21,
+                "ext_ratio": "1.618",
+                "stated_price": 3885.2
+              }
+            ],
+            "invalidation_price": 3585.2
+          }
+        },
+        {
+          "timeframe": "30m",
+          "degree": "Minute",
+          "probability_pct": 25,
+          "pivots": [
+            {
+              "label": "0",
+              "price": 5586.2,
+              "date": "2026-03-31"
+            },
+            {
+              "label": "W",
+              "price": 3955.4,
+              "date": "2026-06-29"
+            },
+            {
+              "label": "X",
+              "price": 4755.0,
+              "date": "2026-08-24"
+            },
+            {
+              "label": "A",
+              "price": 3453.8,
+              "date": "2026-11-25 10:00"
+            },
+            {
+              "label": "1",
+              "price": 3585.2,
+              "date": "2026-11-25 14:00"
+            },
+            {
+              "label": "2",
+              "price": 3562.9,
+              "date": "2026-11-25 14:30"
+            },
+            {
+              "label": "(i)",
+              "price": 3619.8,
+              "date": "2026-11-25 18:00"
+            },
+            {
+              "label": "(ii)",
+              "price": 3578.8,
+              "date": "2026-11-25 20:00"
+            },
+            {
+              "label": "3",
+              "price": 3731.3,
+              "date": "2026-11-29 20:00"
+            },
+            {
+              "label": "4",
+              "price": 3672.6,
+              "date": "2026-11-30 00:30"
+            }
+          ],
+          "pattern_type": "Impulse (first leg of Cycle B, within a Flat/Triangle Supercycle (II))",
+          "wave_position_detail": "Cycle A of Supercycle (II) ended at the 3453.8 selling climax (2026-11-25 10:00 30m bar, 18,492 volume; 3425.2 per HTF). The first leg of Cycle B is a Minor impulse.\n\nThe 30m chart corrects wave 2 to 3562.9 (2026-11-25 14:30), not 3571.6. It also subdivides wave 3 at Minute degree:\n- Wave 1 = 3453.8\u21923585.2 (2026-11-25 14:00), 131.4 points.\n- Wave 2 = 3562.9, a 0.17 retrace.\n- Within wave 3: sub-(i) = 3619.8 (2026-11-25 18:00), sub-(ii) = 3578.8 (2026-11-25 20:00), and wave 3 ends at 3731.3 (2026-11-29 20:00).\n- Wave 3 = 168.4 points = 1.28\u00d7 wave 1.\n- Wave 4 is in progress, at 3672.6 (2026-11-30 00:30), testing the 0.382 retrace of wave 3 at 3667.0.\n\nWave 5 is still due toward 3804\u20133885.",
+          "wave_completion_pct": 80,
+          "fibonacci_targets": [
+            "Wave 3=1.28\u00d71: 3562.9+168.4=3731.3",
+            "Wave 4 at 0.382 of 3: 3667.0; at 0.5: 3647.1 (inside the 3642.7\u20133654.3 demand and the 3626.7\u20133651.9 gap)",
+            "5=1 from 3672.6: 3672.6+131.4=3804.0",
+            "5=1.618\u00d71: 3672.6+212.6=3885.2 (daily 3877.9/3879.3)",
+            "Cycle B at 0.382 of A: 4250.7; at 0.618: 4760.7"
+          ],
+          "ew_rule_violations": "none so far. Wave 3 (168.4) is longer than wave 1 (131.4), and the wave-4 low at 3672.6 is above the wave-1 high at 3585.2. Concern: sub-(ii) at 3578.8 dipped below the wave-1 high, so wave 3's internal overlap and its thin holiday volume (2\u20136k per bar after the first hours) make for weak third-wave personality.",
+          "wave_continuation": {
+            "basis_wave_start_price": 3453.8,
+            "basis_wave_end_price": 3585.2,
+            "projection_origin_price": 3672.6,
+            "extending_probability_pct": 55,
+            "targets": [
+              {
+                "price": 3804.0,
+                "ext_ratio": "1.0",
+                "stated_price": null
+              },
+              {
+                "price": 3885.21,
+                "ext_ratio": "1.618",
+                "stated_price": 3885.2
+              }
+            ],
+            "invalidation_price": 3585.2
+          }
+        }
+      ]
+    }
+  }
+}

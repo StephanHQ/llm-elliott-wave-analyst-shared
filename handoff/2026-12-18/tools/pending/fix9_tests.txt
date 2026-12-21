@@ -1,0 +1,71 @@
+# ═══════════════════════════════════════════════════════════════
+# Fix 9 — hourly bars, gaps, a time limit and the scoring cut-off
+# The old scorer walked 4-hour bars, so a touch early in a 4-hour bar that
+# ended after the expiry did not count. It exited a trailing stop at the stop
+# level even when the next bar opened far below it. A trade still open after
+# 500 bars was reported as open, valued at the last bar of ALL the data. And
+# a bar that had only started at the cut-off counted as finished.
+# ═══════════════════════════════════════════════════════════════
+
+@section("9. Hourly bars, gap exits at the open, a time limit, complete bars only")
+def _fix9():
+    # Hourly: a 24h LONG issued 31 Jan 10:30 expires 1 Feb 10:30. Price dips
+    # into the zone in the hour 09:00-10:00 on 1 Feb, which ends before the
+    # expiry. On 4-hour bars that touch sat in the bar 08:00-12:00, which
+    # ends after the expiry, so it did not count.
+    hist = bars({"2026-02-01 09:00": (102.0, 102.0, 98.5, 99.5)},
+                "2026-01-10 00:00", "2026-03-31 23:00")
+    r = score([signal(trade_horizon="intraday", validity="24h")], {"TEST": hist},
+              "2026-03-31 00:00")[0]
+    check("a touch in the hour 09:00-10:00, before the 10:30 expiry, fills",
+          r["status"] == "filled" and str(r.get("fill_time_utc"))[:16] == "2026-02-01T09:00",
+          (r["status"], r.get("fill_time_utc")))
+
+    # Gap through the trailing stop: filled 1 Feb 02:00; at 07:00 price runs
+    # to 112 (T1 105 and T2 110 hit, so the trail follows at 112 minus its
+    # distance, at least 107.5 whatever the distance rule). The next bar
+    # opens at 104, below the trail: the rest of the position is sold at
+    # 104, the price there was, not at the trail level it gapped through.
+    hist = bars({"2026-02-01 02:00": (102.0, 102.0, 98.5, 99.5),
+                 "2026-02-01 07:00": (102.0, 112.0, 102.0, 111.0),
+                 "2026-02-01 08:00": (104.0, 104.5, 103.5, 104.0)},
+                "2026-01-10 00:00", "2026-03-31 23:00")
+    r = score([signal()], {"TEST": hist}, "2026-03-31 00:00")[0]
+    check("a bar opening below the trailing stop exits at its open (104), not at the stop level",
+          (r.get("exit_reason"), r.get("exit_price")) == ("TRAILING_STOP", 104.0),
+          (r.get("exit_reason"), r.get("exit_price")))
+
+    # Time limit: filled 1 Feb, then price stays between the stop and T1. The
+    # limit is 2000 hours after the signal (500 four-hour bars, as before):
+    # 31 Jan 10:30 + 2000 h = 24 Apr 18:30. The last bar inside it is
+    # 24 Apr 17:00-18:00; its close (102) ends the trade. Price moves to 103
+    # only in May; the old scorer reported the trade as open, valued there.
+    hist = bars({"2026-02-01 02:00": (102.0, 102.0, 98.5, 99.5)},
+                "2026-01-10 00:00", "2026-05-31 23:00")
+    hist.loc[hist.index >= t("2026-05-01 00:00"), ["Open", "High", "Low", "Close"]] = \
+        [103.0, 103.5, 102.5, 103.0]
+    r = score([signal()], {"TEST": hist}, "2026-06-01 00:00")[0]
+    check("a trade still running 2000 h after its signal is closed by the time limit, not left open",
+          (r["status"], r.get("exit_reason")) == ("filled", "TIME_LIMIT"),
+          (r["status"], r.get("exit_reason")))
+    check("...at the close of the last bar inside the limit (24 Apr 17:00, 102), not at a May price",
+          str(r.get("exit_time_utc"))[:16] == "2026-04-24T17:00" and r.get("exit_price") == 102.0,
+          (r.get("exit_time_utc"), r.get("exit_price")))
+
+    # Complete bars only: scored at 3 Feb 13:30, the dip in the bar 13:00-14:00
+    # has not finished. The signal is still valid, so it is pending.
+    hist = bars({"2026-02-03 13:00": (102.0, 102.0, 98.5, 99.5)},
+                "2026-01-10 00:00", "2026-03-31 23:00")
+    r = score([signal()], {"TEST": hist}, "2026-02-03 13:30")[0]
+    check("a bar that has not finished at the cut-off is not used: the signal is 'pending'",
+          r["status"] == "pending", (r["status"], r.get("fill_time_utc")))
+
+    # Expired at the cut-off although no bar came after the expiry: a 24h
+    # signal, prices end 1 Feb 06:00 (market closed), scored 1 Feb 16:30.
+    hist = bars({}, "2026-01-10 00:00", "2026-02-01 06:00")
+    r = score([signal(trade_horizon="intraday", validity="24h")], {"TEST": hist},
+              "2026-02-01 16:30")[0]
+    check("a signal past its expiry at the cut-off is 'expired', even with no bar after the expiry",
+          r["status"] == "expired", r["status"])
+
+

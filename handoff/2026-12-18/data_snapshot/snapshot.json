@@ -1,0 +1,37 @@
+{
+  "source": "Yahoo Finance via yfinance",
+  "yfinance_version": "1.6.0",
+  "interval": "1h",
+  "start": "2026-07-01",
+  "end_exclusive": "2026-12-18",
+  "downloaded_at_utc": "2026-12-17T11:14:11+00:00",
+  "markets": {
+    "BTCUSD": {
+      "ticker": "BTC-USD",
+      "source_timezone": "UTC",
+      "rows": 4047,
+      "first_bar_utc": "2026-07-01T00:00:00+00:00",
+      "last_bar_utc": "2026-12-17T11:00:00+00:00",
+      "sha256_canonical_csv": "afadb3dd38ee70dd46c0531cd75be85896ba9292e2b0bcb82c7390c7579beb89",
+      "file": "BTCUSD_1h.parquet"
+    },
+    "SPXUSD": {
+      "ticker": "^GSPC",
+      "source_timezone": "America/New_York",
+      "rows": 821,
+      "first_bar_utc": "2026-07-01T13:30:00+00:00",
+      "last_bar_utc": "2026-12-16T20:30:00+00:00",
+      "sha256_canonical_csv": "747c93f02c6c486c35c65e8aae31cade81d31b2a9881a3d37480b533100e375a",
+      "file": "SPXUSD_1h.parquet"
+    },
+    "XAUUSD": {
+      "ticker": "GC=F",
+      "source_timezone": "America/New_York",
+      "rows": 2715,
+      "first_bar_utc": "2026-07-01T04:00:00+00:00",
+      "last_bar_utc": "2026-12-17T11:00:00+00:00",
+      "sha256_canonical_csv": "9c28e5c6094bf14fa2bdc36526522c0a41cc4026cc6e61a9143cbf6899d54c94",
+      "file": "XAUUSD_1h.parquet"
+    }
+  }
+}

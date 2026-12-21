@@ -1,0 +1,38 @@
+Fix 13: a record of every Claude call in a run
+
+A run kept its final output and a cost figure, but not what it asked
+the model or what came back, so a run could not be checked or compared
+with a rerun. Now each CLI attempt inside a run writes one file:
+_history/<SYM>/<run_id>/calls/NNN_<label>.json for a live run and
+_backtest_store/<SYM>/<run_id>/calls/ for an as-of run (every scan of
+those folders is a flat *.json glob, so subfolders are safe).
+
+- src/engine/call_records.py: the exact prompt; the system prompt by
+  sha256, its text stored once per run (system_<sha12>.txt); the
+  command line with placeholders for the two long texts; model asked
+  for, model(s) that answered (modelUsage), effort, CLI path and
+  --version; raw stdout/stderr, exit code, outcome (ok, timeout,
+  exit_error, non_json, cli_error, rate_limit, truncated); usage and
+  the CLI's total_cost_usd; the resumed session; start and end times.
+  Values of env vars named *KEY*, *TOKEN*, *SECRET*, *PASSWORD* and
+  sk-ant-/Telegram-token shapes become [REDACTED] (numbers never).
+  Bound per run through a contextvar (@scoped + bind), nothing created
+  before the first record, numbering continues on a resumed run, files
+  never overwritten (os.link), and a failed write never stops the run.
+- cli_client.py: _run_cli records each attempt; messages, delays and
+  exceptions unchanged. claude.py labels calls by timeframe, "signals"
+  or "full".
+- orchestrate.py, historical_analysis.py: bind the run folder once the
+  run id is known; _meta.llm / _backtest_meta.llm get the summary
+  (calls, attempts, models, efforts, CLI versions, redactions, lost
+  writes).
+- test_call_records.py: a fake claude first on PATH; 29 checks incl. a
+  correction round, a retry, secrets, an unwritable folder, a call
+  outside a run, and a full live run and as-of run through the real
+  run functions. On the code before this commit it cannot import:
+  nothing recorded calls.
+
+About 3 MB a run (prompts up to ~160K tokens), ~470 MB a year at
+three markets weekly.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
